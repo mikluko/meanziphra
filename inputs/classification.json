@@ -1357,6 +1357,10 @@
       "category": "other",
       "confidence": 0.9
     },
+    "name:cert.nuc-45e3cefbee5c4b59.genuine-productive.ru": {
+      "category": "other",
+      "confidence": 0.85
+    },
     "name:cert.nuc-48df9376860d4166.tougher-astonishment.ru": {
       "category": "other",
       "confidence": 0.91
@@ -1388,6 +1392,10 @@
     "name:cert.nuc-5f626b174e474731.unforgettable-keenly.ru": {
       "category": "other",
       "confidence": 0.85
+    },
+    "name:cert.nuc-61e1118dea85474e.genuine-productive.ru": {
+      "category": "other",
+      "confidence": 0.79
     },
     "name:cert.nuc-62bbeec715f94372.genuine-productive.ru": {
       "category": "other",
@@ -1625,6 +1633,10 @@
       "category": "other",
       "confidence": 0.85
     },
+    "name:cert.nuc-cb4de11281d44fc4.respite-blossom.ru": {
+      "category": "other",
+      "confidence": 0.94
+    },
     "name:cert.nuc-ccf0c76f34104884.unforgettable-keenly.ru": {
       "category": "other",
       "confidence": 0.81
@@ -1640,6 +1652,10 @@
     "name:cert.nuc-cfeff8dd64ab40cd.tougher-astonishment.ru": {
       "category": "other",
       "confidence": 0.92
+    },
+    "name:cert.nuc-d0442ecca1054c33.respite-blossom.ru": {
+      "category": "other",
+      "confidence": 0.95
     },
     "name:cert.nuc-d1007dd250f34741.unforgettable-keenly.ru": {
       "category": "other",
@@ -5780,6 +5796,10 @@
       "category": "other",
       "confidence": 0.94
     },
+    "name:nuc-04ae74ec6a484704.finest-recommendation.ru": {
+      "category": "other",
+      "confidence": 0.87
+    },
     "name:nuc-0649eeb1b0b24bf8.profusion-nonviolence.ru": {
       "category": "other",
       "confidence": 0.92
@@ -5895,6 +5915,10 @@
     "name:nuc-238c55e20c5a4e0c.prodigiously-outstrip.ru": {
       "category": "other",
       "confidence": 0.94
+    },
+    "name:nuc-23c515a8ff1d4d5e.prodigiously-outstrip.ru": {
+      "category": "other",
+      "confidence": 0.92
     },
     "name:nuc-241fc14a47a449e4.exult-unparalleled.ru": {
       "category": "other",
@@ -6048,6 +6072,10 @@
       "category": "other",
       "confidence": 0.9
     },
+    "name:nuc-4184471904b64ead.prodigiously-outstrip.ru": {
+      "category": "other",
+      "confidence": 0.93
+    },
     "name:nuc-43f0128b9ca24a37.profusion-nonviolence.ru": {
       "category": "other",
       "confidence": 0.91
@@ -6071,6 +6099,10 @@
     "name:nuc-4b88b13e61f14fe2.exult-unparalleled.ru": {
       "category": "other",
       "confidence": 0.92
+    },
+    "name:nuc-4c62963c2d2944ad.finest-recommendation.ru": {
+      "category": "other",
+      "confidence": 0.82
     },
     "name:nuc-4c6832107abc451a.exult-unparalleled.ru": {
       "category": "other",
@@ -6103,6 +6135,10 @@
     "name:nuc-59837a05d55e4316.prodigiously-outstrip.ru": {
       "category": "other",
       "confidence": 0.93
+    },
+    "name:nuc-5a5b08cb516e453a.prodigiously-outstrip.ru": {
+      "category": "other",
+      "confidence": 0.92
     },
     "name:nuc-5d3e24e5fa1b4fa9.finest-recommendation.ru": {
       "category": "other",
@@ -6248,6 +6284,10 @@
       "category": "other",
       "confidence": 0.85
     },
+    "name:nuc-86a37718dbd44e3e.finest-recommendation.ru": {
+      "category": "other",
+      "confidence": 0.89
+    },
     "name:nuc-8810bb68b61b4eb8.prodigiously-outstrip.ru": {
       "category": "other",
       "confidence": 0.91
@@ -6285,6 +6325,10 @@
       "confidence": 0.91
     },
     "name:nuc-8f7bebf9e0ef4aca.profusion-nonviolence.ru": {
+      "category": "other",
+      "confidence": 0.91
+    },
+    "name:nuc-91c30590ce1b49bc.prodigiously-outstrip.ru": {
       "category": "other",
       "confidence": 0.91
     },
@@ -6343,6 +6387,10 @@
     "name:nuc-a999069e6efc48ab.prodigiously-outstrip.ru": {
       "category": "other",
       "confidence": 0.92
+    },
+    "name:nuc-a9dfec9b44e1492c.finest-recommendation.ru": {
+      "category": "other",
+      "confidence": 0.85
     },
     "name:nuc-ab80832812654fcc.finest-recommendation.ru": {
       "category": "other",
@@ -11776,11 +11824,6 @@
       "category": "banks",
       "confidence": 1,
       "org": "Joint Stock Bank Kuznetskbusinessbank (Joint-stock company)"
-    },
-    "ogrn:1024200002276": {
-      "category": "banks",
-      "confidence": 1,
-      "org": "БСТ-БАНК АО"
     },
     "ogrn:1024200006434": {
       "category": "banks",

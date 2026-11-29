@@ -136,7 +136,6 @@ bank-peresvet.ru
 bank131.ru
 bank45.ru
 bankchbrr.ru
-bankdom.ru
 bankdomrf.ru
 bankelita.ru
 bankglobus.ru
@@ -187,7 +186,6 @@ broker.ru
 bsbank.ru
 bspb.ru
 bspbdev.ru
-bstbank.ru
 business-credit.ru
 business.toyotafs.ru
 business.vitabank.ru
@@ -609,7 +607,6 @@ kc.vneshbank.ru
 kebrus.ru
 keenwilling.rambler.ru
 kk.ru
-klookva.ru
 kng.oneclickmoney.ru
 koshelev-bank.ru
 kraken-cls.rambler.ru
@@ -857,6 +854,7 @@ portal.aaacapital.ru
 ppclient.ru
 ppx.rambler.ru
 pr-pay.ru
+prd.dlh.uralfd.ru
 preprod-mobile.brokerkf.ru
 preprodarm.toyotafs.ru
 primbank.ru
@@ -1242,6 +1240,7 @@ transstroybank.ru
 trust-region.ru
 trust.ru
 tsbnk.ru
+tst.dlh.uralfd.ru
 turbolk.ru
 turbozaim.ru
 tzemail.ru
@@ -1269,7 +1268,6 @@ upaysdk.mirconnect.ru
 upaysdk.stg.mirconnect.ru
 upaysdkios.mirconnect.ru
 uralexpress.ru
-uralfd.ru
 uralfinance.ru
 uralprombank.ru
 uralsib.ru
