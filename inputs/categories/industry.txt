@@ -222,7 +222,6 @@ kurskgaz.ru
 kzgroup.ru
 kzmayak.ru
 kznamya.ru
-labmining.ru
 laspace.ru
 legion-am.ru
 len-cas.energo.ru
@@ -307,7 +306,6 @@ orel-oil.ru
 ornpz.ru
 ors-aero.ru
 ors-system.ru
-ostec-materials.ru
 owas.omk-it.ru
 ozmm-so.ru
 p.tkz.su
@@ -389,6 +387,7 @@ severstalssc.ru
 sevesk.ru
 sevmash.ru
 sfn-am.ru
+sibanthracite.ru
 sibintek-soft.ru
 sibintek.ru
 sibvinyl.ru
@@ -448,6 +447,7 @@ transneft.ru
 trubodetal.ru
 tsnsapozhok.ru
 tupolev.ru
+tver-gaz.ru
 tvernefteproduct.ru
 tverregiongaz.ru
 tvoy-domovoy.ru
@@ -455,6 +455,7 @@ uacrussia.ru
 uaz.ru
 uec-saturn.ru
 ufrkv.ru
+ugaz.ru
 uk-dif.ru
 uk-proekt.ru
 ukpir.ru
@@ -475,6 +476,7 @@ vcs.tgc11.ru
 vdk-spp.ru
 vks-expway-e.energo.ru
 vks-iva.energo.ru
+vlrg.ru
 vlzstoki.ru
 vlzvoda.ru
 vniigaz-cert.ru
@@ -517,6 +519,7 @@ xn--b1adaeba5bdflcgnh4bv.xn--p1ai
 xn--b1ajw.xn--p1ai
 xn--d1aqf.xn--p1ai
 xn--d1auahegc7h.xn--p1ai
+xn--e1apchgin9d.xn--p1ai
 xn--g1ao9b.xn--p1ai
 xn--h1ahecbk.xn--p1ai
 yakno.ru

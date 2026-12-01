@@ -6,6 +6,7 @@ alfapoint-loyalty.ru
 api-sravni.imp.prod.pdp.rgs.ru
 api.lamoda.ru
 arbor-vitae.ru
+arotech.ru
 ashmao.ru
 auth-service.fl-shop.ru
 autoplatform.ru
@@ -15,6 +16,7 @@ azgaz.ru
 cc-new-reserve.sbermegamarket.sigma.sbrf.ru
 cc-new.sbermegamarket.sigma.sbrf.ru
 chipdip.ru
+clrg.ru
 colnago.ru
 dealer-platform.ru
 depoplaza.ru
@@ -78,11 +80,14 @@ ozonteam.ru
 parfum.spb.ru
 partnerspro.ru
 planeta-mall.ru
+pruvme.ru
 r-ulybka.ru
 razz.ru
 refashion.ru
 retail-maxitest.ru
 rivegauche.ru
+rivoli-perfumery.ru
+rivoli.ru
 rwb.ru
 rwbautomation.ru
 rwbgeo.ru

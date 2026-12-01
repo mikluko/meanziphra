@@ -976,14 +976,6 @@
       "category": "telecom",
       "confidence": 0.95
     },
-    "name:bfmsk-test-files.brain-flow.ru": {
-      "category": "other",
-      "confidence": 0.66
-    },
-    "name:bfmsk-test.brain-flow.ru": {
-      "category": "other",
-      "confidence": 0.69
-    },
     "name:bi.gosuslugi.ru": {
       "category": "gov",
       "confidence": 1,
@@ -1453,6 +1445,10 @@
       "category": "other",
       "confidence": 0.95
     },
+    "name:cert.nuc-7ad330a4d8974ce6.respite-blossom.ru": {
+      "category": "other",
+      "confidence": 0.93
+    },
     "name:cert.nuc-7b1ade51fbf7433f.unforgettable-keenly.ru": {
       "category": "other",
       "confidence": 0.81
@@ -1472,6 +1468,10 @@
     "name:cert.nuc-85494b3e66a74f6f.unforgettable-keenly.ru": {
       "category": "other",
       "confidence": 0.87
+    },
+    "name:cert.nuc-879de3576eee494d.respite-blossom.ru": {
+      "category": "other",
+      "confidence": 0.94
     },
     "name:cert.nuc-89507e332fa24f69.respite-blossom.ru": {
       "category": "other",
@@ -1637,6 +1637,10 @@
       "category": "other",
       "confidence": 0.79
     },
+    "name:cert.nuc-bd7d83c5ba0b4669.genuine-productive.ru": {
+      "category": "other",
+      "confidence": 0.83
+    },
     "name:cert.nuc-c80ffd95198c44e0.unforgettable-keenly.ru": {
       "category": "other",
       "confidence": 0.86
@@ -1760,6 +1764,10 @@
     "name:cert.nuc-f43df2c9a57b4b8f.unforgettable-keenly.ru": {
       "category": "other",
       "confidence": 0.86
+    },
+    "name:cert.nuc-f539a8a8865d46ec.genuine-productive.ru": {
+      "category": "other",
+      "confidence": 0.76
     },
     "name:cert.nuc-f552f5f82c8b4b5e.unforgettable-keenly.ru": {
       "category": "other",
@@ -2131,10 +2139,6 @@
       "confidence": 0.46,
       "review": true
     },
-    "name:cpg-dg.money.mail.ru": {
-      "category": "internet",
-      "confidence": 0.81
-    },
     "name:cpg.money.mail.ru": {
       "category": "internet",
       "confidence": 0.76
@@ -2167,6 +2171,10 @@
       "category": "other",
       "confidence": 0.5,
       "review": true
+    },
+    "name:crm.npoetalon.ru": {
+      "category": "other",
+      "confidence": 0.68
     },
     "name:crm.strahovka35.ru": {
       "category": "banks",
@@ -2727,6 +2735,10 @@
     "name:dubna.home.megafon.ru": {
       "category": "telecom",
       "confidence": 0.94
+    },
+    "name:dubovblog.ru": {
+      "category": "other",
+      "confidence": 0.89
     },
     "name:ducip.megafon.ru": {
       "category": "telecom",
@@ -4384,6 +4396,10 @@
       "category": "telecom",
       "confidence": 0.94
     },
+    "name:kolagmk.ru": {
+      "category": "other",
+      "confidence": 0.89
+    },
     "name:komi.dev.home.megafon.ru": {
       "category": "telecom",
       "confidence": 0.98
@@ -4567,10 +4583,6 @@
     "name:kxte.ru": {
       "category": "other",
       "confidence": 0.81
-    },
-    "name:labmining.ru": {
-      "category": "industry",
-      "confidence": 0.7
     },
     "name:lad.vniitf.ru": {
       "category": "gov",
@@ -5837,6 +5849,10 @@
       "category": "other",
       "confidence": 0.93
     },
+    "name:nuc-0d175d6aacd04ac4.finest-recommendation.ru": {
+      "category": "other",
+      "confidence": 0.87
+    },
     "name:nuc-0ef6770179874e2f.exult-unparalleled.ru": {
       "category": "other",
       "confidence": 0.9
@@ -5860,6 +5876,10 @@
     "name:nuc-18805fa00af44e79.exult-unparalleled.ru": {
       "category": "other",
       "confidence": 0.9
+    },
+    "name:nuc-195d7c1ae5ad4eb6.prodigiously-outstrip.ru": {
+      "category": "other",
+      "confidence": 0.92
     },
     "name:nuc-1aa1c2ff82554826.exult-unparalleled.ru": {
       "category": "other",
@@ -5997,6 +6017,10 @@
       "category": "other",
       "confidence": 0.89
     },
+    "name:nuc-34188cdab4364920.finest-recommendation.ru": {
+      "category": "other",
+      "confidence": 0.87
+    },
     "name:nuc-361378b135f74afe.exult-unparalleled.ru": {
       "category": "other",
       "confidence": 0.89
@@ -6080,6 +6104,10 @@
     "name:nuc-41b55b1758764989.prodigiously-outstrip.ru": {
       "category": "other",
       "confidence": 0.92
+    },
+    "name:nuc-435e224decce47e5.prodigiously-outstrip.ru": {
+      "category": "other",
+      "confidence": 0.93
     },
     "name:nuc-43f0128b9ca24a37.profusion-nonviolence.ru": {
       "category": "other",
@@ -6229,6 +6257,10 @@
       "category": "other",
       "confidence": 0.9
     },
+    "name:nuc-6c62a2bf8ab84a5c.prodigiously-outstrip.ru": {
+      "category": "other",
+      "confidence": 0.91
+    },
     "name:nuc-6f23684210aa4469.prodigiously-outstrip.ru": {
       "category": "other",
       "confidence": 0.92
@@ -6365,6 +6397,10 @@
       "category": "other",
       "confidence": 0.92
     },
+    "name:nuc-9ad21476c8c54e7b.finest-recommendation.ru": {
+      "category": "other",
+      "confidence": 0.87
+    },
     "name:nuc-9f8a7dcd754e4653.finest-recommendation.ru": {
       "category": "other",
       "confidence": 0.87
@@ -6497,6 +6533,10 @@
       "category": "other",
       "confidence": 0.9
     },
+    "name:nuc-c1280172d0594ea0.prodigiously-outstrip.ru": {
+      "category": "other",
+      "confidence": 0.93
+    },
     "name:nuc-c2e825f48c534aa7.profusion-nonviolence.ru": {
       "category": "other",
       "confidence": 0.93
@@ -6520,6 +6560,10 @@
     "name:nuc-c54655fd4a67497a.profusion-nonviolence.ru": {
       "category": "other",
       "confidence": 0.93
+    },
+    "name:nuc-c5a51a9fc4a441bd.finest-recommendation.ru": {
+      "category": "other",
+      "confidence": 0.89
     },
     "name:nuc-c6f9280ed0114129.prodigiously-outstrip.ru": {
       "category": "other",
@@ -6964,11 +7008,6 @@
       "confidence": 0.54,
       "review": true
     },
-    "name:ostec-materials.ru": {
-      "category": "industry",
-      "confidence": 0.42,
-      "review": true
-    },
     "name:ostec-st.ru": {
       "category": "other",
       "confidence": 0.69
@@ -7028,10 +7067,6 @@
     "name:partner.test-middle.megafon.ru": {
       "category": "telecom",
       "confidence": 0.99
-    },
-    "name:patheternity.ru": {
-      "category": "other",
-      "confidence": 0.93
     },
     "name:pay-sandbox.ivi-mc.ru": {
       "category": "banks",
@@ -7320,6 +7355,10 @@
     "name:pnd-dp.test-middle.megafon.ru": {
       "category": "telecom",
       "confidence": 0.91
+    },
+    "name:pnd.middle.megafon.ru": {
+      "category": "telecom",
+      "confidence": 0.77
     },
     "name:pnd.test-middle.megafon.ru": {
       "category": "telecom",
@@ -9242,6 +9281,10 @@
       "confidence": 0.47,
       "review": true
     },
+    "name:test.tipirk.ru": {
+      "category": "other",
+      "confidence": 0.71
+    },
     "name:test1.certhub-beta.onecld.ru": {
       "category": "internet",
       "confidence": 0.39,
@@ -9666,6 +9709,10 @@
     "name:vid-technological.ru": {
       "category": "other",
       "confidence": 0.74
+    },
+    "name:video.dit.mos.ru": {
+      "category": "gov",
+      "confidence": 0.87
     },
     "name:video.netbynet.ru": {
       "category": "telecom",
@@ -11602,6 +11649,11 @@
       "confidence": 1,
       "org": "ФГБУ Федеральный центр охраны здоровья животных"
     },
+    "ogrn:1023301456903": {
+      "category": "industry",
+      "confidence": 1,
+      "org": "ООО Газпром межрегионгаз Владимир"
+    },
     "ogrn:1023301463503": {
       "category": "banks",
       "confidence": 1,
@@ -12306,6 +12358,11 @@
       "confidence": 1,
       "org": "JSC JSCIB Pochtobank"
     },
+    "ogrn:1025900512670": {
+      "category": "industry",
+      "confidence": 1,
+      "org": "АО Газпром газораспределение Пермь"
+    },
     "ogrn:1025900518533": {
       "category": "industry",
       "confidence": 0.98,
@@ -12713,6 +12770,11 @@
       "category": "industry",
       "confidence": 1,
       "org": "ООО Газпром межрегионгаз Тверь"
+    },
+    "ogrn:1026900564129": {
+      "category": "industry",
+      "confidence": 1,
+      "org": "АО Газпром газораспределение Тверь"
     },
     "ogrn:1027000002446": {
       "category": "banks",
@@ -17275,6 +17337,11 @@
       "review": true,
       "org": "ООО Геоскан"
     },
+    "ogrn:1079847017910": {
+      "category": "gov",
+      "confidence": 1,
+      "org": "Комитет по труду и занятости населения Санкт-Петербурга"
+    },
     "ogrn:1079847078453": {
       "category": "marketplaces",
       "confidence": 1,
@@ -20515,6 +20582,12 @@
       "confidence": 0.99,
       "org": "АКЦИОНЕРНОЕ ОБЩЕСТВО ПОЧТА РОССИИ"
     },
+    "ogrn:1197746002651": {
+      "category": "transport",
+      "confidence": 0.27,
+      "review": true,
+      "org": "ООО \"Единый Оператор\""
+    },
     "ogrn:1197746008712": {
       "category": "internet",
       "confidence": 1,
@@ -21605,6 +21678,11 @@
       "confidence": 0.44,
       "review": true,
       "org": "АО Спектр Инвест"
+    },
+    "ogrn:1237700760428": {
+      "category": "industry",
+      "confidence": 0.89,
+      "org": "ООО УПРАВЛЯЮЩАЯ КОМПАНИЯ СИБАНТРАЦИТ"
     },
     "ogrn:1237700790414": {
       "category": "banks",
