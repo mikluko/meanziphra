@@ -184,7 +184,6 @@ don-cloud.ru
 dr.mcs-cloud.ru
 drive-data.ru
 drive2.ru
-ds.r7.corp.znanierussia.ru
 dt1520.ru
 dzen.ru
 dzeninfra.ru
@@ -366,6 +365,7 @@ mailapps.ru
 mailking.ru
 mailrugroup.ru
 mailserver.ru
+makaroni.ru
 markdowntableeditor.ru
 markirovka.ru
 master-zak.ru
@@ -434,7 +434,6 @@ odkl.ru
 odnoklassniki.ru
 ofd-initpro.ru
 ofd-ya.ru
-oinet.ru
 ok.ru
 okapps.ru
 okcdn.ru
@@ -449,7 +448,6 @@ ortv.ru
 otais.ru
 otello.ru
 otisa.ru
-oviont.ru
 ozn-exchange.onecld.ru
 paas.local.onecld.ru
 partnerplatform.ru

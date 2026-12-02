@@ -33,7 +33,6 @@ admoblkaluga.ru
 admpgo.ru
 admsel.ru
 admtyumen.ru
-adygheya.ru
 agp.plagate.ru
 ai.gov.ru
 ai72.ru
@@ -169,11 +168,11 @@ digitalregion.ru
 digitalrk.ru
 digitalsar.ru
 dk-arhangel.stv.muzkult.ru
-dk-orlovka.stv.muzkult.ru
 dk-pokoy.stv.muzkult.ru
 dkbud.ru
 dkkrasoct.stv.muzkult.ru
 dkpraskoveya.stv.muzkult.ru
+dm-forpost.ru
 dm.rrcki.ru
 dmdev.rrcki.ru
 dmiam.rrcki.ru
@@ -634,6 +633,7 @@ petrozavodsk-mo.ru
 pgo-npa.ru
 pgs.rtlabs.ru
 pirogov-center.ru
+piuv.ru
 pkfoms.ru
 pkitrans.ru
 platform.gov.ru
@@ -746,6 +746,7 @@ school433spb.ru
 school445.ru
 school495.ru
 sciact.ru
+scpv.ru
 sed.fadm.gov.ru
 semenov.nnov.ru
 sev.gov.ru

@@ -6,6 +6,7 @@ alfapoint-loyalty.ru
 api-sravni.imp.prod.pdp.rgs.ru
 api.lamoda.ru
 arbor-vitae.ru
+architectdemidoff.ru
 arotech.ru
 ashmao.ru
 auth-service.fl-shop.ru
@@ -49,6 +50,7 @@ kubanfarm.ru
 kuper.ru
 lentagroup.ru
 linkwb.ru
+lpj-parfum.ru
 magnit-service.ru
 magnit.ru
 magnitlab.ru

@@ -599,6 +599,10 @@
       "category": "internet",
       "confidence": 0.62
     },
+    "name:argocd.dev.astra-monitoring.astralinux.ru": {
+      "category": "internet",
+      "confidence": 0.79
+    },
     "name:argocd.dev.lk.astra-team.ru": {
       "category": "internet",
       "confidence": 0.52,
@@ -824,6 +828,11 @@
       "confidence": 0.28,
       "review": true
     },
+    "name:b2bstage.ocs.ru": {
+      "category": "other",
+      "confidence": 0.42,
+      "review": true
+    },
     "name:b2c-dbofl-web-auth-test.domrfbank.ru": {
       "category": "banks",
       "confidence": 0.98
@@ -851,6 +860,10 @@
     "name:b2x.megafon.ru": {
       "category": "telecom",
       "confidence": 0.99
+    },
+    "name:b3.ndb24.ru": {
+      "category": "other",
+      "confidence": 0.68
     },
     "name:baas-rtk-test.mtsbank.ru": {
       "category": "banks",
@@ -1059,6 +1072,11 @@
       "category": "other",
       "confidence": 0.73
     },
+    "name:bsb.ocs.ru": {
+      "category": "other",
+      "confidence": 0.52,
+      "review": true
+    },
     "name:bt-dast-tracker.devsec.astralinux.ru": {
       "category": "internet",
       "confidence": 0.63
@@ -1245,6 +1263,10 @@
       "category": "other",
       "confidence": 0.85
     },
+    "name:cert.nuc-0ea1a55030054670.respite-blossom.ru": {
+      "category": "other",
+      "confidence": 0.94
+    },
     "name:cert.nuc-101919dbd39d4980.unforgettable-keenly.ru": {
       "category": "other",
       "confidence": 0.89
@@ -1348,6 +1370,10 @@
     "name:cert.nuc-43e1160091d8476b.tougher-astonishment.ru": {
       "category": "other",
       "confidence": 0.9
+    },
+    "name:cert.nuc-45c4957bc5804442.genuine-productive.ru": {
+      "category": "other",
+      "confidence": 0.83
     },
     "name:cert.nuc-45e3cefbee5c4b59.genuine-productive.ru": {
       "category": "other",
@@ -1461,9 +1487,17 @@
       "category": "other",
       "confidence": 0.87
     },
+    "name:cert.nuc-7f0e0c7c57164882.genuine-productive.ru": {
+      "category": "other",
+      "confidence": 0.83
+    },
     "name:cert.nuc-816b63f7fdfa43a9.tougher-astonishment.ru": {
       "category": "other",
       "confidence": 0.92
+    },
+    "name:cert.nuc-841408a9426f4575.respite-blossom.ru": {
+      "category": "other",
+      "confidence": 0.95
     },
     "name:cert.nuc-85494b3e66a74f6f.unforgettable-keenly.ru": {
       "category": "other",
@@ -2435,6 +2469,10 @@
       "confidence": 0.55,
       "review": true
     },
+    "name:ded-moroz-zakaz.ru": {
+      "category": "other",
+      "confidence": 0.85
+    },
     "name:delta-privod.ru": {
       "category": "other",
       "confidence": 0.58,
@@ -2718,11 +2756,6 @@
     "name:ds-samo-v2vproxy-prod01p.tcsbank.ru": {
       "category": "banks",
       "confidence": 1
-    },
-    "name:ds.r7.corp.znanierussia.ru": {
-      "category": "internet",
-      "confidence": 0.45,
-      "review": true
     },
     "name:ds.slavneft.ru": {
       "category": "industry",
@@ -3056,10 +3089,6 @@
     "name:fesskov.ru": {
       "category": "other",
       "confidence": 0.79
-    },
-    "name:fileexch.aspirelifestyles.ru": {
-      "category": "other",
-      "confidence": 0.85
     },
     "name:files-mfr.megafon.ru": {
       "category": "telecom",
@@ -4047,6 +4076,10 @@
       "category": "telecom",
       "confidence": 0.99
     },
+    "name:iva.tulamash.ru": {
+      "category": "other",
+      "confidence": 0.79
+    },
     "name:iva.tupolev.ru": {
       "category": "industry",
       "confidence": 0.9
@@ -4063,6 +4096,10 @@
     "name:izobilniy.home.megafon.ru": {
       "category": "telecom",
       "confidence": 0.95
+    },
+    "name:jabber.interrao.ru": {
+      "category": "industry",
+      "confidence": 0.91
     },
     "name:jazz.dev.sberdevices.ru": {
       "category": "banks",
@@ -4857,6 +4894,10 @@
       "category": "telecom",
       "confidence": 0.97
     },
+    "name:m.ndb24.ru": {
+      "category": "other",
+      "confidence": 0.68
+    },
     "name:m2m.megafon.ru": {
       "category": "telecom",
       "confidence": 1
@@ -4991,10 +5032,6 @@
       "confidence": 0.53,
       "review": true
     },
-    "name:mail.tulamash.ru": {
-      "category": "other",
-      "confidence": 0.76
-    },
     "name:mail.tverstandart.ru": {
       "category": "other",
       "confidence": 0.47,
@@ -5098,6 +5135,10 @@
     "name:max.aihor.ru": {
       "category": "other",
       "confidence": 0.66
+    },
+    "name:max.makendorf.ru": {
+      "category": "other",
+      "confidence": 0.94
     },
     "name:max.message-relay.ru": {
       "category": "other",
@@ -5510,10 +5551,6 @@
       "category": "gov",
       "confidence": 0.91
     },
-    "name:mx.comfort-max.ru": {
-      "category": "other",
-      "confidence": 0.86
-    },
     "name:mx.inforion.ru": {
       "category": "other",
       "confidence": 0.53,
@@ -5562,6 +5599,11 @@
       "category": "gov",
       "confidence": 0.7
     },
+    "name:my.sellplus.ru": {
+      "category": "other",
+      "confidence": 0.51,
+      "review": true
+    },
     "name:myavrmaxwebhook.ru": {
       "category": "other",
       "confidence": 0.73
@@ -5598,6 +5640,10 @@
     "name:n-urengoy.home.megafon.ru": {
       "category": "telecom",
       "confidence": 0.89
+    },
+    "name:n.19dx.ru": {
+      "category": "other",
+      "confidence": 0.81
     },
     "name:n8n.aironteh.ru": {
       "category": "other",
@@ -5641,6 +5687,10 @@
     "name:nc.kszn34.ru": {
       "category": "other",
       "confidence": 0.77
+    },
+    "name:ndb24.ru": {
+      "category": "other",
+      "confidence": 0.71
     },
     "name:nefteyugansk.dev.home.megafon.ru": {
       "category": "telecom",
@@ -5797,6 +5847,10 @@
       "category": "telecom",
       "confidence": 0.98
     },
+    "name:nuc-0105daa6fae14dec.finest-recommendation.ru": {
+      "category": "other",
+      "confidence": 0.85
+    },
     "name:nuc-01445c88c6204841.exult-unparalleled.ru": {
       "category": "other",
       "confidence": 0.93
@@ -5816,6 +5870,10 @@
     "name:nuc-0649eeb1b0b24bf8.profusion-nonviolence.ru": {
       "category": "other",
       "confidence": 0.92
+    },
+    "name:nuc-0664f34eb05e49cd.prodigiously-outstrip.ru": {
+      "category": "other",
+      "confidence": 0.93
     },
     "name:nuc-067ce8db1ffd4312.exult-unparalleled.ru": {
       "category": "other",
@@ -5860,6 +5918,10 @@
     "name:nuc-101355ca7a9a4c7e.profusion-nonviolence.ru": {
       "category": "other",
       "confidence": 0.9
+    },
+    "name:nuc-10664884d834476a.finest-recommendation.ru": {
+      "category": "other",
+      "confidence": 0.86
     },
     "name:nuc-109440aeeb2643b5.finest-recommendation.ru": {
       "category": "other",
@@ -6149,6 +6211,10 @@
       "category": "other",
       "confidence": 0.87
     },
+    "name:nuc-51f25a86fe214c76.prodigiously-outstrip.ru": {
+      "category": "other",
+      "confidence": 0.91
+    },
     "name:nuc-556507634a6f4f2d.exult-unparalleled.ru": {
       "category": "other",
       "confidence": 0.93
@@ -6164,6 +6230,10 @@
     "name:nuc-57591a3ead304f81.prodigiously-outstrip.ru": {
       "category": "other",
       "confidence": 0.93
+    },
+    "name:nuc-595b1de164dc4c42.prodigiously-outstrip.ru": {
+      "category": "other",
+      "confidence": 0.92
     },
     "name:nuc-59837a05d55e4316.prodigiously-outstrip.ru": {
       "category": "other",
@@ -6525,6 +6595,10 @@
       "category": "other",
       "confidence": 0.89
     },
+    "name:nuc-be1b4256e870456e.finest-recommendation.ru": {
+      "category": "other",
+      "confidence": 0.89
+    },
     "name:nuc-befb4c9fd46d4214.exult-unparalleled.ru": {
       "category": "other",
       "confidence": 0.86
@@ -6644,6 +6718,10 @@
     "name:nuc-df727f3ed660495a.finest-recommendation.ru": {
       "category": "other",
       "confidence": 0.86
+    },
+    "name:nuc-e036b43b4a404351.finest-recommendation.ru": {
+      "category": "other",
+      "confidence": 0.87
     },
     "name:nuc-e06370b7298c40c5.prodigiously-outstrip.ru": {
       "category": "other",
@@ -6985,14 +7063,6 @@
       "category": "other",
       "confidence": 0.49,
       "review": true
-    },
-    "name:ostec-cleaning.ru": {
-      "category": "other",
-      "confidence": 0.87
-    },
-    "name:ostec-dispensing.ru": {
-      "category": "other",
-      "confidence": 0.76
     },
     "name:ostec-electro.ru": {
       "category": "other",
@@ -8185,10 +8255,6 @@
       "category": "banks",
       "confidence": 0.68
     },
-    "name:sber001.aspirelifestyles.ru": {
-      "category": "banks",
-      "confidence": 0.85
-    },
     "name:sber3d.ru": {
       "category": "banks",
       "confidence": 0.87
@@ -8201,6 +8267,23 @@
     "name:sbp-online.econombank.ru": {
       "category": "banks",
       "confidence": 1
+    },
+    "name:sbp-payout.ndb24.ru": {
+      "category": "banks",
+      "confidence": 0.84
+    },
+    "name:sbp-test-dbo.ndb24.ru": {
+      "category": "other",
+      "confidence": 0.71
+    },
+    "name:sbp-test.ndb24.ru": {
+      "category": "other",
+      "confidence": 0.66
+    },
+    "name:sbp.ndb24.ru": {
+      "category": "other",
+      "confidence": 0.59,
+      "review": true
     },
     "name:sbp.nkbank.ru": {
       "category": "banks",
@@ -8976,6 +9059,10 @@
       "confidence": 0.3,
       "review": true
     },
+    "name:supp.egisz.rosminzdrav.ru": {
+      "category": "gov",
+      "confidence": 0.97
+    },
     "name:suprchel.vm.ascon.ru": {
       "category": "other",
       "confidence": 0.45,
@@ -9315,6 +9402,11 @@
       "category": "banks",
       "confidence": 0.9
     },
+    "name:testconnector.b2b.ocs.ru": {
+      "category": "other",
+      "confidence": 0.38,
+      "review": true
+    },
     "name:testcr8.novikom.ru": {
       "category": "other",
       "confidence": 0.71
@@ -9630,10 +9722,6 @@
       "category": "banks",
       "confidence": 0.91
     },
-    "name:vahpesto.ru": {
-      "category": "other",
-      "confidence": 0.9
-    },
     "name:validator.dev.lk.astra-team.ru": {
       "category": "internet",
       "confidence": 0.41,
@@ -9662,6 +9750,10 @@
     "name:vc.sberdevices.ru": {
       "category": "banks",
       "confidence": 0.69
+    },
+    "name:vcs.uc.interrao.ru": {
+      "category": "industry",
+      "confidence": 0.84
     },
     "name:vcs1.domrfbank.ru": {
       "category": "banks",
@@ -10240,10 +10332,6 @@
       "category": "other",
       "confidence": 0.77
     },
-    "name:www.latrenta.ru": {
-      "category": "other",
-      "confidence": 0.84
-    },
     "name:www.lexgarant.ru": {
       "category": "other",
       "confidence": 0.91
@@ -10744,11 +10832,6 @@
       "confidence": 1,
       "org": "ГБО ДО РА «ДШИ №1»"
     },
-    "ogrn:1020100703523": {
-      "category": "gov",
-      "confidence": 1,
-      "org": "Администрация Главы РА и Кабинета Министров РА"
-    },
     "ogrn:1020100707318": {
       "category": "industry",
       "confidence": 1,
@@ -11064,11 +11147,6 @@
       "category": "gov",
       "confidence": 1,
       "org": "Министрество здравоохранения Республики Хакасия"
-    },
-    "ogrn:1021900525250": {
-      "category": "transport",
-      "confidence": 0.98,
-      "org": "МУП Троллейбусное управление"
     },
     "ogrn:1021900676236": {
       "category": "gov",
@@ -12127,6 +12205,11 @@
       "confidence": 0.76,
       "org": "School-21"
     },
+    "ogrn:1025300782759": {
+      "category": "industry",
+      "confidence": 1,
+      "org": "ООО Газпром межрегионгаз Великий Новгород"
+    },
     "ogrn:1025300788094": {
       "category": "gov",
       "confidence": 1,
@@ -13084,11 +13167,6 @@
       "category": "banks",
       "confidence": 1,
       "org": "АЛОР+"
-    },
-    "ogrn:1027700076051": {
-      "category": "internet",
-      "confidence": 0.77,
-      "org": "Акционерное Общество ОВИОНТ ИНФОРМ"
     },
     "ogrn:1027700077668": {
       "category": "gov",
@@ -14069,6 +14147,12 @@
       "confidence": 1,
       "org": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ИНВЕСТТОРГБАНК\""
     },
+    "ogrn:1027739548660": {
+      "category": "internet",
+      "confidence": 0.21,
+      "review": true,
+      "org": "АО ИНФОЛИНК"
+    },
     "ogrn:1027739553764": {
       "category": "banks",
       "confidence": 1,
@@ -14849,6 +14933,11 @@
       "category": "gov",
       "confidence": 0.74,
       "org": "ГБУ Архангельской области «Архтелецентр»"
+    },
+    "ogrn:1033265000526": {
+      "category": "industry",
+      "confidence": 1,
+      "org": "АО Газпром газораспределение Брянск"
     },
     "ogrn:1033301803919": {
       "category": "industry",
@@ -16253,6 +16342,11 @@
       "confidence": 1,
       "org": "Управление Роспотребнадзора по Республике Бурятия"
     },
+    "ogrn:1050302662300": {
+      "category": "gov",
+      "confidence": 1,
+      "org": "ФБУЗ «Центр гигиены и эпидемиологии в Республике Бурятия»"
+    },
     "ogrn:1050400665193": {
       "category": "transport",
       "confidence": 1,
@@ -16865,6 +16959,11 @@
       "category": "industry",
       "confidence": 1,
       "org": "АО Алтайэнергосбыт"
+    },
+    "ogrn:1062301013851": {
+      "category": "gov",
+      "confidence": 0.9,
+      "org": "ГБУ КК \"СЦПВС\""
     },
     "ogrn:1062646015959": {
       "category": "gov",
@@ -18229,11 +18328,6 @@
       "confidence": 1,
       "org": "МБУК «ДК» с. Архангельского"
     },
-    "ogrn:1112651032581": {
-      "category": "gov",
-      "confidence": 1,
-      "org": "МБУК «ДК» с. Орловка БМО СК"
-    },
     "ogrn:1112651036079": {
       "category": "gov",
       "confidence": 0.97,
@@ -18270,6 +18364,11 @@
       "confidence": 0.55,
       "review": true,
       "org": "RedLine"
+    },
+    "ogrn:1113850006676": {
+      "category": "transport",
+      "confidence": 1,
+      "org": "АО Международный Аэропорт Иркутск"
     },
     "ogrn:1114025006160": {
       "category": "industry",
@@ -21425,6 +21524,11 @@
       "confidence": 0.63,
       "org": "ППК \"Роскадастр\""
     },
+    "ogrn:1227700750860": {
+      "category": "banks",
+      "confidence": 0.89,
+      "org": "АО ПРАГМАТИКС УПРАВЛЕНИЕ АКТИВАМИ"
+    },
     "ogrn:1227700776038": {
       "category": "other",
       "confidence": 0.49,
@@ -21978,11 +22082,6 @@
       "category": "internet",
       "confidence": 0.6,
       "org": "JSC IC Horizon"
-    },
-    "ogrn:1247700658171": {
-      "category": "banks",
-      "confidence": 0.98,
-      "org": "АО АВИТО ФИНАНС"
     },
     "ogrn:1247700755092": {
       "category": "internet",

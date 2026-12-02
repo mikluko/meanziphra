@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.48] - 2026-12-02
+
+### Changed
+
+- Добавлено и удалено доменов по категориям:
+
+  ```text
+  banks:         +2 / -2
+  gov:           +3 / -2
+  industry:      +3 / -0
+  internet:      +1 / -3
+  marketplaces:  +2 / -0
+  other:        +18 / -7
+  transport:     +1 / -1
+  ```
+
 ## [0.5.47] - 2026-12-01
 
 ### Changed
@@ -744,7 +760,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Релиз публикует `anchor.crt` и `cat-<категория>.crt`, выпущенные с эфемерным ключом, с аттестацией сборки.
 - `config.example.yaml` описывает все поля конфига.
 
-[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.47...HEAD
+[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.48...HEAD
+[0.5.48]: https://github.com/mikluko/meanziphra/compare/v0.5.47...v0.5.48
 [0.5.47]: https://github.com/mikluko/meanziphra/compare/v0.5.46...v0.5.47
 [0.5.46]: https://github.com/mikluko/meanziphra/compare/v0.5.45...v0.5.46
 [0.5.45]: https://github.com/mikluko/meanziphra/compare/v0.5.44...v0.5.45

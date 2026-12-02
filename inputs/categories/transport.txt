@@ -54,6 +54,7 @@ gitlab.szd.stcnet.ru
 gsfrb.ru
 hospital70.ru
 hotelpost.ru
+iktport.ru
 kabardinka-metro.ru
 kronshtadt.ru
 kupibilet70.ru
@@ -114,7 +115,6 @@ taxtc.ru
 test.metro-cc.ru
 travelmore.ru
 trcont.ru
-trolleybus-abakan.ru
 ttransp.ru
 u6.ru
 uralairlines.ru

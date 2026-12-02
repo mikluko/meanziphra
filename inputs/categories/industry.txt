@@ -172,6 +172,7 @@ goznakinvest.ru
 gpb-ee.ru
 gpnbonus.ru
 gpnmarket.ru
+gro32.ru
 gro48.ru
 himic.ru
 hiteknsk.ru
@@ -244,6 +245,7 @@ mail.tdzs.ru
 malachite-spb.ru
 mattermost.avangard.ru
 mbf.avangard.ru
+md404.ru
 meatterminal.ru
 med-vdk.ru
 meeting-mgw.avangard.ru
@@ -277,6 +279,7 @@ nornickel.ru
 nornik.ru
 novatek-spgt.ru
 novatek44.ru
+novmrg.ru
 npk-spp.ru
 npk.ru
 npo-saturn.ru
