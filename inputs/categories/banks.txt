@@ -691,6 +691,7 @@ mfk-bank.ru
 mgn-city.ru
 mir-platform.ru
 mir.chelind.ru
+mira.sberdevices.ru
 miragelk.mirconnect.ru
 miragelk.stg.mirconnect.ru
 mirconsciousness.rambler.ru
@@ -741,6 +742,7 @@ nationalclearingcentre.ru
 nbdbank.ru
 nbsrf.ru
 nccb.ru
+ndb24.ru
 new-top100.rambler.ru
 nexsus-rpa.sberbank-service.ru
 nib-samara.ru
@@ -1019,7 +1021,6 @@ sbidea.ru
 sbionline.ru
 sblabs.ru
 sbnk.ru
-sbp-payout.ndb24.ru
 sbpgpb.ru
 sbrf-capital.ru
 sbrf-cib.ru

@@ -553,6 +553,7 @@ mvfd1.ru
 my-internet.phoenix-dnr.ru
 my.phoenix-dnr.ru
 mydocuments11.ru
+mz12.ru
 mz19.ru
 mz26.ru
 mziork.ru
@@ -942,6 +943,7 @@ xn--64-9kcqos4c1d.xn--p1ai
 xn--74-6kci4axilj.xn--p1ai
 xn--74-6kciaruz2adlrkd2m.xn--p1ai
 xn--74-glcazquyatc.xn--p1ai
+xn--80aa4ahug.xn--p1ai
 xn--80aaa6cmfh0a9d.xn--p1ai
 xn--80aaaa1bhnclcci1cl5c4ep.xn--p1ai
 xn--80aaaaa8apkclyb4a2at.xn--p1ai
