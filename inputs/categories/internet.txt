@@ -140,7 +140,6 @@ crpt.ru
 crptech.ru
 cryptopro.ru
 cstream.ru
-ctrl.datacloud.itphx.ru
 cts1-test.ast-innovation.ru
 cts2-test.ast-innovation.ru
 curious.ru

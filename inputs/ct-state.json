@@ -1,9 +1,9 @@
 {
   "logs": {
-    "https://26.ctlog.digital.gov.ru/2026/": 9400,
-    "https://27.ctlog.digital.gov.ru/2027/": 15284,
+    "https://26.ctlog.digital.gov.ru/2026/": 9401,
+    "https://27.ctlog.digital.gov.ru/2027/": 15397,
     "https://ctlog2026.mail.ru/nca2026/": 10282,
-    "https://ctlog2027.mail.ru/nca2027/": 16024
+    "https://ctlog2027.mail.ru/nca2027/": 16152
   },
   "names": {
     "0001cmnode01.msk.mts.ru": {
@@ -438,12 +438,6 @@
       "inn": "7702045051",
       "ogrn": "1027739053704"
     },
-    "2048c.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "2090000.ru": {
       "not_after": "2027-07-02",
       "org": "OOO Novotelecom",
@@ -695,6 +689,12 @@
       "org": "ООО «Газпром газораспределение Волгоград»",
       "inn": "3455052505",
       "ogrn": "1163443077621"
+    },
+    "34regiongaz.ru": {
+      "not_after": "2027-12-02",
+      "org": "ООО Газпром межрегионгаз Волгоград",
+      "inn": "3445045202",
+      "ogrn": "1023403844441"
     },
     "35.rospotrebnadzor.ru": {
       "not_after": "2027-08-27",
@@ -1482,6 +1482,9 @@
     "ac-grafana-bitrix.dds.astralinux.ru": {
       "not_after": "2027-02-22"
     },
+    "ac-grafana-khd.dds.astralinux.ru": {
+      "not_after": "2027-03-02"
+    },
     "ac-grafana-rupost.dds.astralinux.ru": {
       "not_after": "2027-02-22"
     },
@@ -1757,6 +1760,12 @@
       "org": "AO Alfa-Bank",
       "inn": "7728168971",
       "ogrn": "1027700067328"
+    },
+    "acs-test.bcs.ru": {
+      "not_after": "2027-12-02",
+      "org": "BrokerCreditService Ltd",
+      "inn": "5406121446",
+      "ogrn": "1025402459334"
     },
     "acs-test.rsb.ru": {
       "not_after": "2027-03-12",
@@ -2484,12 +2493,6 @@
       "inn": "7707083893",
       "ogrn": "1027700132195"
     },
-    "admin.spasibo.digital": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "admin.ssp-preprod.severstalssc.com": {
       "not_after": "2027-08-27",
       "org": "Severstal-infocom JSC",
@@ -3047,12 +3050,6 @@
       "org": "VTB Bank (PJSC)",
       "inn": "7702070139",
       "ogrn": "1027739609391"
-    },
-    "agw.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "ahml.com": {
       "not_after": "2027-08-06",
@@ -4275,6 +4272,9 @@
       "org": "Sberbank of Russia",
       "inn": "7707083893",
       "ogrn": "1027700132195"
+    },
+    "analytics.zefirki.net": {
+      "not_after": "2027-03-02"
     },
     "andoc.ru": {
       "not_after": "2026-12-03"
@@ -5887,12 +5887,6 @@
       "inn": "7706812159",
       "ogrn": "1147746831352"
     },
-    "api2.spasibobonus.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "api4pao.client.sbertech.ru": {
       "not_after": "2027-05-18",
       "org": "АО СберТех",
@@ -6358,12 +6352,6 @@
       "inn": "7743001840",
       "ogrn": "1027739850962"
     },
-    "appserv.cplsb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "appsgeotron.spacecorp.ru": {
       "not_after": "2027-07-02",
       "org": "Joint Stock Company Russian Space Systems",
@@ -6692,7 +6680,7 @@
       "ogrn": "1173256011169"
     },
     "arhofoms.ru": {
-      "not_after": "2026-12-16",
+      "not_after": "2027-12-02",
       "org": "ТФОМС АО",
       "inn": "2901010086",
       "ogrn": "1022900520422"
@@ -7477,6 +7465,12 @@
       "inn": "7710474375",
       "ogrn": "1047702026701"
     },
+    "auth-ext.usvc.bcs.ru": {
+      "not_after": "2027-12-02",
+      "org": "BrokerCreditService Ltd",
+      "inn": "5406121446",
+      "ogrn": "1025402459334"
+    },
     "auth-gigaagent.dev.sberdevices.ru": {
       "not_after": "2027-02-19"
     },
@@ -7853,7 +7847,7 @@
       "ogrn": "1027700167110"
     },
     "authd-pd.domrfbank.ru": {
-      "not_after": "2027-02-07"
+      "not_after": "2027-03-02"
     },
     "authd-stage.domrfbank.ru": {
       "not_after": "2027-02-07"
@@ -8051,7 +8045,7 @@
       "ogrn": "1224400001506"
     },
     "autodiscover.arhofoms.ru": {
-      "not_after": "2026-12-16",
+      "not_after": "2027-12-02",
       "org": "ТФОМС АО",
       "inn": "2901010086",
       "ogrn": "1022900520422"
@@ -10439,7 +10433,10 @@
       "ogrn": "1027739053704"
     },
     "baas-rtk-test.mtsbank.ru": {
-      "not_after": "2027-02-16"
+      "not_after": "2027-12-02",
+      "org": "ПАО МТС-Банк",
+      "inn": "7702045051",
+      "ogrn": "1027739053704"
     },
     "baas-rtk.mtsbank.ru": {
       "not_after": "2027-08-03",
@@ -10518,12 +10515,6 @@
       "org": "ООО Эй энд Эй",
       "inn": "7730557534",
       "ogrn": "5077746280057"
-    },
-    "backend.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "backoffice.mws.ru": {
       "not_after": "2027-10-16",
@@ -11651,12 +11642,6 @@
       "inn": "7707083893",
       "ogrn": "1027700132195"
     },
-    "bi.cplsb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "bi.demo-service.thehrp.ru": {
       "not_after": "2027-06-09",
       "org": "Sberbank",
@@ -12399,12 +12384,6 @@
       "inn": "1001181633",
       "ogrn": "1061001070041"
     },
-    "bitrix.sbspasibo.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "bitrix.upz.ru": {
       "not_after": "2027-11-24",
       "org": "АКЦИОНЕРНОЕ ОБЩЕСТВО УРАЛЬСКИЙ ПРИБОРОСТРОИТЕЛЬНЫЙ ЗАВОД",
@@ -12669,6 +12648,12 @@
       "inn": "9709078370",
       "ogrn": "1227700098009"
     },
+    "bnprofi.ru": {
+      "not_after": "2027-12-02",
+      "org": "ПАО АНК «БАШНЕФТЬ»",
+      "inn": "0274051582",
+      "ogrn": "1020202555240"
+    },
     "bnr.tricolor.ru": {
       "not_after": "2027-10-19",
       "org": "NAO National Satellite Company",
@@ -12779,12 +12764,6 @@
       "org": "NAO National Satellite Company",
       "inn": "7733547365",
       "ogrn": "1057747513680"
-    },
-    "bonus-sber.spasibobonus.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "bonus-spasibo.ru": {
       "not_after": "2027-10-23",
@@ -13984,7 +13963,7 @@
       "not_after": "2027-01-24"
     },
     "ca.megafon.ru": {
-      "not_after": "2027-01-19"
+      "not_after": "2027-03-02"
     },
     "ca.rambler.ru": {
       "not_after": "2027-07-14",
@@ -14407,7 +14386,7 @@
       "ogrn": "1027809169585"
     },
     "car-broker.ru": {
-      "not_after": "2026-12-22",
+      "not_after": "2027-12-02",
       "org": "LLC Avtozaim",
       "inn": "4401051345",
       "ogrn": "1054408615470"
@@ -15870,6 +15849,12 @@
     "cert.nuc-05ab380190fd4ca2.tougher-astonishment.ru": {
       "not_after": "2027-02-17"
     },
+    "cert.nuc-05c32b2e489b437b.respite-blossom.ru": {
+      "not_after": "2027-03-02"
+    },
+    "cert.nuc-0652bd7454424eca.unforgettable-keenly.ru": {
+      "not_after": "2027-03-02"
+    },
     "cert.nuc-07957d58d91e47fd.marveled-astonish.online": {
       "not_after": "2026-12-30"
     },
@@ -15896,6 +15881,9 @@
     },
     "cert.nuc-197bdd0562124765.tougher-astonishment.ru": {
       "not_after": "2027-02-25"
+    },
+    "cert.nuc-1c85ff9d95104492.tougher-astonishment.ru": {
+      "not_after": "2027-03-02"
     },
     "cert.nuc-20b716ecc26942a7.respite-blossom.ru": {
       "not_after": "2027-02-21"
@@ -15989,6 +15977,9 @@
     },
     "cert.nuc-4d57091c2d664758.unforgettable-keenly.ru": {
       "not_after": "2027-02-21"
+    },
+    "cert.nuc-4e1aff5a0f964954.genuine-productive.ru": {
+      "not_after": "2027-03-02"
     },
     "cert.nuc-4e314d3d7dda4ed5.unforgettable-keenly.ru": {
       "not_after": "2027-02-17"
@@ -16085,6 +16076,9 @@
     },
     "cert.nuc-85494b3e66a74f6f.unforgettable-keenly.ru": {
       "not_after": "2027-02-18"
+    },
+    "cert.nuc-879b84083c534cbd.unforgettable-keenly.ru": {
+      "not_after": "2027-03-02"
     },
     "cert.nuc-879de3576eee494d.respite-blossom.ru": {
       "not_after": "2027-02-28"
@@ -16203,6 +16197,9 @@
     "cert.nuc-bc148d7841e247c3.genuine-productive.ru": {
       "not_after": "2027-02-26"
     },
+    "cert.nuc-bc64b21048604017.respite-blossom.ru": {
+      "not_after": "2027-03-02"
+    },
     "cert.nuc-bcc7658760304167.tougher-astonishment.ru": {
       "not_after": "2027-02-20"
     },
@@ -16236,6 +16233,9 @@
     "cert.nuc-cdfefee615a348cf.genuine-productive.ru": {
       "not_after": "2027-02-25"
     },
+    "cert.nuc-cfa3964276a14f40.tougher-astonishment.ru": {
+      "not_after": "2027-03-02"
+    },
     "cert.nuc-cfeff8dd64ab40cd.tougher-astonishment.ru": {
       "not_after": "2027-02-14"
     },
@@ -16262,6 +16262,12 @@
     },
     "cert.nuc-d93b10805c7b4f17.respite-blossom.ru": {
       "not_after": "2027-02-23"
+    },
+    "cert.nuc-d9688d5d953645b6.unforgettable-keenly.ru": {
+      "not_after": "2027-03-02"
+    },
+    "cert.nuc-da5b104e10214702.respite-blossom.ru": {
+      "not_after": "2027-03-02"
     },
     "cert.nuc-dad4a2b9ddff41a3.respite-blossom.ru": {
       "not_after": "2027-02-23"
@@ -16341,17 +16347,14 @@
     "cert.nuc-fe5bfa48723e4d3c.tougher-astonishment.ru": {
       "not_after": "2027-02-18"
     },
+    "cert.nuc-ffd2f65641e24618.respite-blossom.ru": {
+      "not_after": "2027-03-02"
+    },
     "cert.sbertv.ru": {
       "not_after": "2027-11-06",
       "org": "Sberbank",
       "inn": "7707083893",
       "ogrn": "1027700132195"
-    },
-    "cert.spasibo.digital": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "cert9.ext-www-staging.megafon.ru": {
       "not_after": "2026-12-03"
@@ -17738,12 +17741,6 @@
       "org": "Cloud.ru LLC",
       "inn": "7736279160",
       "ogrn": "5167746080057"
-    },
-    "clientrix.cplsb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "clients.lenenergo.ru": {
       "not_after": "2027-10-28",
@@ -19605,12 +19602,6 @@
       "inn": "7702770003",
       "ogrn": "1117746689840"
     },
-    "cpl-prc-prom.sigma.sbrf.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "cpl-prc-psi.sigma.sbrf.ru": {
       "not_after": "2027-09-22",
       "org": "JSC Centre of Loyalty Programs",
@@ -20154,9 +20145,6 @@
     "crm.strahovka35.ru": {
       "not_after": "2026-12-19"
     },
-    "crm.swimly.ru": {
-      "not_after": "2026-12-02"
-    },
     "crm.u6.ru": {
       "not_after": "2027-07-30",
       "org": "ОАО АК Уральские авиалинии",
@@ -20346,6 +20334,9 @@
       "inn": "7743001840",
       "ogrn": "1027739850962"
     },
+    "csacc-fd08-cloud.dc.adc.aip.ooo": {
+      "not_after": "2027-03-02"
+    },
     "csat.ru": {
       "not_after": "2027-06-29",
       "org": "АО Цезарь Сателлит",
@@ -20492,12 +20483,6 @@
     },
     "ctio-frn.spb.ru": {
       "not_after": "2027-07-22"
-    },
-    "ctrl.datacloud.itphx.ru": {
-      "not_after": "2026-12-02"
-    },
-    "ctrl.datacloud.t1-cloud.ru": {
-      "not_after": "2026-12-02"
     },
     "cts-back-t-cl.msg.gpb.ru": {
       "not_after": "2027-07-30",
@@ -20890,6 +20875,12 @@
       "inn": "9715274292",
       "ogrn": "1167746884348"
     },
+    "cyberscore.bcs.ru": {
+      "not_after": "2027-12-02",
+      "org": "BrokerCreditService Ltd",
+      "inn": "5406121446",
+      "ogrn": "1025402459334"
+    },
     "cybersec-dev.megafon.ru": {
       "not_after": "2026-12-16"
     },
@@ -20898,6 +20889,12 @@
     },
     "cybersec-rc.megafon.ru": {
       "not_after": "2026-12-16"
+    },
+    "cybersec.bcs.ru": {
+      "not_after": "2027-12-02",
+      "org": "BrokerCreditService Ltd",
+      "inn": "5406121446",
+      "ogrn": "1025402459334"
     },
     "cybersec.megafon.ru": {
       "not_after": "2027-02-10"
@@ -21481,6 +21478,9 @@
       "inn": "7733547365",
       "ogrn": "1057747513680"
     },
+    "dc.adc.aip.ooo": {
+      "not_after": "2027-03-02"
+    },
     "dc.otpbank.ru": {
       "not_after": "2027-08-17",
       "org": "Акционерное общество ОТП Банк",
@@ -21988,12 +21988,6 @@
       "inn": "7707049388",
       "ogrn": "1027700198767"
     },
-    "demo.spasibobonus.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "demo1.hycl.ru": {
       "not_after": "2027-10-22",
       "org": "Cloud.ru LLC",
@@ -22152,12 +22146,6 @@
       "org": "Sberbank-Factoring-LLC",
       "inn": "7802754982",
       "ogrn": "1117847260794"
-    },
-    "dev-gmp.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "dev-gtw.sberdevices.ru": {
       "not_after": "2027-10-23",
@@ -24343,18 +24331,6 @@
       "inn": "7734111035",
       "ogrn": "1027739576006"
     },
-    "dm.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "dm22.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "dmclk.ru": {
       "not_after": "2027-07-22",
       "org": "ООО Домклик",
@@ -25274,7 +25250,7 @@
       "ogrn": "1149102066740"
     },
     "drip.bdmz.ru": {
-      "not_after": "2027-11-17",
+      "not_after": "2027-12-02",
       "org": "ПАО «Банк «Санкт-Петербург»",
       "inn": "7831000027",
       "ogrn": "1027800000140"
@@ -26643,8 +26619,8 @@
       "ogrn": "1067746978463"
     },
     "efbank.ru": {
-      "not_after": "2027-01-16",
-      "org": "Evrofinance Mosnarbank",
+      "not_after": "2027-12-02",
+      "org": "Mosnarbank",
       "inn": "7703115760",
       "ogrn": "1027700565970"
     },
@@ -26848,6 +26824,18 @@
       "org": "PJSC Rostelecom",
       "inn": "7707049388",
       "ogrn": "1027700198767"
+    },
+    "eisup-web1-p.rosneft.ru": {
+      "not_after": "2027-12-02",
+      "org": "ООО ИК «СИБИНТЕК»",
+      "inn": "7708119944",
+      "ogrn": "1027700251314"
+    },
+    "eisup-web1-q.rosneft.ru": {
+      "not_after": "2027-12-02",
+      "org": "ООО ИК «СИБИНТЕК»",
+      "inn": "7708119944",
+      "ogrn": "1027700251314"
     },
     "ejik.site": {
       "not_after": "2027-07-07"
@@ -27779,6 +27767,12 @@
       "inn": "7300032408",
       "ogrn": "1247300004380"
     },
+    "eq.bcs.ru": {
+      "not_after": "2027-12-02",
+      "org": "BrokerCreditService Ltd",
+      "inn": "5406121446",
+      "ogrn": "1025402459334"
+    },
     "eq.domrfbank.ru": {
       "not_after": "2027-02-09"
     },
@@ -28475,7 +28469,7 @@
       "ogrn": "1022302380638"
     },
     "exch.id.arhofoms.ru": {
-      "not_after": "2026-12-16",
+      "not_after": "2027-12-02",
       "org": "ТФОМС АО",
       "inn": "2901010086",
       "ogrn": "1022900520422"
@@ -29225,7 +29219,7 @@
       "ogrn": "1022300003703"
     },
     "factoring.megafon.ru": {
-      "not_after": "2027-01-21"
+      "not_after": "2027-03-02"
     },
     "factoring.mtsbank.ru": {
       "not_after": "2027-08-03",
@@ -29442,6 +29436,9 @@
       "org": "AO FK Zenit",
       "inn": "7812005799",
       "ogrn": "1027810329095"
+    },
+    "fd08-cloud.dc.adc.aip.ooo": {
+      "not_after": "2027-03-02"
     },
     "fdom.su": {
       "not_after": "2027-06-15",
@@ -31125,12 +31122,6 @@
       "inn": "3123455490",
       "ogrn": "1193123015250"
     },
-    "game3.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "games-admin.odkl.ru": {
       "not_after": "2027-07-27",
       "org": "VK LLC",
@@ -31139,12 +31130,6 @@
     },
     "games-admin.ok.ru": {
       "not_after": "2026-12-16"
-    },
-    "games-bot.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "games.mail.ru": {
       "not_after": "2027-08-06",
@@ -31315,7 +31300,7 @@
       "ogrn": "1027700132195"
     },
     "gateway-domapi.domrfbank.ru": {
-      "not_after": "2027-02-09"
+      "not_after": "2027-03-02"
     },
     "gateway.chat.msbapps.ru": {
       "not_after": "2027-08-19"
@@ -31369,7 +31354,7 @@
       "ogrn": "1027700262270"
     },
     "gateway.test.domapi.domrfbank.ru": {
-      "not_after": "2027-02-09"
+      "not_after": "2027-03-02"
     },
     "gavo.arsvo.ru": {
       "not_after": "2027-04-17",
@@ -32337,12 +32322,6 @@
       "inn": "7709006125",
       "ogrn": "1037700067327"
     },
-    "gitlab.cplsb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "gitlab.education.tbank.ru": {
       "not_after": "2027-01-24"
     },
@@ -33123,12 +33102,6 @@
       "inn": "7702770003",
       "ogrn": "1117746689840"
     },
-    "grafana.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "grampus-int.alfabank.ru": {
       "not_after": "2027-11-06",
       "org": "AO Alfa-Bank",
@@ -33506,12 +33479,6 @@
       "inn": "7707083893",
       "ogrn": "1027700132195"
     },
-    "guest-wifi.sbrf.ru": {
-      "not_after": "2026-12-02",
-      "org": "Sberbank",
-      "inn": "7707083893",
-      "ogrn": "1027700132195"
-    },
     "guest.net.gazprombank.ru": {
       "not_after": "2027-06-18",
       "org": "Gazprombank Joint Stock Company",
@@ -33859,7 +33826,7 @@
       "not_after": "2027-02-19"
     },
     "h.vtb.ru": {
-      "not_after": "2027-01-01"
+      "not_after": "2027-03-02"
     },
     "h1-if.vtb.ru": {
       "not_after": "2027-08-03",
@@ -34938,6 +34905,12 @@
       "inn": "6163011391",
       "ogrn": "1026100001949"
     },
+    "hotspot.rezonit.ru": {
+      "not_after": "2027-12-02",
+      "org": "ООО \"Резонит\"",
+      "inn": "5044031157",
+      "ogrn": "1037739154870"
+    },
     "household.inkey.rt.ru": {
       "not_after": "2027-07-09",
       "org": "PJSC Rostelecom",
@@ -35015,6 +34988,12 @@
       "org": "Sberbank",
       "inn": "7707083893",
       "ogrn": "1027700132195"
+    },
+    "hr-link.bcs.ru": {
+      "not_after": "2027-12-02",
+      "org": "BrokerCreditService Ltd",
+      "inn": "5406121446",
+      "ogrn": "1025402459334"
     },
     "hr-qa.sber.ru": {
       "not_after": "2027-09-24",
@@ -35126,6 +35105,12 @@
       "org": "Акционерное общество ОТП Банк",
       "inn": "7708001614",
       "ogrn": "1027739176563"
+    },
+    "hrlink-sign.bcs.ru": {
+      "not_after": "2027-12-02",
+      "org": "BrokerCreditService Ltd",
+      "inn": "5406121446",
+      "ogrn": "1025402459334"
     },
     "hronikivremeni.ru": {
       "not_after": "2027-08-14",
@@ -35561,12 +35546,6 @@
     },
     "ias-adm.spasibobonus.ru": {
       "not_after": "2027-04-15",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "ias.demo.spasibobonus.ru": {
-      "not_after": "2026-12-02",
       "org": "JSC Centre of Loyalty Programs",
       "inn": "7702770003",
       "ogrn": "1117746689840"
@@ -36980,12 +36959,6 @@
       "org": "VTB Bank (PJSC)",
       "inn": "7702070139",
       "ogrn": "1027739609391"
-    },
-    "ift-lgmp.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "ift-lk-auth.domrfbank.ru": {
       "not_after": "2027-02-09"
@@ -39135,6 +39108,9 @@
     "ipsnok.ru": {
       "not_after": "2027-08-07"
     },
+    "iptronic.ru": {
+      "not_after": "2027-03-02"
+    },
     "iptv.rt.ru": {
       "not_after": "2027-04-10",
       "org": "PJSC Rostelecom",
@@ -40208,6 +40184,12 @@
     },
     "jokertag.ru": {
       "not_after": "2026-12-03"
+    },
+    "journal.bcs.ru": {
+      "not_after": "2027-12-02",
+      "org": "BrokerCreditService Ltd",
+      "inn": "5406121446",
+      "ogrn": "1025402459334"
     },
     "journal.omk.ru": {
       "not_after": "2027-07-29",
@@ -41402,12 +41384,6 @@
     },
     "kibana.spasibobonus.ru": {
       "not_after": "2027-04-15",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "kibana.spasibotest.ru": {
-      "not_after": "2026-12-02",
       "org": "JSC Centre of Loyalty Programs",
       "inn": "7702770003",
       "ogrn": "1117746689840"
@@ -42676,7 +42652,7 @@
       "ogrn": "1027739017800"
     },
     "kurskduma.ru": {
-      "not_after": "2026-12-08",
+      "not_after": "2027-12-02",
       "org": "Курская областная Дума",
       "inn": "4629039930",
       "ogrn": "1034637012520"
@@ -43297,7 +43273,7 @@
       "not_after": "2027-02-09"
     },
     "library.sberdatascience.ru": {
-      "not_after": "2026-12-30"
+      "not_after": "2027-03-02"
     },
     "lic.guardian.cyberkoala.ru": {
       "not_after": "2027-06-11",
@@ -43916,6 +43892,12 @@
       "org": "МФК Быстроденьги (ООО)",
       "inn": "7325081622",
       "ogrn": "1087325005899"
+    },
+    "lk.catalog.technomoscow.ru": {
+      "not_after": "2027-12-02",
+      "org": "АО \"ОЭЗ \"Технополис Москва\"",
+      "inn": "7735143008",
+      "ogrn": "1157746364060"
     },
     "lk.cloud.megafon.ru": {
       "not_after": "2027-01-29"
@@ -44724,12 +44706,6 @@
       "inn": "7707049388",
       "ogrn": "1027700198767"
     },
-    "lmc.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "lms.apu.fsin.gov.ru": {
       "not_after": "2027-02-11"
     },
@@ -44920,7 +44896,7 @@
       "ogrn": "1027739609391"
     },
     "login.domrfbank.ru": {
-      "not_after": "2027-02-09"
+      "not_after": "2027-03-02"
     },
     "login.geoscan.ru": {
       "not_after": "2027-08-17",
@@ -45198,26 +45174,8 @@
       "inn": "7702770003",
       "ogrn": "1117746689840"
     },
-    "loystg-bonus.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "loystg-grafana.demo.spasibobonus.ru": {
       "not_after": "2027-10-23",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "loystg-ias-adm.demo.spasibobonus.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "loystg-ias.demo.spasibobonus.ru": {
-      "not_after": "2026-12-02",
       "org": "JSC Centre of Loyalty Programs",
       "inn": "7702770003",
       "ogrn": "1117746689840"
@@ -45228,50 +45186,14 @@
       "inn": "7702770003",
       "ogrn": "1117746689840"
     },
-    "loystg-kibana.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "loystg-owi.demo.spasibobonus.ru": {
       "not_after": "2027-10-23",
       "org": "JSC Centre of Loyalty Programs",
       "inn": "7702770003",
       "ogrn": "1117746689840"
     },
-    "loystg-proxy.demo.spasibobonus.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "loystg-proxy.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "loystg-repo-stg.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "loystg-repo.demo.spasibobonus.ru": {
       "not_after": "2027-10-23",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "loystg-repo.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "loystg-static.demo.spasibobonus.ru": {
-      "not_after": "2026-12-02",
       "org": "JSC Centre of Loyalty Programs",
       "inn": "7702770003",
       "ogrn": "1117746689840"
@@ -46131,12 +46053,6 @@
       "inn": "2310031475",
       "ogrn": "1022301598549"
     },
-    "mahjong.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "mai.ru": {
       "not_after": "2027-08-25",
       "org": "Московский авиационный институт",
@@ -46381,7 +46297,7 @@
       "ogrn": "1214000009486"
     },
     "mail.arhofoms.ru": {
-      "not_after": "2026-12-16",
+      "not_after": "2027-12-02",
       "org": "ТФОМС АО",
       "inn": "2901010086",
       "ogrn": "1022900520422"
@@ -47204,6 +47120,12 @@
       "org": "KGKU KTU",
       "inn": "2464124761",
       "ogrn": "1162468052284"
+    },
+    "mail.kspstav.ru": {
+      "not_after": "2027-12-02",
+      "org": "Контрольно-Счетная Палата Ставропольского края",
+      "inn": "2634805055",
+      "ogrn": "1122651007852"
     },
     "mail.kubanfarm.ru": {
       "not_after": "2027-10-12",
@@ -48170,12 +48092,6 @@
       "org": "Joint Stock Company Russian Space Systems",
       "inn": "7722698789",
       "ogrn": "1097746649681"
-    },
-    "mail.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "mail.spasskievorota.ru": {
       "not_after": "2027-08-13",
@@ -49405,7 +49321,7 @@
       "ogrn": "1027700132195"
     },
     "max.makendorf.ru": {
-      "not_after": "2027-03-01"
+      "not_after": "2027-03-02"
     },
     "max.message-relay.ru": {
       "not_after": "2027-01-04"
@@ -51531,6 +51447,9 @@
       "inn": "7706812159",
       "ogrn": "1147746831352"
     },
+    "mira.sberdevices.ru": {
+      "not_after": "2027-03-02"
+    },
     "miraccept.econombank.ru": {
       "not_after": "2027-01-31"
     },
@@ -53232,6 +53151,18 @@
       "inn": "7838306818",
       "ogrn": "1047855099170"
     },
+    "mrg-v.ru": {
+      "not_after": "2027-12-02",
+      "org": "ООО Газпром межрегионгаз Волгоград",
+      "inn": "3445045202",
+      "ogrn": "1023403844441"
+    },
+    "mrg-v.su": {
+      "not_after": "2027-12-02",
+      "org": "ООО Газпром межрегионгаз Волгоград",
+      "inn": "3445045202",
+      "ogrn": "1023403844441"
+    },
     "mrgcdn.net": {
       "not_after": "2027-06-26",
       "org": "VK LLC",
@@ -53249,6 +53180,12 @@
       "org": "ООО Газпром межрегионгаз Тула",
       "inn": "7107049989",
       "ogrn": "1027100507092"
+    },
+    "mrgv.ru": {
+      "not_after": "2027-12-02",
+      "org": "ООО Газпром межрегионгаз Волгоград",
+      "inn": "3445045202",
+      "ogrn": "1023403844441"
     },
     "mriya-debut.dreamwoodpark.com": {
       "not_after": "2027-06-17",
@@ -54577,7 +54514,7 @@
       "ogrn": "1021900520927"
     },
     "my.domrfbank.ru": {
-      "not_after": "2027-02-09"
+      "not_after": "2027-03-02"
     },
     "my.gpbbroker.ru": {
       "not_after": "2027-05-28",
@@ -54963,6 +54900,12 @@
       "org": "ООО ИК «СИБИНТЕК»",
       "inn": "7708119944",
       "ogrn": "1027700251314"
+    },
+    "mz12.ru": {
+      "not_after": "2027-12-02",
+      "org": "ГКУ РМЭ МИАЦ",
+      "inn": "1215057680",
+      "ogrn": "1021200773087"
     },
     "mz19.ru": {
       "not_after": "2027-09-10",
@@ -55391,7 +55334,10 @@
       "ogrn": "1022302380638"
     },
     "ndb24.ru": {
-      "not_after": "2027-03-01"
+      "not_after": "2027-12-02",
+      "org": "АО НДБанк",
+      "inn": "7708018456",
+      "ogrn": "1027739461694"
     },
     "ndbo-auth.mkb.ru": {
       "not_after": "2027-04-15",
@@ -56039,7 +55985,7 @@
       "not_after": "2027-06-24"
     },
     "nkbank.ru": {
-      "not_after": "2026-12-10"
+      "not_after": "2027-03-02"
     },
     "nkcbank.ru": {
       "not_after": "2027-08-20",
@@ -57034,6 +56980,9 @@
     "nuc-06893395569d4866.profusion-nonviolence.ru": {
       "not_after": "2027-02-18"
     },
+    "nuc-08391270c5c24193.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-02"
+    },
     "nuc-08c7d502db3f4f0c.profusion-nonviolence.ru": {
       "not_after": "2027-02-15"
     },
@@ -57073,6 +57022,9 @@
     "nuc-1436c3319e7041a5.exult-unparalleled.ru": {
       "not_after": "2027-02-21"
     },
+    "nuc-1458f08c24f340d4.profusion-nonviolence.ru": {
+      "not_after": "2027-03-02"
+    },
     "nuc-18805fa00af44e79.exult-unparalleled.ru": {
       "not_after": "2027-02-16"
     },
@@ -57093,6 +57045,9 @@
     },
     "nuc-1d0e4adaf2534b83.profusion-nonviolence.ru": {
       "not_after": "2027-02-14"
+    },
+    "nuc-1d59cb9f7c844feb.profusion-nonviolence.ru": {
+      "not_after": "2027-03-02"
     },
     "nuc-1e157b54387245ed.exult-unparalleled.ru": {
       "not_after": "2027-02-17"
@@ -57145,6 +57100,9 @@
     "nuc-2b1ffdac2cae409f.exult-unparalleled.ru": {
       "not_after": "2027-02-21"
     },
+    "nuc-2bfcffee2ca44261.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-02"
+    },
     "nuc-2c240d460f8e4140.finest-recommendation.ru": {
       "not_after": "2027-02-23"
     },
@@ -57172,6 +57130,9 @@
     "nuc-30c01e27f34a4979.profusion-nonviolence.ru": {
       "not_after": "2027-02-23"
     },
+    "nuc-310e2d68c6704201.finest-recommendation.ru": {
+      "not_after": "2027-03-02"
+    },
     "nuc-31d0421ae5994588.prodigiously-outstrip.ru": {
       "not_after": "2027-02-21"
     },
@@ -57198,6 +57159,9 @@
     },
     "nuc-36f5a2212e0f452e.finest-recommendation.ru": {
       "not_after": "2027-02-20"
+    },
+    "nuc-36f7b0894abd4b29.profusion-nonviolence.ru": {
+      "not_after": "2027-03-03"
     },
     "nuc-370992e80a4642e1.profusion-nonviolence.ru": {
       "not_after": "2027-02-18"
@@ -57228,6 +57192,9 @@
     },
     "nuc-3d18fdcdacb54ebd.profusion-nonviolence.ru": {
       "not_after": "2027-02-17"
+    },
+    "nuc-3d7f4daa35934477.finest-recommendation.ru": {
+      "not_after": "2027-03-02"
     },
     "nuc-3f32eaa76fae49ad.profusion-nonviolence.ru": {
       "not_after": "2027-02-18"
@@ -57295,6 +57262,9 @@
     "nuc-51f25a86fe214c76.prodigiously-outstrip.ru": {
       "not_after": "2027-03-01"
     },
+    "nuc-55007675cc1f4c9e.exult-unparalleled.ru": {
+      "not_after": "2027-03-02"
+    },
     "nuc-556507634a6f4f2d.exult-unparalleled.ru": {
       "not_after": "2027-02-22"
     },
@@ -57315,6 +57285,9 @@
     },
     "nuc-5a5b08cb516e453a.prodigiously-outstrip.ru": {
       "not_after": "2027-02-26"
+    },
+    "nuc-5b84da35aee94a44.finest-recommendation.ru": {
+      "not_after": "2027-03-02"
     },
     "nuc-5d3e24e5fa1b4fa9.finest-recommendation.ru": {
       "not_after": "2027-02-25"
@@ -57340,6 +57313,9 @@
     "nuc-5fc0caf8bc11463c.finest-recommendation.ru": {
       "not_after": "2027-02-18"
     },
+    "nuc-603778ec37ea4b70.profusion-nonviolence.ru": {
+      "not_after": "2027-03-02"
+    },
     "nuc-622a7d06cfd04794.exult-unparalleled.ru": {
       "not_after": "2027-02-19"
     },
@@ -57352,6 +57328,9 @@
     "nuc-66e54d195a1f48bb.exult-unparalleled.ru": {
       "not_after": "2027-02-21"
     },
+    "nuc-67018ea8f4ca458d.finest-recommendation.ru": {
+      "not_after": "2027-03-02"
+    },
     "nuc-671990bb343f45fc.prodigiously-outstrip.ru": {
       "not_after": "2027-02-23"
     },
@@ -57360,6 +57339,9 @@
     },
     "nuc-67cd38a9d36a490c.finest-recommendation.ru": {
       "not_after": "2027-02-24"
+    },
+    "nuc-68c1da3307f64359.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-02"
     },
     "nuc-68c9601b9d0a4653.profusion-nonviolence.ru": {
       "not_after": "2027-02-25"
@@ -57403,6 +57385,9 @@
     "nuc-76cfaa8c29b143cc.exult-unparalleled.ru": {
       "not_after": "2027-02-20"
     },
+    "nuc-780c3c2cc8eb4fcb.finest-recommendation.ru": {
+      "not_after": "2027-03-02"
+    },
     "nuc-78e06a5dd1c54352.profusion-nonviolence.ru": {
       "not_after": "2027-02-20"
     },
@@ -57445,6 +57430,9 @@
     "nuc-86a37718dbd44e3e.finest-recommendation.ru": {
       "not_after": "2027-02-26"
     },
+    "nuc-86fab001dd404136.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-02"
+    },
     "nuc-8810bb68b61b4eb8.prodigiously-outstrip.ru": {
       "not_after": "2027-02-25"
     },
@@ -57459,6 +57447,9 @@
     },
     "nuc-8afdc9475ce9401c.profusion-nonviolence.ru": {
       "not_after": "2027-02-17"
+    },
+    "nuc-8b3553b5e63c4bf4.exult-unparalleled.ru": {
+      "not_after": "2027-03-03"
     },
     "nuc-8b393773658e48cf.exult-unparalleled.ru": {
       "not_after": "2027-02-22"
@@ -57492,6 +57483,9 @@
     },
     "nuc-9764743b83804715.finest-recommendation.ru": {
       "not_after": "2027-02-19"
+    },
+    "nuc-97781a767e9f4a10.exult-unparalleled.ru": {
+      "not_after": "2027-03-03"
     },
     "nuc-9ab99b1c142640b0.profusion-nonviolence.ru": {
       "not_after": "2027-02-16"
@@ -57685,6 +57679,9 @@
     "nuc-d97a7851f77347eb.exult-unparalleled.ru": {
       "not_after": "2027-02-18"
     },
+    "nuc-dc4333f200a54356.profusion-nonviolence.ru": {
+      "not_after": "2027-03-02"
+    },
     "nuc-dc68025865b24021.exult-unparalleled.ru": {
       "not_after": "2027-02-17"
     },
@@ -57709,6 +57706,9 @@
     "nuc-e1dc772853414b99.finest-recommendation.ru": {
       "not_after": "2027-02-25"
     },
+    "nuc-e26a500102d14949.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-02"
+    },
     "nuc-e46d719d0d2c4e15.finest-recommendation.ru": {
       "not_after": "2027-02-27"
     },
@@ -57723,6 +57723,9 @@
     },
     "nuc-e8f2f9abe341449b.glee-embolden.online": {
       "not_after": "2026-12-27"
+    },
+    "nuc-e998934073b542f8.exult-unparalleled.ru": {
+      "not_after": "2027-03-02"
     },
     "nuc-e9bcff44f0cc4b66.exult-unparalleled.ru": {
       "not_after": "2027-02-22"
@@ -60452,7 +60455,7 @@
       "ogrn": "1224400001506"
     },
     "owa.arhofoms.ru": {
-      "not_after": "2026-12-16",
+      "not_after": "2027-12-02",
       "org": "ТФОМС АО",
       "inn": "2901010086",
       "ogrn": "1022900520422"
@@ -62141,7 +62144,7 @@
       "ogrn": "1037725059800"
     },
     "pages.bcs.ru": {
-      "not_after": "2027-08-13",
+      "not_after": "2027-12-02",
       "org": "BrokerCreditService Ltd",
       "inn": "5406121446",
       "ogrn": "1025402459334"
@@ -63270,7 +63273,7 @@
       "not_after": "2027-02-10"
     },
     "pccard.my.domrfbank.ru": {
-      "not_after": "2027-02-10"
+      "not_after": "2027-03-02"
     },
     "pccard.myweb.domrfbank.ru": {
       "not_after": "2027-02-10"
@@ -64502,10 +64505,13 @@
       "ogrn": "1027700159497"
     },
     "plt.site": {
-      "not_after": "2027-06-25",
+      "not_after": "2027-12-02",
       "org": "JSC PLAIT",
       "inn": "4400017398",
       "ogrn": "1234400005586"
+    },
+    "plus-lab.ru": {
+      "not_after": "2027-12-02"
     },
     "plus.staging.megafon.ru": {
       "not_after": "2027-02-13"
@@ -66413,8 +66419,8 @@
       "ogrn": "1147746683468"
     },
     "prod.df.sibintek.ru": {
-      "not_after": "2026-12-08",
-      "org": "Sibintek Ltd",
+      "not_after": "2027-12-02",
+      "org": "Sibintek",
       "inn": "7708119944",
       "ogrn": "1027700251314"
     },
@@ -66904,12 +66910,6 @@
       "inn": "7707083893",
       "ogrn": "1027700132195"
     },
-    "promo.sberspasibo.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "promo.tricolor.ru": {
       "not_after": "2027-10-12",
       "org": "NAO National Satellite Company",
@@ -67068,18 +67068,6 @@
       "org": "АО Банк Инго",
       "inn": "7714056040",
       "ogrn": "1027739447922"
-    },
-    "proxy.spasibobonus.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "proxy.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "prp-moos-ag-spa.mtsbank.ru": {
       "not_after": "2027-08-04",
@@ -70213,6 +70201,9 @@
       "inn": "6163011391",
       "ogrn": "1026100001949"
     },
+    "redmax.ru": {
+      "not_after": "2027-03-02"
+    },
     "redmine.sberbank-ast.ru": {
       "not_after": "2027-09-03",
       "org": "АО SBERBANK-AST",
@@ -71317,12 +71308,6 @@
       "inn": "7707083893",
       "ogrn": "1027700132195"
     },
-    "rmq.datacloud.itphx.ru": {
-      "not_after": "2026-12-02"
-    },
-    "rmq.datacloud.t1-cloud.ru": {
-      "not_after": "2026-12-02"
-    },
     "rms.sberbank.ru": {
       "not_after": "2027-08-28",
       "org": "ПАО Сбербанк",
@@ -71906,8 +71891,8 @@
       "not_after": "2027-04-29"
     },
     "rowi.com": {
-      "not_after": "2027-07-23",
-      "org": "ООО Рови Тех",
+      "not_after": "2027-12-02",
+      "org": "ООО РОВИ ТЕХ",
       "inn": "9709064843",
       "ogrn": "1207700310586"
     },
@@ -73988,12 +73973,6 @@
       "inn": "5406803664",
       "ogrn": "1205400000882"
     },
-    "sbapi-tst.spasibobonus.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "sbapi.spasibobonus.ru": {
       "not_after": "2027-04-15",
       "org": "JSC Centre of Loyalty Programs",
@@ -75209,36 +75188,6 @@
     "sc-dev.test-middle.megafon.ru": {
       "not_after": "2027-02-03"
     },
-    "sc-fde-tfs.ift.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "sc-fde-tfs.prom.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "sc-fde-tfs.psi.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "sc-omni-sberapi-st.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "sc-omni-st.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "sc.04gov.ru": {
       "not_after": "2027-04-22",
       "org": "Министерство цифрового развития Республики Алтай",
@@ -75781,6 +75730,12 @@
       "org": "Акционерное общество «Управляющая компания «Первая»",
       "inn": "7710183778",
       "ogrn": "1027739007570"
+    },
+    "sdex.ed-industry.ru": {
+      "not_after": "2027-03-02"
+    },
+    "sdex.edu-assist.ru": {
+      "not_after": "2027-03-02"
     },
     "sdex.first-am.ru": {
       "not_after": "2027-11-02",
@@ -76446,13 +76401,13 @@
       "ogrn": "1156658070700"
     },
     "seid-auth.rosneft.ru": {
-      "not_after": "2027-07-22",
+      "not_after": "2027-12-02",
       "org": "ООО ИК «СИБИНТЕК»",
       "inn": "7708119944",
       "ogrn": "1027700251314"
     },
     "seid.rosneft.ru": {
-      "not_after": "2027-07-22",
+      "not_after": "2027-12-02",
       "org": "ООО ИК «СИБИНТЕК»",
       "inn": "7708119944",
       "ogrn": "1027700251314"
@@ -77532,7 +77487,7 @@
       "ogrn": "1027700251314"
     },
     "sibintek.ru": {
-      "not_after": "2027-06-17",
+      "not_after": "2027-12-02",
       "org": "ООО ИК «СИБИНТЕК»",
       "inn": "7708119944",
       "ogrn": "1027700251314"
@@ -77641,6 +77596,12 @@
       "org": "AO Alfa-Bank",
       "inn": "7728168971",
       "ogrn": "1027700067328"
+    },
+    "sign.emias.mosreg.ru": {
+      "not_after": "2027-12-02",
+      "org": "GKU MO CIB MO",
+      "inn": "5024203640",
+      "ogrn": "1205000024316"
     },
     "sign.otpbank.ru": {
       "not_after": "2027-08-11",
@@ -78396,7 +78357,7 @@
       "not_after": "2027-02-01"
     },
     "smart-jkh.megafon.ru": {
-      "not_after": "2027-01-21"
+      "not_after": "2027-03-02"
     },
     "smart.nso.ru": {
       "not_after": "2027-03-17",
@@ -79221,7 +79182,7 @@
       "ogrn": "1127711000031"
     },
     "soc-t.sinara.ru": {
-      "not_after": "2026-12-22",
+      "not_after": "2027-12-02",
       "org": "АКЦИОНЕРНОЕ ОБЩЕСТВО БАНК СИНАРА",
       "inn": "6608003052",
       "ogrn": "1026600000460"
@@ -80134,18 +80095,6 @@
     },
     "spasibosb.ru": {
       "not_after": "2027-10-23",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "spasibosberbank.events": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "spasibosberbank.online": {
-      "not_after": "2026-12-02",
       "org": "JSC Centre of Loyalty Programs",
       "inn": "7702770003",
       "ogrn": "1117746689840"
@@ -85691,6 +85640,12 @@
       "inn": "4025431260",
       "ogrn": "1114025006160"
     },
+    "technomoscow.ru": {
+      "not_after": "2027-12-02",
+      "org": "АО \"ОЭЗ \"Технополис Москва\"",
+      "inn": "7735143008",
+      "ogrn": "1157746364060"
+    },
     "technoscore.ru": {
       "not_after": "2027-04-29",
       "org": "KB Technoscore",
@@ -87023,7 +86978,10 @@
       "ogrn": "1027739075891"
     },
     "testcr8.novikom.ru": {
-      "not_after": "2026-12-23"
+      "not_after": "2027-12-02",
+      "org": "JSCB NOVIKOMBANK",
+      "inn": "7706196340",
+      "ogrn": "1027739075891"
     },
     "testcreditcalc.toyotafs.ru": {
       "not_after": "2027-06-26",
@@ -88801,6 +88759,12 @@
     "tulamash.ru": {
       "not_after": "2026-12-27"
     },
+    "tulammo.ru": {
+      "not_after": "2027-12-02",
+      "org": "АО ТПЗ",
+      "inn": "7105008338",
+      "ogrn": "1027100507268"
+    },
     "tulaobr.ru": {
       "not_after": "2027-10-14"
     },
@@ -90288,6 +90252,9 @@
       "org": "ПАО БАНК УРАЛСИБ",
       "inn": "0274062111",
       "ogrn": "1020280000190"
+    },
+    "urc.nkbank.ru": {
+      "not_after": "2027-03-02"
     },
     "ureguliryi.ru": {
       "not_after": "2027-07-29",
@@ -94843,6 +94810,12 @@
       "inn": "7707082071",
       "ogrn": "1027700133911"
     },
+    "webdata-hub-m1.bcs.ru": {
+      "not_after": "2027-12-02",
+      "org": "BrokerCreditService Ltd",
+      "inn": "5406121446",
+      "ogrn": "1025402459334"
+    },
     "webdata-hub.storage.bcs.ru": {
       "not_after": "2027-09-28",
       "org": "BrokerCreditService Ltd",
@@ -96451,12 +96424,6 @@
       "inn": "7713056834",
       "ogrn": "1027739431730"
     },
-    "www.2048c.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "www.21-school.ru": {
       "not_after": "2027-03-27",
       "org": "ANO School-21",
@@ -96823,12 +96790,6 @@
       "inn": "9704063885",
       "ogrn": "1217700216360"
     },
-    "www.admin.spasibo.digital": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "www.admpgo.ru": {
       "not_after": "2027-05-28",
       "org": "Администрация Петрозаводского городского округа",
@@ -96924,12 +96885,6 @@
       "org": "ООО МОСОБЛЕИРЦ",
       "inn": "5037008735",
       "ogrn": "1135043002962"
-    },
-    "www.agw.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "www.ai-bank.ru": {
       "not_after": "2027-07-24",
@@ -97252,12 +97207,6 @@
       "inn": "7702770003",
       "ogrn": "1117746689840"
     },
-    "www.api2.spasibobonus.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "www.apigw.pskb.com": {
       "not_after": "2027-06-22",
       "org": "ПАО СКБ Приморья Примсоцбанк",
@@ -97299,12 +97248,6 @@
       "org": "ООО СалютДевайсы",
       "inn": "7730253720",
       "ogrn": "1197746592394"
-    },
-    "www.appserv.cplsb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "www.appuat.astrasend.ru": {
       "not_after": "2027-08-19",
@@ -97729,11 +97672,11 @@
     "www.ba.ru.net": {
       "not_after": "2027-01-11"
     },
-    "www.backend.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
+    "www.baas-rtk-test.mtsbank.ru": {
+      "not_after": "2027-12-02",
+      "org": "ПАО МТС-Банк",
+      "inn": "7702045051",
+      "ogrn": "1027739053704"
     },
     "www.balakovo-bank.ru": {
       "not_after": "2027-07-29",
@@ -97936,12 +97879,6 @@
       "inn": "7736323532",
       "ogrn": "1197746498916"
     },
-    "www.bi.cplsb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "www.bi.sberbuild.ru": {
       "not_after": "2027-10-19",
       "org": "ООО СБД",
@@ -97965,12 +97902,6 @@
       "org": "PJSC SOVCOMBANK",
       "inn": "4401116480",
       "ogrn": "1144400000425"
-    },
-    "www.bitrix.sbspasibo.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "www.bitrix.upz.ru": {
       "not_after": "2027-11-24",
@@ -98014,23 +97945,17 @@
       "inn": "0711003263",
       "ogrn": "1020700000496"
     },
+    "www.bnprofi.ru": {
+      "not_after": "2027-12-02",
+      "org": "ПАО АНК «БАШНЕФТЬ»",
+      "inn": "0274051582",
+      "ogrn": "1020202555240"
+    },
     "www.bonus-ott.uralsib.ru": {
       "not_after": "2027-07-30",
       "org": "ПАО БАНК УРАЛСИБ",
       "inn": "0274062111",
       "ogrn": "1020280000190"
-    },
-    "www.bonus-sber.spasibobonus.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.bonus-spasibo.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "www.bonus.pskb.com": {
       "not_after": "2027-08-31",
@@ -98437,12 +98362,6 @@
       "inn": "7707083893",
       "ogrn": "1027700132195"
     },
-    "www.cert.spasibo.digital": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "www.cgemo.ru": {
       "not_after": "2027-11-12",
       "org": "ФБУЗ Центр гигиены и эпидемиологии в Московской области",
@@ -98604,12 +98523,6 @@
       "org": "Renaissance Broker LLC",
       "inn": "7709258228",
       "ogrn": "1027739121981"
-    },
-    "www.clientrix.cplsb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "www.cloud.21-school.ru": {
       "not_after": "2027-03-27",
@@ -98773,12 +98686,6 @@
       "inn": "1433000147",
       "ogrn": "1021400967092"
     },
-    "www.cpl-cpn-ift.sigma.sbrf.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "www.cpl-cpn-prom.sigma.sbrf.ru": {
       "not_after": "2027-10-23",
       "org": "JSC Centre of Loyalty Programs",
@@ -98805,24 +98712,6 @@
     },
     "www.cpl-kafkacpl-psi.sigma.sbrf.ru": {
       "not_after": "2027-10-23",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.cpl-prc-ift.sigma.sbrf.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.cpl-prc-prom.sigma.sbrf.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.cpl-prc-psi.sigma.sbrf.ru": {
-      "not_after": "2026-12-02",
       "org": "JSC Centre of Loyalty Programs",
       "inn": "7702770003",
       "ogrn": "1117746689840"
@@ -98859,12 +98748,6 @@
     },
     "www.cpl-ubc-psi.sigma.sbrf.ru": {
       "not_after": "2027-10-23",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.cplsb.ru": {
-      "not_after": "2026-12-02",
       "org": "JSC Centre of Loyalty Programs",
       "inn": "7702770003",
       "ogrn": "1117746689840"
@@ -99139,12 +99022,6 @@
       "inn": "7702070139",
       "ogrn": "1027739609391"
     },
-    "www.demo.spasibobonus.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "www.demomis.zdrav74.ru": {
       "not_after": "2027-12-01",
       "org": "Министерство здравоохранения Челябинской области",
@@ -99168,12 +99045,6 @@
       "org": "GBUZ DGB g Novorossiyska MZ KK",
       "inn": "2315052542",
       "ogrn": "1032309083784"
-    },
-    "www.dev-gmp.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "www.dev-mesh.ad-tech.ru": {
       "not_after": "2027-07-14",
@@ -99369,18 +99240,6 @@
       "org": "SPb GBU DM FORPOST",
       "inn": "7802011634",
       "ogrn": "1037804007944"
-    },
-    "www.dm.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.dm22.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "www.dmclk.ru": {
       "not_after": "2027-07-22",
@@ -100285,18 +100144,6 @@
       "inn": "6827002774",
       "ogrn": "1026801064487"
     },
-    "www.game3.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.games-bot.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "www.gap.secure.ypmn.ru": {
       "not_after": "2027-06-25",
       "org": "ООО НКО ТВОИ ПЛАТЕЖИ",
@@ -100507,12 +100354,6 @@
       "inn": "7707049388",
       "ogrn": "1027700198767"
     },
-    "www.gitlab.cplsb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "www.gitlab.upz.ru": {
       "not_after": "2027-07-31",
       "org": "АКЦИОНЕРНОЕ ОБЩЕСТВО УРАЛЬСКИЙ ПРИБОРОСТРОИТЕЛЬНЫЙ ЗАВОД",
@@ -100677,12 +100518,6 @@
     },
     "www.grafana.spasibobonus.ru": {
       "not_after": "2027-04-15",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.grafana.spasibotest.ru": {
-      "not_after": "2026-12-02",
       "org": "JSC Centre of Loyalty Programs",
       "inn": "7702770003",
       "ogrn": "1117746689840"
@@ -101002,6 +100837,12 @@
       "inn": "7830001758",
       "ogrn": "1027809247300"
     },
+    "www.hotspot.rezonit.ru": {
+      "not_after": "2027-12-02",
+      "org": "ООО \"Резонит\"",
+      "inn": "5044031157",
+      "ogrn": "1037739154870"
+    },
     "www.hr-abk.ru": {
       "not_after": "2027-06-22",
       "org": "ООО ПКО АБК",
@@ -101052,12 +100893,6 @@
     },
     "www.ias-adm.spasibobonus.ru": {
       "not_after": "2027-04-15",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.ias.demo.spasibobonus.ru": {
-      "not_after": "2026-12-02",
       "org": "JSC Centre of Loyalty Programs",
       "inn": "7702770003",
       "ogrn": "1117746689840"
@@ -101199,12 +101034,6 @@
       "org": "ООО \"ИЦР\"",
       "inn": "6154168741",
       "ogrn": "1246100032738"
-    },
-    "www.ift-lgmp.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "www.ift-mesh.ad-tech.ru": {
       "not_after": "2027-07-14",
@@ -101833,12 +101662,6 @@
       "inn": "7702770003",
       "ogrn": "1117746689840"
     },
-    "www.kibana.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "www.kid-portal.rezonit.ru": {
       "not_after": "2027-10-30",
       "org": "ООО \"Резонит\"",
@@ -102059,7 +101882,7 @@
       "ogrn": "1157746879025"
     },
     "www.kurskduma.ru": {
-      "not_after": "2026-12-08",
+      "not_after": "2027-12-02",
       "org": "Курская областная Дума",
       "inn": "4629039930",
       "ogrn": "1034637012520"
@@ -102445,12 +102268,6 @@
       "inn": "6608003052",
       "ogrn": "1026600000460"
     },
-    "www.lmc.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "www.login.domrfbank.ru": {
       "not_after": "2026-12-17",
       "org": "Акционерное общество «Банк ДОМ.РФ»",
@@ -102532,26 +102349,8 @@
       "inn": "7702770003",
       "ogrn": "1117746689840"
     },
-    "www.loystg-bonus.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "www.loystg-grafana.demo.spasibobonus.ru": {
       "not_after": "2027-10-23",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.loystg-ias-adm.demo.spasibobonus.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.loystg-ias.demo.spasibobonus.ru": {
-      "not_after": "2026-12-02",
       "org": "JSC Centre of Loyalty Programs",
       "inn": "7702770003",
       "ogrn": "1117746689840"
@@ -102562,50 +102361,14 @@
       "inn": "7702770003",
       "ogrn": "1117746689840"
     },
-    "www.loystg-kibana.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "www.loystg-owi.demo.spasibobonus.ru": {
       "not_after": "2027-10-23",
       "org": "JSC Centre of Loyalty Programs",
       "inn": "7702770003",
       "ogrn": "1117746689840"
     },
-    "www.loystg-proxy.demo.spasibobonus.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.loystg-proxy.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.loystg-repo-stg.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "www.loystg-repo.demo.spasibobonus.ru": {
       "not_after": "2027-10-23",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.loystg-repo.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.loystg-static.demo.spasibobonus.ru": {
-      "not_after": "2026-12-02",
       "org": "JSC Centre of Loyalty Programs",
       "inn": "7702770003",
       "ogrn": "1117746689840"
@@ -102676,12 +102439,6 @@
       "inn": "2310031475",
       "ogrn": "1022301598549"
     },
-    "www.mahjong.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "www.mail-king.ru": {
       "not_after": "2027-07-08",
       "org": "ООО АБТ",
@@ -102723,12 +102480,6 @@
       "org": "ООО \"Резонит\"",
       "inn": "5044031157",
       "ogrn": "1037739154870"
-    },
-    "www.mail.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "www.mail.tdzs.ru": {
       "not_after": "2027-09-22",
@@ -104504,7 +104255,7 @@
       "ogrn": "1027700167110"
     },
     "www.plt.site": {
-      "not_after": "2027-06-25",
+      "not_after": "2027-12-02",
       "org": "JSC PLAIT",
       "inn": "4400017398",
       "ogrn": "1234400005586"
@@ -104734,6 +104485,12 @@
       "inn": "7726759760",
       "ogrn": "5147746290269"
     },
+    "www.prod.df.sibintek.ru": {
+      "not_after": "2027-12-02",
+      "org": "Sibintek",
+      "inn": "7708119944",
+      "ogrn": "1027700251314"
+    },
     "www.prodmis.zdrav74.ru": {
       "not_after": "2027-12-01",
       "org": "Министерство здравоохранения Челябинской области",
@@ -104766,12 +104523,6 @@
       "org": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ПРО АЙ-ТИ РЕСУРС",
       "inn": "7724840695",
       "ogrn": "1127746545827"
-    },
-    "www.promo.sberspasibo.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "www.promo.veb.ru": {
       "not_after": "2027-06-18",
@@ -104820,18 +104571,6 @@
       "org": "Генеральная прокуратура Российской Федерации",
       "inn": "7710146102",
       "ogrn": "1037739514196"
-    },
-    "www.proxy.spasibobonus.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.proxy.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "www.psbank.ru": {
       "not_after": "2027-08-27",
@@ -105703,12 +105442,6 @@
       "inn": "7702314674",
       "ogrn": "1027700305490"
     },
-    "www.sbapi-tst.spasibobonus.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "www.sbapi.spasibobonus.ru": {
       "not_after": "2027-04-15",
       "org": "JSC Centre of Loyalty Programs",
@@ -105996,42 +105729,6 @@
       "org": "Sberbank",
       "inn": "7707083893",
       "ogrn": "1027700132195"
-    },
-    "www.sbspasibo.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.sc-fde-tfs.ift.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.sc-fde-tfs.prom.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.sc-fde-tfs.psi.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.sc-omni-sberapi-st.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.sc-omni-st.spasibotest.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "www.sc.orb.ru": {
       "not_after": "2027-06-29",
@@ -106360,6 +106057,12 @@
       "inn": "7708119944",
       "ogrn": "1027700251314"
     },
+    "www.sibintek.ru": {
+      "not_after": "2027-12-02",
+      "org": "ООО ИК «СИБИНТЕК»",
+      "inn": "7708119944",
+      "ogrn": "1027700251314"
+    },
     "www.sibir.rt.ru": {
       "not_after": "2026-12-22",
       "org": "PJSC Rostelecom",
@@ -106574,7 +106277,7 @@
       "ogrn": "1026600000460"
     },
     "www.soc-t.sinara.ru": {
-      "not_after": "2026-12-22",
+      "not_after": "2027-12-02",
       "org": "АКЦИОНЕРНОЕ ОБЩЕСТВО БАНК СИНАРА",
       "inn": "6608003052",
       "ogrn": "1026600000460"
@@ -106735,50 +106438,8 @@
       "inn": "7722698789",
       "ogrn": "1097746649681"
     },
-    "www.spasibo.digital": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.spasibo.market": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.spasibobonus.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.spasibosberbank.events": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.spasibosberbank.online": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "www.spasibosberbank.ru": {
       "not_after": "2027-10-23",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
-    "www.spasibotest.ru": {
-      "not_after": "2026-12-02",
       "org": "JSC Centre of Loyalty Programs",
       "inn": "7702770003",
       "ogrn": "1117746689840"
@@ -107370,6 +107031,12 @@
       "org": "JSC «ORPE «Technologiya» named after A. G. Romashin",
       "inn": "4025431260",
       "ogrn": "1114025006160"
+    },
+    "www.technomoscow.ru": {
+      "not_after": "2027-12-02",
+      "org": "АО \"ОЭЗ \"Технополис Москва\"",
+      "inn": "7735143008",
+      "ogrn": "1157746364060"
     },
     "www.tecscheme.org": {
       "not_after": "2027-06-10",
@@ -108547,12 +108214,6 @@
       "inn": "4401116480",
       "ogrn": "1144400000425"
     },
-    "www.xml-online-tst.spasibobonus.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "www.xml-online.spasibobonus.ru": {
       "not_after": "2027-04-15",
       "org": "JSC Centre of Loyalty Programs",
@@ -108668,7 +108329,7 @@
       "ogrn": "1077711000102"
     },
     "www.xn--80aafbk3dbqbke.xn--p1ai": {
-      "not_after": "2027-01-16",
+      "not_after": "2027-12-02",
       "org": "ГБУ СК Стававтодор",
       "inn": "2635244194",
       "ogrn": "1192651021441"
@@ -108955,12 +108616,6 @@
       "inn": "5406722503",
       "ogrn": "1125476138193"
     },
-    "www.zakupki.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
-    },
     "www.zakupki08.ru": {
       "not_after": "2027-01-13",
       "org": "Procurement Service of the Republic of Kalmykia",
@@ -109085,7 +108740,7 @@
       "ogrn": "1027700067328"
     },
     "x.b22e.ru": {
-      "not_after": "2026-12-02"
+      "not_after": "2027-03-02"
     },
     "x.sberauto.com": {
       "not_after": "2027-09-10",
@@ -109131,12 +108786,6 @@
       "org": "AO Alfa-Bank",
       "inn": "7728168971",
       "ogrn": "1027700067328"
-    },
-    "xml-online-tst.spasibobonus.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "xml-online.spasibobonus.ru": {
       "not_after": "2027-04-15",
@@ -109531,6 +109180,12 @@
       "inn": "9704007633",
       "ogrn": "1197700017415"
     },
+    "xn--80aa4ahug.xn--p1ai": {
+      "not_after": "2027-12-02",
+      "org": "администрация АМО СК",
+      "inn": "2602007180",
+      "ogrn": "1202600015309"
+    },
     "xn--80aa5afjdkos.xn--d1aqf.xn--p1ai": {
       "not_after": "2027-07-31",
       "org": "Публичное акционерное общество «ДОМ.РФ»",
@@ -109682,7 +109337,7 @@
       "ogrn": "1077711000102"
     },
     "xn--80aafbk3dbqbke.xn--p1ai": {
-      "not_after": "2027-01-16",
+      "not_after": "2027-12-02",
       "org": "ГБУ СК Стававтодор",
       "inn": "2635244194",
       "ogrn": "1192651021441"
@@ -111454,12 +111109,6 @@
       "inn": "9705124940",
       "ogrn": "1187746905004"
     },
-    "zabbix.datacloud.itphx.ru": {
-      "not_after": "2026-12-02"
-    },
-    "zabbix.datacloud.t1-cloud.ru": {
-      "not_after": "2026-12-02"
-    },
     "zabbix.demo.gigalegal.sber.ru": {
       "not_after": "2027-08-24",
       "org": "LLC Sberlegal",
@@ -111639,12 +111288,6 @@
       "org": "ООО ИК «СИБИНТЕК»",
       "inn": "7708119944",
       "ogrn": "1027700251314"
-    },
-    "zakupki.spasibosb.ru": {
-      "not_after": "2026-12-02",
-      "org": "JSC Centre of Loyalty Programs",
-      "inn": "7702770003",
-      "ogrn": "1117746689840"
     },
     "zakupki08.ru": {
       "not_after": "2027-01-13",

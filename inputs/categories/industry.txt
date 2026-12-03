@@ -1,6 +1,7 @@
 # Домены категории industry, по одному в строке. Файл пишет meanziphra update.
 # Запись разрешает домен и все его поддомены, поэтому *. не нужен.
 34gaz.ru
+34regiongaz.ru
 aakim.ru
 abakanenergo.ru
 ac2.avangard.ru
@@ -52,6 +53,7 @@ bashneft-azs.ru
 bashneft.ru
 bid.gazprom-neft.ru
 bke.ru
+bnprofi.ru
 burgaz.ru
 bz.ru
 cdbtitan.ru
@@ -266,7 +268,10 @@ motozavod.ru
 mpaes.ru
 mptk55.ru
 mrg-online.ru
+mrg-v.ru
+mrg-v.su
 mrgtula.ru
+mrgv.ru
 mtronics.ru
 niip.ru
 niistali.ru
@@ -435,6 +440,7 @@ taxmon-evt.evraz.ru
 taxmon-kgok.evraz.ru
 te-spb.ru
 technologiya.ru
+technomoscow.ru
 tecscheme.ru
 tern.ru
 terratech.ru
@@ -449,6 +455,7 @@ tomskrts.ru
 transneft.ru
 trubodetal.ru
 tsnsapozhok.ru
+tulammo.ru
 tupolev.ru
 tver-gaz.ru
 tvernefteproduct.ru
