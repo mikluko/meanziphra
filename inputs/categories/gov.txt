@@ -60,7 +60,6 @@ arhitektura32.ru
 arhofoms.ru
 arhtc.ru
 armdoo.petersburgedu.ru
-armonko.ru
 artamonovigor.ru
 arxdshi.stv.muzkult.ru
 arzgir-cson.stv.socinfo.ru
@@ -80,6 +79,7 @@ bdmsh.stv.muzkult.ru
 bee-saturn.ru
 benzin-rpgu.ru
 bi.plagate.ru
+biblio-bud.stv.muzkult.ru
 blokadamus.ru
 bmp.plagate.ru
 bo-sevastopol.ru
@@ -167,7 +167,6 @@ digitalreg.ru
 digitalregion.ru
 digitalrk.ru
 digitalsar.ru
-dk-arhangel.stv.muzkult.ru
 dk-pokoy.stv.muzkult.ru
 dkbud.ru
 dkkrasoct.stv.muzkult.ru
@@ -485,6 +484,7 @@ mapm.ru
 mari-el.gov.ru
 mari-karta.ru
 max.sut.ru
+maxbot.obuzkgdp.ru
 maxlib.ru
 mcrssar.ru
 mcx.ru
@@ -599,6 +599,7 @@ ofd.phoenix-dnr.ru
 ofoms.ru
 ofukem.ru
 okn08.ru
+old.rspp.ru
 ombudsman.gov.ru
 omskparlament.ru
 omskzan.ru
@@ -756,7 +757,6 @@ sfdrussia.ru
 sfr.gov.ru
 shagp1.ru
 shagp2.ru
-shkola8k.ru
 sibsiu.ru
 sip.admsurgut.ru
 sk-abakan.ru
@@ -794,6 +794,7 @@ srd.ru
 sreda23.ru
 sspk.spb.ru
 ssrf.ru
+stankin.ru
 star-dmsh.stv.muzkult.ru
 starcrb.ru
 starompos.ru
@@ -901,7 +902,6 @@ volgadmin.ru
 volgafin.ru
 volgoduma.ru
 volgograd.ru
-volgtehkol.ru
 vologda-city.ru
 voskhod.ru
 vsrf.ru
