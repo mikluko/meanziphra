@@ -324,7 +324,6 @@ dalena.ru
 dalenabank.ru
 dar-cert.di-space.ru
 dar-test.di-space.ru
-data-fusion.ru
 databank.ru
 datamind.ru
 davay-delit.ru
@@ -426,6 +425,8 @@ ffinpay.ru
 files-n.vneshbank.ru
 files.scpl.sber247.ru
 fin-id.ru
+fin-online2020.ru
+fin-state.ru
 finam.ru
 finambank.ru
 finbank.ru
@@ -840,6 +841,7 @@ platformaofd.ru
 plati-online.ru
 platichastyami.ru
 platiecom.ru
+platiforma.ru
 platiqr.ru
 pmp-portal.mirconnect.ru
 pmp-portal.stg.mirconnect.ru

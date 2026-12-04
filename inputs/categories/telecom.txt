@@ -88,6 +88,7 @@ mdeng.ru
 megafon.ru
 megatech-it.ru
 metastore.mwsapis.ru
+mgts.ru
 mir-telecom.ru
 mk8s.mwsapis.ru
 mkafka.mwsapis.ru
