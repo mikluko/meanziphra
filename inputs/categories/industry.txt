@@ -43,6 +43,7 @@ auth.avangard.ru
 autodiscover.prof-itgroup.ru
 avid.ru
 azsgo.ru
+b24.stanki.ru
 b2b.avangard.ru
 baikalelectronics.ru
 baikalinc.ru
@@ -96,6 +97,7 @@ corporate.avangard.ru
 cpk-alrosa.ru
 crpribor.ru
 ct3d.sd.ascon.ru
+cup-gpn.ru
 deletron.ru
 demo.avangard.ru
 desp.rosatom.ru
@@ -173,7 +175,10 @@ gorsetkos.ru
 goznak.ru
 goznakinvest.ru
 gpb-ee.ru
+gpn-promo.ru
+gpn-trade.ru
 gpnbonus.ru
+gpncard.ru
 gpnmarket.ru
 gro32.ru
 gro48.ru
@@ -310,6 +315,7 @@ omk.ru
 omskregiongaz.ru
 omskrts.ru
 opkrt.ru
+opti-24.ru
 orbita.ru
 orel-oil.ru
 ornpz.ru
@@ -422,6 +428,7 @@ st.avangard.ru
 stallect.ru
 stalsmt.ru
 star.ru
+startupdrive.ru
 stavkraygaz.ru
 steelsolutions.ru
 stilkuhni.ru
@@ -505,6 +512,7 @@ vyksa-culture.ru
 vympel-rybinsk.ru
 vzavod.ru
 webcon.omk-it.ru
+webneft.ru
 winston.ru
 www.energy-invest.ru
 www.energy-tracker.ru

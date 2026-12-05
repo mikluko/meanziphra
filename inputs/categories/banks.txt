@@ -185,6 +185,7 @@ broker.ru
 bsbank.ru
 bspb.ru
 bspbdev.ru
+bstbank.ru
 business-credit.ru
 business.toyotafs.ru
 business.vitabank.ru
