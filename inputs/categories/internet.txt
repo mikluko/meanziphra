@@ -251,6 +251,7 @@ gca-ac-a-srv-gitflic01.astralinux.ru
 gca-ac-a-srv-gitflic02.astralinux.ru
 gca.salute.ru
 gcmtech.ru
+gdp.eye.salute.ru
 gens.ru
 get.kompas.ru
 getcourse.ru
@@ -636,6 +637,7 @@ spark.giga.salute.ru
 spectrumdata.ru
 spectrumscoring.ru
 speechpro.hycl.ru
+speedtest.astralinux.ru
 sport1tv.ru
 sportdzen.ru
 sportmail.ru
