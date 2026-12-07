@@ -97,7 +97,6 @@ atdcode.ru
 atm-receipt.cdn-tbank.ru
 atm72.ru
 auth.edge.sberdevices.ru
-auto-prep-virtu.sberins.ru
 auto.chelind.ru
 autodealer.cdn-tbank.ru
 autodiscover.mcbteam.ru
@@ -454,7 +453,6 @@ fworkspace.sber247.ru
 garant.chelind.ru
 gardiask.ru
 gasconsumer.ru
-gate01.sberins.ru
 gate1.spaymentextra.ru
 gate2.spaymentextra.ru
 gazfond-pn.ru

@@ -626,7 +626,6 @@ smailbox.ru
 smartmarket.sber.ru
 smartproektsystems.ru
 smsgold.ru
-smtp.interfax.ru
 soft-start.ru
 softline.ru
 softvideo.ru
