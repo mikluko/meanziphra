@@ -55,6 +55,9 @@ airflow.giga.salute.ru
 akontech.ru
 aladdin-rd.ru
 aladdin.ru
+algopartners.ru
+algoritmika.su
+algteam.ru
 alpha-class365.ru
 als.astralinux.ru
 alta.ru
@@ -400,6 +403,7 @@ m2lab.ru
 mag1c.ru
 mail-king.ru
 mail.kotlin-novator.ru
+mail.ocs.ru
 mail.rambler.su
 mail.ru
 mailapps.ru
@@ -810,6 +814,7 @@ xn----8sbafozikqnm7k.xn--p1ai
 xn----ptbg2al7c.xn--p1ai
 xn--80aaefwccm7aekgee1axnu1pla.xn--p1ai
 xn--80aaelvgjoml6j.xn--p1ai
+xn--80aaiuamdkqux.xn--p1ai
 xn--80aalotit.xn--p1ai
 xn--80aapbghilqyftr.xn--p1ai
 xn--80acttv9e.xn--p1ai
@@ -819,6 +824,7 @@ xn--80akl9bbu.xn--p1ai
 xn--80akofvok.xn--p1ai
 xn--80asndblhi.xn--p1ai
 xn--90aiajje0ahibxc.xn--p1ai
+xn--90aihhdxna0a.xn--p1ai
 xn--b1aedk2aepjr.xn--p1ai
 xn--b1aekybj1ao.xn--p1ai
 xn--b1agajadjtdhcxg6d.xn--p1ai
