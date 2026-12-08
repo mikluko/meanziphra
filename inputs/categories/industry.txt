@@ -42,6 +42,7 @@ atz.ru
 auth.avangard.ru
 autodiscover.prof-itgroup.ru
 avid.ru
+axion.ru
 azsgo.ru
 b24.stanki.ru
 b2b.avangard.ru

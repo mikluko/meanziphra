@@ -63,6 +63,7 @@ armdoo.petersburgedu.ru
 artamonovigor.ru
 arxdshi.stv.muzkult.ru
 arzgir-cson.stv.socinfo.ru
+astcsm.ru
 astfond.ru
 astgoz.ru
 astrobl.ru
@@ -569,6 +570,7 @@ natk.ru
 nbgi.ru
 ncagp.ru
 nekrasovka.ru
+nii-kpg.ru
 nii-nk.ru
 nii-vektor.ru
 niig.su
