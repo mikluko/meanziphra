@@ -315,6 +315,7 @@ omesc.ru
 omk.ru
 omskregiongaz.ru
 omskrts.ru
+omz.ru
 opkrt.ru
 opti-24.ru
 orbita.ru
@@ -454,6 +455,7 @@ tecscheme.ru
 tern.ru
 terratech.ru
 tesb.rosatom.ru
+tesk.su
 tesp.rosatom.ru
 test.avangard.ru
 tgc1.ru
@@ -517,6 +519,7 @@ webneft.ru
 winston.ru
 www.energy-invest.ru
 www.energy-tracker.ru
+www.stanki.ru
 xn-----6kcac3atcmgyh7di1b.xn--80aafclckjcqurgbdjcpde4b.xn--p1ai
 xn----7sbabgkcfy0anwjbja7a.xn--p1ai
 xn----7sbfckca1ctao1a4l2b.xn--p1ai
@@ -537,6 +540,7 @@ xn--90adf1affdogfm1isa.xn--p1ai
 xn--90aijkdmaud0d.xn--p1ai
 xn--b1adaeba5bdflcgnh4bv.xn--p1ai
 xn--b1ajw.xn--p1ai
+xn--c1adavfidddbbcodfvk7pg.xn--p1ai
 xn--d1aqf.xn--p1ai
 xn--d1auahegc7h.xn--p1ai
 xn--e1apchgin9d.xn--p1ai
