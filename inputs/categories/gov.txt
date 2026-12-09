@@ -475,6 +475,7 @@ lyncdiscover.admsurgut.ru
 lyncweb.admsurgut.ru
 magarach-institut.ru
 magnitogorsk.ru
+magtu.ru
 mai.ru
 mail.fmbamail.ru
 mail.ipc.rssi.ru
@@ -605,6 +606,7 @@ ofukem.ru
 okn08.ru
 old.rspp.ru
 ombudsman.gov.ru
+omskgov.ru
 omskparlament.ru
 omskzan.ru
 omsomsk.ru

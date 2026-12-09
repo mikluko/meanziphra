@@ -419,6 +419,7 @@ max.ru
 maximum.ru
 mdigital.ru
 mediadesktm.ru
+mediavitrina.ru
 megaplan.ru
 metadata.eye.salute.ru
 metrics.eye.salute.ru
@@ -490,6 +491,7 @@ oneme.ru
 ontax.ru
 oooskbonline.ru
 opensearch.astralinux.ru
+openwebui-openwebui.dev.astra-monitoring.astralinux.ru
 opinionlab.ru
 orionsoft.ru
 ortv.ru
