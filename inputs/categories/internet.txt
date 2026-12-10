@@ -55,6 +55,7 @@ airflow.giga.salute.ru
 akontech.ru
 aladdin-rd.ru
 aladdin.ru
+algdev.ru
 algopartners.ru
 algoritmika.su
 algteam.ru
@@ -448,6 +449,7 @@ ms-web.ru
 msch.eye.salute.ru
 msk-ix.ru
 mtsmedia.ru
+multimedia.ocs.ru
 musickion.ru
 mybook.ru
 mypochta.ru
@@ -529,6 +531,7 @@ ps-rs.rfaces.ru
 ps-t.rfaces.ru
 ps.rfaces.ru
 ptsecurity.ru
+push-m3.ru
 pwdss.ru
 pxit.ru
 qdrant.eye.salute.ru
@@ -730,6 +733,7 @@ trino.giga.salute.ru
 trsystem68.ru
 tutoria.ru
 tvc.ru
+typing.dldevs.ru
 u1c.ru
 uat-mesh.ad-tech.ru
 uat.ad-tech.ru

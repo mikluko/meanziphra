@@ -33,6 +33,7 @@ admoblkaluga.ru
 admpgo.ru
 admsel.ru
 admtyumen.ru
+adygheya.ru
 agp.plagate.ru
 ai.gov.ru
 ai72.ru
@@ -240,6 +241,7 @@ fam.plagate.ru
 favr.ru
 fbuz11.ru
 fbuz16.ru
+fbuz26.ru
 fbuz66.ru
 fca-rosminzdrav.ru
 fcao.ru
@@ -264,6 +266,7 @@ finance.ivanovoobl.ru
 finasb.ru
 fingram26.ru
 fips.ru
+fkr26.ru
 fmbansk.ru
 fntp-mcx.ru
 foms74.ru
@@ -483,6 +486,7 @@ mail.nic-itep.ru
 mail.oparina4.ru
 mail.plagate.ru
 mail.rpnrb.ufanet.ru
+map.mgis42.ru
 mapm.ru
 mari-el.gov.ru
 mari-karta.ru
@@ -578,6 +582,7 @@ niig.su
 niineptun.ru
 niipolyus.ru
 niisi.ru
+niisvt.ru
 niitp.ru
 nimro.ru
 nioch.nsc.ru
@@ -656,7 +661,6 @@ poi.dvo.ru
 portal.fhdgso.ru
 portalkso.ru
 post.oparina4.ru
-praskoveya-dshi.stv.muzkult.ru
 pravmin74.ru
 pred-agp.plagate.ru
 pred-ik.plagate.ru
@@ -684,6 +688,7 @@ rem0.oparina4.ru
 repa.plagate.ru
 report.depfin70.ru
 rerihspbhu.ru
+research.ocs.ru
 rg.gov.ru
 rgantd.ru
 rgis.spb.ru
@@ -906,6 +911,7 @@ voda.gov.ru
 volbti.ru
 volgadmin.ru
 volgafin.ru
+volganet.ru
 volgoduma.ru
 volgograd.ru
 vologda-city.ru

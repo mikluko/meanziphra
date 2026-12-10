@@ -173,6 +173,7 @@ gn.com.ru
 gnppregion.ru
 go.ioffe.ru
 gorsetkos.ru
+goz.ru
 goznak.ru
 goznakinvest.ru
 gpb-ee.ru
@@ -280,6 +281,7 @@ mrg-v.su
 mrgtula.ru
 mrgv.ru
 mtronics.ru
+nc.stanki.ru
 niip.ru
 niistali.ru
 nm-conference.ru
@@ -305,6 +307,7 @@ npzoptics.ru
 ntc-zarya.ru
 oaovoentorg.ru
 ocxo.ru
+officeonline.amur.pokrmine.ru
 ogk2.ru
 okb-novator.ru
 okbm.nnov.ru
@@ -404,6 +407,7 @@ severstalssc.ru
 sevesk.ru
 sevmash.ru
 sfn-am.ru
+sharepoint.amur.pokrmine.ru
 sibanthracite.ru
 sibintek-soft.ru
 sibintek.ru

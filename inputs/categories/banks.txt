@@ -481,6 +481,7 @@ gpb-factoring.ru
 gpb.ru
 gpbcom.ru
 gpbf.ru
+gpbi.ru
 gpbin.ru
 gpbl.ru
 gpbspace.ru
@@ -530,6 +531,7 @@ ibank.amanatpay.ru
 ibank.asiainvestbank.ru
 ibank.procommercebank.ru
 ibank.profitbank.ru
+ibank.selkombank.ru
 ibank.tpsb.com.ru
 ibgroup.ru
 ibispb.ru
@@ -861,6 +863,7 @@ pragmatiksim.ru
 prd.dlh.uralfd.ru
 preprod-mobile.brokerkf.ru
 preprodarm.toyotafs.ru
+presta.ru
 primbank.ru
 priovtb.ru
 private-banking.ru
@@ -978,6 +981,7 @@ sber.ru
 sber2b.ru
 sber3d.ru
 sberads.ru
+sberaipay.sberdevices.ru
 sberapiin.mbafin.ru
 sberauto.ru
 sberb2b.ru
