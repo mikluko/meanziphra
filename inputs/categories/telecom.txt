@@ -34,7 +34,6 @@ cstweb3.tch.ru
 cstwebu.tch.ru
 cus.tch.ru
 dealer.onlime.ru
-dev.intmts.ru
 dns.mwsapis.ru
 doc.rscc.ru
 dom.ru
@@ -57,11 +56,15 @@ iam.mwsapis.ru
 ibmobile.avangard.ru
 ident.tch.ru
 identt.tch.ru
+intmts.ru
 iot-ertelecom.ru
 istok.tch.ru
 it-grad.ru
 iws.tch.ru
 jobsmodern.ru
+k8s-personal.mts-corp.ru
+k8s-ppd.mts-corp.ru
+k8s-ppd2.mts-corp.ru
 kerch.tch.ru
 kms.mwsapis.ru
 kolpinonet.ru
