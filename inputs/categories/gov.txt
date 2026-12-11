@@ -153,6 +153,7 @@ csvr.ru
 cvat.oparina4.ru
 cvmir.ru
 czn-rzn.ru
+czn47.ru
 dayseducaltai.ru
 ddt-unost.spb.ru
 depagro32.ru
@@ -191,6 +192,7 @@ dpr-gov.ru
 ds5.spb.ru
 dshi1-maikop.adg.muzkult.ru
 dumabratsk.ru
+dumaksl.ru
 dvfu.ru
 dvv1.ru
 ecert.gov.ru
@@ -370,6 +372,7 @@ iapras.ru
 idworld.phoenix-dnr.ru
 igcpc.ru
 igmapo.ru
+igps.ru
 iiot.gov.ru
 iitp.ru
 iiun.ru
@@ -896,6 +899,7 @@ vestnik-bratsk.ru
 vetrf.ru
 vetstav.ru
 vgltu.ru
+viam.ru
 vimis.oparina4.ru
 virustest.gov.ru
 visit-petersburg.ru
