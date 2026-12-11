@@ -144,6 +144,7 @@ clouddc.ru
 cm.sftcomp.ru
 cnt-it.ru
 coder.eye.salute.ru
+compuway.ru
 consultant.ru
 containerapps.ru
 corpmail.ru
@@ -189,10 +190,7 @@ dev-vkplay.ru
 dev-wiki02.astralinux.ru
 dev.ad-tech.ru
 dev.onecld.ru
-developer.sber.ru
-developer.sberbank.ru
 developers.sber.ru
-developers.sberbank.ru
 devmail.ru
 devos.astralinux.ru
 devpi.eye.salute.ru
@@ -632,7 +630,6 @@ sj-dev.ru
 slavsoft.ru
 slon-e.ru
 smailbox.ru
-smartmarket.sber.ru
 smartproektsystems.ru
 smsgold.ru
 soft-start.ru
@@ -666,7 +663,6 @@ stage-life-dvis.astralinux.ru
 stage-life.astralinux.ru
 stage-lkjira.astralinux.ru
 stage-mesh.ad-tech.ru
-stage-termidesk.dds.astralinux.ru
 stage-vmselect.lk.astra-team.ru
 stage-wiki.astralinux.ru
 stage-wiki02.astralinux.ru
@@ -776,6 +772,7 @@ vkuserdocs.ru
 vkuserphoto.ru
 vkuservideo.ru
 vkvideo.ru
+vlabcloud.ocs.ru
 vmauth-am-dev.dev.astra-monitoring.astralinux.ru
 vmauth-am-seed-test.dev.astra-monitoring.astralinux.ru
 vmauth-am-stage.dev.astra-monitoring.astralinux.ru
