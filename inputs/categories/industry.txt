@@ -68,6 +68,7 @@ checkib.avangard.ru
 chelnyvodokanal.ru
 chemical.ru
 cherpwd.stal.ru
+chkpz.ru
 chmz.ru
 chzt.ru
 ckb-rubin.ru
@@ -538,6 +539,7 @@ xn--80addcszobq.xn--p1ai
 xn--80aefebaq2aefmjn9bxd.xn--p1ai
 xn--80agfa2babkkggig1a5jqa.xn--p1ai
 xn--80ahbbiggbxxyl2q.xn--p1ai
+xn--80ahhihx.xn--p1ai
 xn--80ajjcnbcfefyhq1p.xn--p1ai
 xn--80akxamidgr5f.xn--p1ai
 xn--90adf1affdogfm1isa.xn--p1ai
@@ -548,6 +550,7 @@ xn--c1adavfidddbbcodfvk7pg.xn--p1ai
 xn--d1aqf.xn--p1ai
 xn--d1auahegc7h.xn--p1ai
 xn--e1apchgin9d.xn--p1ai
+xn--g1afp4a.xn--p1ai
 xn--g1ao9b.xn--p1ai
 xn--h1ahecbk.xn--p1ai
 yakno.ru

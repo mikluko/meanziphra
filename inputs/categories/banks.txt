@@ -937,6 +937,7 @@ rosbank-auto.ru
 rosbank-dom.ru
 rosbank-leasing.ru
 rosbank.ru
+roscap.ru
 rosdolg.ru
 rosevrobank.ru
 rossitabank.ru
@@ -974,6 +975,7 @@ savingsim.ru
 sb-broker.ru
 sb-s.ru
 sber-a.ru
+sber-hook.auto-city61-tools.ru
 sber-pravo.ru
 sber-unity.ru
 sber.echo-games.ru
