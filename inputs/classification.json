@@ -967,6 +967,10 @@
       "category": "internet",
       "confidence": 0.66
     },
+    "name:bebras.ru": {
+      "category": "other",
+      "confidence": 0.66
+    },
     "name:bel.dev.home.megafon.ru": {
       "category": "telecom",
       "confidence": 0.97
@@ -1322,6 +1326,10 @@
       "category": "other",
       "confidence": 0.93
     },
+    "name:cert.nuc-1585f893a8db4c93.unforgettable-keenly.ru": {
+      "category": "other",
+      "confidence": 0.85
+    },
     "name:cert.nuc-166025da8838403a.tougher-astonishment.ru": {
       "category": "other",
       "confidence": 0.91
@@ -1389,6 +1397,10 @@
     "name:cert.nuc-24806bf85e744d20.respite-blossom.ru": {
       "category": "other",
       "confidence": 0.94
+    },
+    "name:cert.nuc-250bfa058d0743a9.respite-blossom.ru": {
+      "category": "other",
+      "confidence": 0.95
     },
     "name:cert.nuc-253eb80e63554a65.genuine-productive.ru": {
       "category": "other",
@@ -1562,6 +1574,10 @@
       "category": "other",
       "confidence": 0.92
     },
+    "name:cert.nuc-507a5fe5406646b7.genuine-productive.ru": {
+      "category": "other",
+      "confidence": 0.85
+    },
     "name:cert.nuc-50e0e6cdd11c4bb0.tougher-astonishment.ru": {
       "category": "other",
       "confidence": 0.87
@@ -1570,9 +1586,17 @@
       "category": "other",
       "confidence": 0.84
     },
+    "name:cert.nuc-5202385c571540d2.unforgettable-keenly.ru": {
+      "category": "other",
+      "confidence": 0.86
+    },
     "name:cert.nuc-53c8b17dae4e4b1b.unforgettable-keenly.ru": {
       "category": "other",
       "confidence": 0.9
+    },
+    "name:cert.nuc-54a5d07d65fc4232.respite-blossom.ru": {
+      "category": "other",
+      "confidence": 0.95
     },
     "name:cert.nuc-56c3ac0adee94de6.genuine-productive.ru": {
       "category": "other",
@@ -1601,6 +1625,10 @@
     "name:cert.nuc-5f626b174e474731.unforgettable-keenly.ru": {
       "category": "other",
       "confidence": 0.85
+    },
+    "name:cert.nuc-5fc42a4e2cb14633.unforgettable-keenly.ru": {
+      "category": "other",
+      "confidence": 0.79
     },
     "name:cert.nuc-603ae1c52e0146a2.unforgettable-keenly.ru": {
       "category": "other",
@@ -1633,6 +1661,10 @@
     "name:cert.nuc-64474452ac914c93.unforgettable-keenly.ru": {
       "category": "other",
       "confidence": 0.87
+    },
+    "name:cert.nuc-646ca0140ede49d5.unforgettable-keenly.ru": {
+      "category": "other",
+      "confidence": 0.85
     },
     "name:cert.nuc-64b3a1f74a8946f9.tougher-astonishment.ru": {
       "category": "other",
@@ -1669,6 +1701,10 @@
     "name:cert.nuc-6c5a33765ee34c89.tougher-astonishment.ru": {
       "category": "other",
       "confidence": 0.91
+    },
+    "name:cert.nuc-6d4def35de3742ec.genuine-productive.ru": {
+      "category": "other",
+      "confidence": 0.85
     },
     "name:cert.nuc-7056d2d5a68d4355.unforgettable-keenly.ru": {
       "category": "other",
@@ -1718,6 +1754,10 @@
       "category": "other",
       "confidence": 0.87
     },
+    "name:cert.nuc-7a65c6c98249454d.tougher-astonishment.ru": {
+      "category": "other",
+      "confidence": 0.87
+    },
     "name:cert.nuc-7ad330a4d8974ce6.respite-blossom.ru": {
       "category": "other",
       "confidence": 0.93
@@ -1731,6 +1771,10 @@
       "confidence": 0.81
     },
     "name:cert.nuc-7dc9768971ea4e48.respite-blossom.ru": {
+      "category": "other",
+      "confidence": 0.93
+    },
+    "name:cert.nuc-7e1c90e184514cd5.tougher-astonishment.ru": {
       "category": "other",
       "confidence": 0.93
     },
@@ -1769,6 +1813,10 @@
     "name:cert.nuc-85494b3e66a74f6f.unforgettable-keenly.ru": {
       "category": "other",
       "confidence": 0.87
+    },
+    "name:cert.nuc-854dc11f248c4ba8.respite-blossom.ru": {
+      "category": "other",
+      "confidence": 0.94
     },
     "name:cert.nuc-85731de3437f4a3c.unforgettable-keenly.ru": {
       "category": "other",
@@ -1998,6 +2046,10 @@
       "category": "other",
       "confidence": 0.92
     },
+    "name:cert.nuc-b1ce166f6264460b.tougher-astonishment.ru": {
+      "category": "other",
+      "confidence": 0.92
+    },
     "name:cert.nuc-b1fb73fa647c4d80.tougher-astonishment.ru": {
       "category": "other",
       "confidence": 0.93
@@ -2169,6 +2221,10 @@
     "name:cert.nuc-d36a12aa15914264.unforgettable-keenly.ru": {
       "category": "other",
       "confidence": 0.79
+    },
+    "name:cert.nuc-d3a0531e01474845.unforgettable-keenly.ru": {
+      "category": "other",
+      "confidence": 0.83
     },
     "name:cert.nuc-d3dcf1781f6944d4.unforgettable-keenly.ru": {
       "category": "other",
@@ -2390,9 +2446,17 @@
       "category": "other",
       "confidence": 0.91
     },
+    "name:cert.nuc-fa4c7af654044ae4.tougher-astonishment.ru": {
+      "category": "other",
+      "confidence": 0.92
+    },
     "name:cert.nuc-fa938c55009f4dd9.tougher-astonishment.ru": {
       "category": "other",
       "confidence": 0.93
+    },
+    "name:cert.nuc-fae23de1dcc7488a.unforgettable-keenly.ru": {
+      "category": "other",
+      "confidence": 0.79
     },
     "name:cert.nuc-fcc75f984d6c4f27.unforgettable-keenly.ru": {
       "category": "other",
@@ -6523,6 +6587,10 @@
       "category": "other",
       "confidence": 0.85
     },
+    "name:nuc-05ea120e8ec64799.exult-unparalleled.ru": {
+      "category": "other",
+      "confidence": 0.87
+    },
     "name:nuc-0649eeb1b0b24bf8.profusion-nonviolence.ru": {
       "category": "other",
       "confidence": 0.92
@@ -6623,6 +6691,10 @@
       "category": "other",
       "confidence": 0.87
     },
+    "name:nuc-10c7169560cf4519.profusion-nonviolence.ru": {
+      "category": "other",
+      "confidence": 0.92
+    },
     "name:nuc-10f24a8af439469e.finest-recommendation.ru": {
       "category": "other",
       "confidence": 0.87
@@ -6691,9 +6763,17 @@
       "category": "other",
       "confidence": 0.91
     },
+    "name:nuc-1b0540f59a3a4f06.profusion-nonviolence.ru": {
+      "category": "other",
+      "confidence": 0.9
+    },
     "name:nuc-1c4ec5f60adf49aa.prodigiously-outstrip.ru": {
       "category": "other",
       "confidence": 0.92
+    },
+    "name:nuc-1ca8bc37e8074eb8.finest-recommendation.ru": {
+      "category": "other",
+      "confidence": 0.9
     },
     "name:nuc-1d0da23417b74b21.finest-recommendation.ru": {
       "category": "other",
@@ -6718,6 +6798,10 @@
     "name:nuc-1e53c5816b9741d9.finest-recommendation.ru": {
       "category": "other",
       "confidence": 0.87
+    },
+    "name:nuc-1f52569529f14201.exult-unparalleled.ru": {
+      "category": "other",
+      "confidence": 0.91
     },
     "name:nuc-1f5bdb91d0f14f31.exult-unparalleled.ru": {
       "category": "other",
@@ -6863,6 +6947,10 @@
       "category": "other",
       "confidence": 0.9
     },
+    "name:nuc-2db5e83cd3a9413a.finest-recommendation.ru": {
+      "category": "other",
+      "confidence": 0.89
+    },
     "name:nuc-2df7f0d9a4194a6f.finest-recommendation.ru": {
       "category": "other",
       "confidence": 0.87
@@ -6886,6 +6974,10 @@
     "name:nuc-2ff028d6c9e34007.exult-unparalleled.ru": {
       "category": "other",
       "confidence": 0.9
+    },
+    "name:nuc-302778c847d14bbb.prodigiously-outstrip.ru": {
+      "category": "other",
+      "confidence": 0.93
     },
     "name:nuc-30b5d25076284c35.finest-recommendation.ru": {
       "category": "other",
@@ -7179,6 +7271,10 @@
       "category": "other",
       "confidence": 0.87
     },
+    "name:nuc-51c21d8111e94b30.prodigiously-outstrip.ru": {
+      "category": "other",
+      "confidence": 0.92
+    },
     "name:nuc-51f25a86fe214c76.prodigiously-outstrip.ru": {
       "category": "other",
       "confidence": 0.91
@@ -7252,6 +7348,10 @@
       "confidence": 0.89
     },
     "name:nuc-5bcecd64591b4139.exult-unparalleled.ru": {
+      "category": "other",
+      "confidence": 0.9
+    },
+    "name:nuc-5ce4d445f53e49d6.finest-recommendation.ru": {
       "category": "other",
       "confidence": 0.9
     },
@@ -7431,6 +7531,14 @@
       "category": "other",
       "confidence": 0.93
     },
+    "name:nuc-70b666bceb224f0d.exult-unparalleled.ru": {
+      "category": "other",
+      "confidence": 0.87
+    },
+    "name:nuc-71a5aa41586e469e.profusion-nonviolence.ru": {
+      "category": "other",
+      "confidence": 0.89
+    },
     "name:nuc-71a7ec3e1e794491.prodigiously-outstrip.ru": {
       "category": "other",
       "confidence": 0.93
@@ -7446,6 +7554,10 @@
     "name:nuc-76cfaa8c29b143cc.exult-unparalleled.ru": {
       "category": "other",
       "confidence": 0.86
+    },
+    "name:nuc-77220960397343e5.prodigiously-outstrip.ru": {
+      "category": "other",
+      "confidence": 0.93
     },
     "name:nuc-780c3c2cc8eb4fcb.finest-recommendation.ru": {
       "category": "other",
@@ -7535,6 +7647,10 @@
       "category": "other",
       "confidence": 0.87
     },
+    "name:nuc-8281d8ea144948fe.prodigiously-outstrip.ru": {
+      "category": "other",
+      "confidence": 0.93
+    },
     "name:nuc-82d455.crocke.ru": {
       "category": "other",
       "confidence": 0.83
@@ -7550,6 +7666,10 @@
     "name:nuc-84ff2536180941cb.finest-recommendation.ru": {
       "category": "other",
       "confidence": 0.85
+    },
+    "name:nuc-851919e325f74c84.exult-unparalleled.ru": {
+      "category": "other",
+      "confidence": 0.9
     },
     "name:nuc-859774b2330d4b55.profusion-nonviolence.ru": {
       "category": "other",
@@ -7622,6 +7742,10 @@
     "name:nuc-8cb0280755e246b0.exult-unparalleled.ru": {
       "category": "other",
       "confidence": 0.87
+    },
+    "name:nuc-8d4fbe911c55421a.exult-unparalleled.ru": {
+      "category": "other",
+      "confidence": 0.91
     },
     "name:nuc-8d7aa428b920409a.exult-unparalleled.ru": {
       "category": "other",
@@ -8035,6 +8159,10 @@
       "category": "other",
       "confidence": 0.9
     },
+    "name:nuc-ca6afcc680ef497c.profusion-nonviolence.ru": {
+      "category": "other",
+      "confidence": 0.92
+    },
     "name:nuc-cabea8d4d2cb4301.profusion-nonviolence.ru": {
       "category": "other",
       "confidence": 0.91
@@ -8052,6 +8180,10 @@
       "confidence": 0.84
     },
     "name:nuc-cb73ff4fff1542b1.finest-recommendation.ru": {
+      "category": "other",
+      "confidence": 0.86
+    },
+    "name:nuc-cbeb63b912a9475e.profusion-nonviolence.ru": {
       "category": "other",
       "confidence": 0.86
     },
@@ -8078,6 +8210,10 @@
     "name:nuc-d1731bd3bbb542bb.profusion-nonviolence.ru": {
       "category": "other",
       "confidence": 0.9
+    },
+    "name:nuc-d1fbced5d1c7448a.profusion-nonviolence.ru": {
+      "category": "other",
+      "confidence": 0.89
     },
     "name:nuc-d1ff924c7b2844c8.profusion-nonviolence.ru": {
       "category": "other",
@@ -8198,6 +8334,10 @@
     "name:nuc-e1054ed7d4044105.prodigiously-outstrip.ru": {
       "category": "other",
       "confidence": 0.86
+    },
+    "name:nuc-e14be74232a7449f.finest-recommendation.ru": {
+      "category": "other",
+      "confidence": 0.83
     },
     "name:nuc-e1dc772853414b99.finest-recommendation.ru": {
       "category": "other",
@@ -8336,6 +8476,10 @@
       "confidence": 0.86
     },
     "name:nuc-f9a6b71bcfa048ba.exult-unparalleled.ru": {
+      "category": "other",
+      "confidence": 0.83
+    },
+    "name:nuc-fa1c6cb3fb9a4bde.exult-unparalleled.ru": {
       "category": "other",
       "confidence": 0.83
     },
@@ -11577,10 +11721,6 @@
       "category": "telecom",
       "confidence": 0.99
     },
-    "name:volnu.ru": {
-      "category": "other",
-      "confidence": 0.73
-    },
     "name:vologda.dev.home.megafon.ru": {
       "category": "telecom",
       "confidence": 0.95
@@ -12237,10 +12377,6 @@
     "name:xn--80aalqacudkeiwckpc.xn--p1ai": {
       "category": "other",
       "confidence": 0.84
-    },
-    "name:xn--80addfbb6bm6a.xn--p1ai": {
-      "category": "other",
-      "confidence": 0.89
     },
     "name:xn--80aebecah6apa1adyldqm2sra.xn--p1ai": {
       "category": "other",
