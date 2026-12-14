@@ -186,11 +186,6 @@
       "confidence": 0.59,
       "review": true
     },
-    "name:acquiring.phoenix-dnr.ru": {
-      "category": "other",
-      "confidence": 0.38,
-      "review": true
-    },
     "name:adb-i.vkteam.ru": {
       "category": "internet",
       "confidence": 0.57,
@@ -1104,11 +1099,6 @@
       "category": "other",
       "confidence": 0.68
     },
-    "name:bulksms.phoenix-dnr.ru": {
-      "category": "other",
-      "confidence": 0.33,
-      "review": true
-    },
     "name:burya.rspp.ru": {
       "category": "gov",
       "confidence": 0.34,
@@ -1137,11 +1127,6 @@
     "name:business.domrfbank.ru": {
       "category": "banks",
       "confidence": 0.93
-    },
-    "name:business.phoenix-dnr.ru": {
-      "category": "other",
-      "confidence": 0.37,
-      "review": true
     },
     "name:businesspreprod.domrfbank.ru": {
       "category": "banks",
@@ -4020,11 +4005,6 @@
       "confidence": 0.53,
       "review": true
     },
-    "name:go.ioffe.ru": {
-      "category": "industry",
-      "confidence": 0.22,
-      "review": true
-    },
     "name:go.mobileid.megafon.ru": {
       "category": "telecom",
       "confidence": 1
@@ -4434,11 +4414,6 @@
       "confidence": 0.45,
       "review": true
     },
-    "name:idworld.phoenix-dnr.ru": {
-      "category": "gov",
-      "confidence": 0.45,
-      "review": true
-    },
     "name:iflash.video.ria.ru": {
       "category": "internet",
       "confidence": 0.85
@@ -4450,10 +4425,6 @@
     "name:ift-lk.domrfbank.ru": {
       "category": "banks",
       "confidence": 0.85
-    },
-    "name:ifxt.ru": {
-      "category": "other",
-      "confidence": 0.77
     },
     "name:ihapi-mock.engagement.dev.sberdevices.ru": {
       "category": "internet",
@@ -4819,10 +4790,6 @@
     "name:journal.tinkoff.ru": {
       "category": "banks",
       "confidence": 0.92
-    },
-    "name:journals.ioffe.ru": {
-      "category": "gov",
-      "confidence": 0.78
     },
     "name:jss.corp.mail.ru": {
       "category": "internet",
@@ -5645,10 +5612,6 @@
       "category": "other",
       "confidence": 0.78
     },
-    "name:mail.ioffe.ru": {
-      "category": "gov",
-      "confidence": 0.7
-    },
     "name:mail.ipc.rssi.ru": {
       "category": "gov",
       "confidence": 0.71
@@ -6302,10 +6265,6 @@
     "name:my.kalkulatorzp.ru": {
       "category": "other",
       "confidence": 0.68
-    },
-    "name:my.phoenix-dnr.ru": {
-      "category": "gov",
-      "confidence": 0.7
     },
     "name:my.sellplus.ru": {
       "category": "other",
@@ -8615,17 +8574,9 @@
       "category": "other",
       "confidence": 0.7
     },
-    "name:ojs.ioffe.ru": {
-      "category": "gov",
-      "confidence": 0.76
-    },
     "name:oknazone.ru": {
       "category": "other",
       "confidence": 0.7
-    },
-    "name:old.ioffe.ru": {
-      "category": "gov",
-      "confidence": 0.77
     },
     "name:old.rspp.ru": {
       "category": "gov",
@@ -9068,11 +9019,6 @@
       "category": "gov",
       "confidence": 1,
       "org": "The Ministry of Digital Development of Russia"
-    },
-    "name:phoenix-dnr.ru": {
-      "category": "other",
-      "confidence": 0.45,
-      "review": true
     },
     "name:photo.katantsev.ru": {
       "category": "other",
@@ -11815,11 +11761,6 @@
       "category": "telecom",
       "confidence": 0.99
     },
-    "name:webmail.ioffe.ru": {
-      "category": "gov",
-      "confidence": 0.49,
-      "review": true
-    },
     "name:webtools11.ru": {
       "category": "other",
       "confidence": 0.82
@@ -12083,10 +12024,6 @@
     "name:www.intelwebs.ru": {
       "category": "other",
       "confidence": 0.73
-    },
-    "name:www.ioffe.ru": {
-      "category": "gov",
-      "confidence": 0.77
     },
     "name:www.it-brigita.ru": {
       "category": "other",

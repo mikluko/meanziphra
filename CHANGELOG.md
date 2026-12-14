@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.59] - 2026-12-14
+
+### Removed
+
+- Удалены записи классификации доменов, более не наблюдаемых в логах Certificate Transparency (phoenix-dnr.ru, ioffe.ru, ifxt.ru и их поддомены); состав списков доменов для сертификатов не изменился.
+
 ## [0.5.58] - 2026-12-13
 
 ### Changed
@@ -899,7 +905,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Релиз публикует `anchor.crt` и `cat-<категория>.crt`, выпущенные с эфемерным ключом, с аттестацией сборки.
 - `config.example.yaml` описывает все поля конфига.
 
-[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.58...HEAD
+[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.59...HEAD
+[0.5.59]: https://github.com/mikluko/meanziphra/compare/v0.5.58...v0.5.59
 [0.5.58]: https://github.com/mikluko/meanziphra/compare/v0.5.57...v0.5.58
 [0.5.57]: https://github.com/mikluko/meanziphra/compare/v0.5.56...v0.5.57
 [0.5.56]: https://github.com/mikluko/meanziphra/compare/v0.5.55...v0.5.56
