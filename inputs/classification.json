@@ -2842,10 +2842,6 @@
       "category": "internet",
       "confidence": 0.6
     },
-    "name:cryont.ru": {
-      "category": "other",
-      "confidence": 0.69
-    },
     "name:cs.astralinux.ru": {
       "category": "internet",
       "confidence": 0.74
@@ -2972,11 +2968,6 @@
     "name:d-agency.su": {
       "category": "other",
       "confidence": 0.81
-    },
-    "name:da.ioffe.ru": {
-      "category": "gov",
-      "confidence": 0.49,
-      "review": true
     },
     "name:dabwiki.devsec.astralinux.ru": {
       "category": "internet",
@@ -4324,10 +4315,6 @@
     "name:hub.test-middle.megafon.ru": {
       "category": "telecom",
       "confidence": 0.99
-    },
-    "name:i.megafon.ru": {
-      "category": "telecom",
-      "confidence": 1
     },
     "name:iac.dev.sberdevices.ru": {
       "category": "banks",
@@ -5679,10 +5666,6 @@
       "category": "other",
       "confidence": 0.47,
       "review": true
-    },
-    "name:mail.vikingbank.ru": {
-      "category": "banks",
-      "confidence": 0.99
     },
     "name:mail.vyb.spb.ru": {
       "category": "other",
@@ -8749,19 +8732,9 @@
       "confidence": 0.49,
       "review": true
     },
-    "name:ostec-electro.ru": {
-      "category": "other",
-      "confidence": 0.58,
-      "review": true
-    },
     "name:ostec-etc.ru": {
       "category": "other",
       "confidence": 0.67
-    },
-    "name:ostec-group.ru": {
-      "category": "other",
-      "confidence": 0.54,
-      "review": true
     },
     "name:ostec-st.ru": {
       "category": "other",
@@ -8770,10 +8743,6 @@
     "name:ostec-test.ru": {
       "category": "other",
       "confidence": 0.77
-    },
-    "name:ot.its61.ru": {
-      "category": "other",
-      "confidence": 0.66
     },
     "name:ov.deadtroll.ru": {
       "category": "other",
@@ -10178,10 +10147,6 @@
     "name:sherekhan.oneme.ru": {
       "category": "other",
       "confidence": 0.81
-    },
-    "name:shibaev.su": {
-      "category": "other",
-      "confidence": 0.94
     },
     "name:shilinka.ru": {
       "category": "other",
