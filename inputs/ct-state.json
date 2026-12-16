@@ -1,9 +1,9 @@
 {
   "logs": {
     "https://26.ctlog.digital.gov.ru/2026/": 9401,
-    "https://27.ctlog.digital.gov.ru/2027/": 16669,
+    "https://27.ctlog.digital.gov.ru/2027/": 16811,
     "https://ctlog2026.mail.ru/nca2026/": 10282,
-    "https://ctlog2027.mail.ru/nca2027/": 17497
+    "https://ctlog2027.mail.ru/nca2027/": 17646
   },
   "names": {
     "0001cmnode01.msk.mts.ru": {
@@ -323,9 +323,6 @@
       "org": "JSC 1C GROUP",
       "inn": "9713033887",
       "ogrn": "1267700057558"
-    },
-    "1c.ioffe.ru": {
-      "not_after": "2026-12-15"
     },
     "1c.krao.ru": {
       "not_after": "2027-07-14",
@@ -907,7 +904,7 @@
       "ogrn": "1247700471919"
     },
     "3ds1.myskb.ru": {
-      "not_after": "2027-06-18",
+      "not_after": "2027-12-15",
       "org": "АКЦИОНЕРНОЕ ОБЩЕСТВО БАНК СИНАРА",
       "inn": "6608003052",
       "ogrn": "1026600000460"
@@ -1018,7 +1015,7 @@
       "ogrn": "1126670024106"
     },
     "41.rospotrebnadzor.ru": {
-      "not_after": "2026-12-17"
+      "not_after": "2027-03-15"
     },
     "4270.ru": {
       "not_after": "2027-10-01"
@@ -1184,6 +1181,9 @@
       "org": "Управление Роспотребнадзора по Самарской области",
       "inn": "6316098843",
       "ogrn": "1056316019935"
+    },
+    "64.rospotrebnadzor.ru": {
+      "not_after": "2027-03-15"
     },
     "66.rospotrebnadzor.ru": {
       "not_after": "2027-09-11",
@@ -2337,9 +2337,6 @@
     "adgpost.sonarplus.ru": {
       "not_after": "2027-03-13"
     },
-    "adguard.artyums.ru": {
-      "not_after": "2026-12-15"
-    },
     "adm-dev-sso.dev.lk.astra-team.ru": {
       "not_after": "2026-12-29"
     },
@@ -2877,6 +2874,12 @@
       "inn": "7736279160",
       "ogrn": "5167746080057"
     },
+    "advanta.gsfrb.ru": {
+      "not_after": "2027-12-15",
+      "org": "АО Фонд жилищного строительства Республики Башкортостан",
+      "inn": "0274397100",
+      "ogrn": "1250200026592"
+    },
     "adygea.dev.home.megafon.ru": {
       "not_after": "2027-01-06"
     },
@@ -2900,6 +2903,12 @@
       "org": "Администрация Главы РА и Кабинета Министров РА",
       "inn": "0105014064",
       "ogrn": "1020100703523"
+    },
+    "adygregiongaz.ru": {
+      "not_after": "2027-12-15",
+      "org": "ООО Газпром межрегионгаз Майкоп",
+      "inn": "0105030468",
+      "ogrn": "1020100700938"
     },
     "ae-open.ris61edu.ru": {
       "not_after": "2026-12-29"
@@ -3142,7 +3151,7 @@
       "ogrn": "1027739667614"
     },
     "agreement.gm.sdp.sber.ru": {
-      "not_after": "2027-03-19",
+      "not_after": "2027-12-15",
       "org": "Sberbank of Russia",
       "inn": "7707083893",
       "ogrn": "1027700132195"
@@ -3178,7 +3187,7 @@
       "ogrn": "1135247000184"
     },
     "agvpx.mfk-bank.ru": {
-      "not_after": "2026-12-20"
+      "not_after": "2027-03-15"
     },
     "agw-auth-prod.bankdolinsk.ru": {
       "not_after": "2027-07-17",
@@ -3357,9 +3366,6 @@
     },
     "aigorbatov-routing3-6760.nuc-test-anything.yandex-net.ru": {
       "not_after": "2027-01-05"
-    },
-    "aihor.ru": {
-      "not_after": "2026-12-15"
     },
     "aihr.rt.ru": {
       "not_after": "2027-11-11",
@@ -3576,6 +3582,12 @@
     },
     "aironteh.ru": {
       "not_after": "2027-01-19"
+    },
+    "airport33.ru": {
+      "not_after": "2027-12-15",
+      "org": "ГБУ ВО ВЛАДИМИРСКАЯ АВИАБАЗА",
+      "inn": "3327829112",
+      "ogrn": "1073327000933"
     },
     "airwatch.mtsbank.ru": {
       "not_after": "2027-07-01",
@@ -4192,6 +4204,12 @@
       "inn": "6453119615",
       "ogrn": "1116453009155"
     },
+    "almaz.sdp.sber.ru": {
+      "not_after": "2027-12-15",
+      "org": "Sberbank of Russia",
+      "inn": "7707083893",
+      "ogrn": "1027700132195"
+    },
     "almazova.21-school.ru": {
       "not_after": "2027-01-14",
       "org": "ANO School-21",
@@ -4472,7 +4490,7 @@
       "ogrn": "1027700132195"
     },
     "analytics.sdp.sber.ru": {
-      "not_after": "2027-03-19",
+      "not_after": "2027-12-15",
       "org": "Sberbank of Russia",
       "inn": "7707083893",
       "ogrn": "1027700132195"
@@ -4623,6 +4641,9 @@
     },
     "antifraudbigdata.t2.ru": {
       "not_after": "2027-02-04"
+    },
+    "antonylexar.ru": {
+      "not_after": "2027-03-15"
     },
     "anyvpn-dbn.yadro.com": {
       "not_after": "2027-08-11",
@@ -5899,6 +5920,12 @@
       "inn": "7702770003",
       "ogrn": "1117746689840"
     },
+    "api.sro19.pro": {
+      "not_after": "2027-12-15",
+      "org": "Саморегулируемая организация Ассоциация Союз Энергоэффективность",
+      "inn": "6670268413",
+      "ogrn": "1096600003510"
+    },
     "api.stage.vkqviz.ru": {
       "not_after": "2027-07-15",
       "org": "VK LLC",
@@ -6410,7 +6437,7 @@
       "ogrn": "1027739850962"
     },
     "appdata-hue.sdp.sber.ru": {
-      "not_after": "2027-03-19",
+      "not_after": "2027-12-15",
       "org": "Sberbank of Russia",
       "inn": "7707083893",
       "ogrn": "1027700132195"
@@ -6972,9 +6999,6 @@
     },
     "artsroom.ru": {
       "not_after": "2027-08-07"
-    },
-    "artyums.ru": {
-      "not_after": "2026-12-15"
     },
     "artzapchasti.ru": {
       "not_after": "2027-06-17"
@@ -8644,18 +8668,6 @@
       "inn": "4401116480",
       "ogrn": "1144400000425"
     },
-    "autodiscover.halvakids.com": {
-      "not_after": "2026-12-15",
-      "org": "PJSC SOVCOMBANK",
-      "inn": "4401116480",
-      "ogrn": "1144400000425"
-    },
-    "autodiscover.halvakids.info": {
-      "not_after": "2026-12-15",
-      "org": "PJSC SOVCOMBANK",
-      "inn": "4401116480",
-      "ogrn": "1144400000425"
-    },
     "autodiscover.halvakids.online": {
       "not_after": "2026-12-16",
       "org": "PJSC SOVCOMBANK",
@@ -8674,18 +8686,6 @@
       "inn": "4401116480",
       "ogrn": "1144400000425"
     },
-    "autodiscover.halvakids.site": {
-      "not_after": "2026-12-15",
-      "org": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО СОВКОМБАНК",
-      "inn": "4401116480",
-      "ogrn": "1144400000425"
-    },
-    "autodiscover.halvenok.com": {
-      "not_after": "2026-12-15",
-      "org": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО СОВКОМБАНК",
-      "inn": "4401116480",
-      "ogrn": "1144400000425"
-    },
     "autodiscover.halvenok.info": {
       "not_after": "2026-12-16",
       "org": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО СОВКОМБАНК",
@@ -8695,12 +8695,6 @@
     "autodiscover.halvenok.ru": {
       "not_after": "2027-01-13",
       "org": "PJSC SOVCOMBANK",
-      "inn": "4401116480",
-      "ogrn": "1144400000425"
-    },
-    "autodiscover.halvenok.site": {
-      "not_after": "2026-12-15",
-      "org": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО СОВКОМБАНК",
       "inn": "4401116480",
       "ogrn": "1144400000425"
     },
@@ -11188,6 +11182,9 @@
       "inn": "0274051582",
       "ogrn": "1020202555240"
     },
+    "basseiny.online": {
+      "not_after": "2027-12-15"
+    },
     "bastion-tech.ru": {
       "not_after": "2027-11-23",
       "org": "Bastion",
@@ -12771,6 +12768,12 @@
       "inn": "7743001840",
       "ogrn": "1027739850962"
     },
+    "blvpn.nskbl.ru": {
+      "not_after": "2027-12-15",
+      "org": "Банк «Левобережный» (ПАО)",
+      "inn": "5404154492",
+      "ogrn": "1025400000010"
+    },
     "bm-bank.ru": {
       "not_after": "2027-02-06",
       "org": "АО \"БМ-БАНК\"",
@@ -13318,7 +13321,7 @@
       "not_after": "2027-02-10"
     },
     "brn.megafon.ru": {
-      "not_after": "2027-02-07"
+      "not_after": "2027-03-15"
     },
     "brn.staging.megafon.ru": {
       "not_after": "2027-02-27"
@@ -13802,6 +13805,12 @@
       "org": "АО ГАЗЭНЕРГОБАНК",
       "inn": "4026006420",
       "ogrn": "1024000000210"
+    },
+    "business.kk.ru": {
+      "not_after": "2027-12-15",
+      "org": "КБ Кубань Кредит ООО",
+      "inn": "2312016641",
+      "ogrn": "1022300003703"
     },
     "business.lanta.ru": {
       "not_after": "2027-08-25",
@@ -14752,7 +14761,7 @@
       "ogrn": "1197746576060"
     },
     "catalog.sdp.sber.ru": {
-      "not_after": "2027-03-19",
+      "not_after": "2027-12-15",
       "org": "Sberbank of Russia",
       "inn": "7707083893",
       "ogrn": "1027700132195"
@@ -16173,6 +16182,9 @@
     "cert.nuc-24806bf85e744d20.respite-blossom.ru": {
       "not_after": "2027-02-22"
     },
+    "cert.nuc-248c9aecf69a414c.genuine-productive.ru": {
+      "not_after": "2027-03-15"
+    },
     "cert.nuc-250bfa058d0743a9.respite-blossom.ru": {
       "not_after": "2027-03-12"
     },
@@ -16223,6 +16235,9 @@
     },
     "cert.nuc-2f9632ededae4800.respite-blossom.ru": {
       "not_after": "2027-03-08"
+    },
+    "cert.nuc-31436955e2914b3d.unforgettable-keenly.ru": {
+      "not_after": "2027-03-15"
     },
     "cert.nuc-31629c868fcc4fd6.genuine-productive.ru": {
       "not_after": "2027-02-19"
@@ -16290,11 +16305,17 @@
     "cert.nuc-42322ce3b00c4bc5.unforgettable-keenly.ru": {
       "not_after": "2027-02-17"
     },
+    "cert.nuc-4292e7a1322249a7.genuine-productive.ru": {
+      "not_after": "2027-03-15"
+    },
     "cert.nuc-42a9372480db4a56.tougher-astonishment.ru": {
       "not_after": "2027-02-17"
     },
     "cert.nuc-42b4e14372764fbe.genuine-productive.ru": {
       "not_after": "2027-03-06"
+    },
+    "cert.nuc-42e0243207fe4404.unforgettable-keenly.ru": {
+      "not_after": "2027-03-15"
     },
     "cert.nuc-43e1160091d8476b.tougher-astonishment.ru": {
       "not_after": "2027-02-19"
@@ -16362,6 +16383,9 @@
     "cert.nuc-56c3ac0adee94de6.genuine-productive.ru": {
       "not_after": "2027-03-08"
     },
+    "cert.nuc-5862c26cbfc84f2e.tougher-astonishment.ru": {
+      "not_after": "2027-03-15"
+    },
     "cert.nuc-5b52aee620ee4ac5.genuine-productive.ru": {
       "not_after": "2027-03-05"
     },
@@ -16373,6 +16397,9 @@
     },
     "cert.nuc-5c845bd116664e7b.tougher-astonishment.ru": {
       "not_after": "2027-02-23"
+    },
+    "cert.nuc-5cd97f1ace04478f.tougher-astonishment.ru": {
+      "not_after": "2027-03-15"
     },
     "cert.nuc-5df8e50f62534ef4.tougher-astonishment.ru": {
       "not_after": "2027-03-09"
@@ -16491,6 +16518,9 @@
     "cert.nuc-774359c16c5e4f8c.unforgettable-keenly.ru": {
       "not_after": "2027-02-23"
     },
+    "cert.nuc-77be894518444d3e.genuine-productive.ru": {
+      "not_after": "2027-03-15"
+    },
     "cert.nuc-783d62010a19447b.respite-blossom.ru": {
       "not_after": "2027-02-22"
     },
@@ -16512,6 +16542,9 @@
     "cert.nuc-7bc675198f6743d7.enthusiastic-delighted.online": {
       "not_after": "2026-12-27"
     },
+    "cert.nuc-7d16b200da66499c.tougher-astonishment.ru": {
+      "not_after": "2027-03-15"
+    },
     "cert.nuc-7dc9768971ea4e48.respite-blossom.ru": {
       "not_after": "2027-02-23"
     },
@@ -16532,6 +16565,9 @@
     },
     "cert.nuc-80f9bdc7f1fd424c.respite-blossom.ru": {
       "not_after": "2027-03-03"
+    },
+    "cert.nuc-81669f3a97044809.tougher-astonishment.ru": {
+      "not_after": "2027-03-16"
     },
     "cert.nuc-816b63f7fdfa43a9.tougher-astonishment.ru": {
       "not_after": "2027-02-24"
@@ -16562,6 +16598,9 @@
     },
     "cert.nuc-86f7217b684f469f.tougher-astonishment.ru": {
       "not_after": "2027-03-13"
+    },
+    "cert.nuc-8753c8b524d64010.respite-blossom.ru": {
+      "not_after": "2027-03-16"
     },
     "cert.nuc-879b84083c534cbd.unforgettable-keenly.ru": {
       "not_after": "2027-03-02"
@@ -16661,6 +16700,9 @@
     },
     "cert.nuc-a1f9ce5166b64ada.genuine-productive.ru": {
       "not_after": "2027-03-07"
+    },
+    "cert.nuc-a2db17fc579f4a91.tougher-astonishment.ru": {
+      "not_after": "2027-03-15"
     },
     "cert.nuc-a34bfc07039f4e99.tougher-astonishment.ru": {
       "not_after": "2027-03-08"
@@ -16817,6 +16859,9 @@
     },
     "cert.nuc-c31d08b20a3f4b24.genuine-productive.ru": {
       "not_after": "2027-03-13"
+    },
+    "cert.nuc-c49a684485ae4dab.unforgettable-keenly.ru": {
+      "not_after": "2027-03-15"
     },
     "cert.nuc-c667bad7c1ed4152.unforgettable-keenly.ru": {
       "not_after": "2027-03-10"
@@ -17007,6 +17052,9 @@
     "cert.nuc-eeef77dee0f347bd.respite-blossom.ru": {
       "not_after": "2027-03-13"
     },
+    "cert.nuc-eefd2990ccbe4557.unforgettable-keenly.ru": {
+      "not_after": "2027-03-15"
+    },
     "cert.nuc-ef1b9f02dd7f4c2f.tougher-astonishment.ru": {
       "not_after": "2027-03-11"
     },
@@ -17079,6 +17127,9 @@
     "cert.nuc-fae23de1dcc7488a.unforgettable-keenly.ru": {
       "not_after": "2027-03-12"
     },
+    "cert.nuc-fc9b45bbc2f14453.unforgettable-keenly.ru": {
+      "not_after": "2027-03-15"
+    },
     "cert.nuc-fcc75f984d6c4f27.unforgettable-keenly.ru": {
       "not_after": "2027-02-17"
     },
@@ -17138,9 +17189,6 @@
     },
     "certhub-beta.onecld.ru": {
       "not_after": "2027-02-13"
-    },
-    "certhub-test.vk.com": {
-      "not_after": "2026-12-15"
     },
     "certificate-check.mkb.ru": {
       "not_after": "2027-05-05",
@@ -18198,6 +18246,9 @@
       "inn": "5408120624",
       "ogrn": "1025403659940"
     },
+    "ckk.kszn34.ru": {
+      "not_after": "2027-03-15"
+    },
     "ckkmo.ru": {
       "not_after": "2027-03-11"
     },
@@ -18236,12 +18287,6 @@
       "org": "AO Alfa-Bank",
       "inn": "7728168971",
       "ogrn": "1027700067328"
-    },
-    "cl.odo.karelia.ru": {
-      "not_after": "2026-12-15",
-      "org": "МИНИСТЕРСТВО ОБРАЗОВАНИЯ И СПОРТА Республики Карелия",
-      "inn": "1001040375",
-      "ogrn": "1031000010997"
     },
     "cl.sberbank.ru": {
       "not_after": "2027-10-02",
@@ -18594,6 +18639,12 @@
       "inn": "7801450808",
       "ogrn": "1077847632818"
     },
+    "cloud.gsfrb.ru": {
+      "not_after": "2027-12-15",
+      "org": "АО Фонд жилищного строительства Республики Башкортостан",
+      "inn": "0274397100",
+      "ogrn": "1250200026592"
+    },
     "cloud.inforion.ru": {
       "not_after": "2027-01-06"
     },
@@ -18634,7 +18685,7 @@
       "ogrn": "1027739850962"
     },
     "cloud.mfk-bank.ru": {
-      "not_after": "2026-12-23"
+      "not_after": "2027-03-15"
     },
     "cloud.mgred0mail.onprem.ru": {
       "not_after": "2027-05-26",
@@ -18704,6 +18755,9 @@
       "org": "SHVABE",
       "inn": "7717671799",
       "ogrn": "1107746256727"
+    },
+    "cloud.soc-volga.ru": {
+      "not_after": "2027-03-15"
     },
     "cloud.spbfsb.ru": {
       "not_after": "2027-01-04"
@@ -20595,6 +20649,15 @@
       "inn": "7707083893",
       "ogrn": "1027700132195"
     },
+    "crb.grh.elcom.ru": {
+      "not_after": "2027-03-15"
+    },
+    "crb.petush.elcom.ru": {
+      "not_after": "2027-03-15"
+    },
+    "crb.souzdal.elcom.ru": {
+      "not_after": "2027-03-15"
+    },
     "crbdin.ru": {
       "not_after": "2027-09-25",
       "org": "ГБУЗ ДИНСКАЯ ЦРБ МЗ КК",
@@ -21936,6 +21999,12 @@
       "org": "VK LLC",
       "inn": "7743001840",
       "ogrn": "1027739850962"
+    },
+    "datalab.sdp.sber.ru": {
+      "not_after": "2027-12-15",
+      "org": "Sberbank of Russia",
+      "inn": "7707083893",
+      "ogrn": "1027700132195"
     },
     "datalens-lb-dev.trcont.ru": {
       "not_after": "2027-10-26",
@@ -23530,9 +23599,6 @@
       "inn": "5024203640",
       "ogrn": "1205000024316"
     },
-    "dev.paycontrol.org": {
-      "not_after": "2026-12-15"
-    },
     "dev.pfm.ai.mosreg.ru": {
       "not_after": "2027-09-10",
       "org": "GKU MO CIB MO",
@@ -23817,9 +23883,6 @@
       "org": "GKU MO CIB MO",
       "inn": "5024203640",
       "ogrn": "1205000024316"
-    },
-    "dev.voicepassword.ru": {
-      "not_after": "2026-12-15"
     },
     "dev.vseplatezhi.ru": {
       "not_after": "2027-08-04",
@@ -24934,12 +24997,6 @@
       "inn": "7812014560",
       "ogrn": "1027809169585"
     },
-    "dkpraskoveya.stv.muzkult.ru": {
-      "not_after": "2026-12-15",
-      "org": "МБУК «ДК» с. Прасковея",
-      "inn": "2624800805",
-      "ogrn": "1112651036948"
-    },
     "dl-owa.corp.sbercloud.ru": {
       "not_after": "2027-10-09",
       "org": "Cloud.ru LLC",
@@ -25181,7 +25238,7 @@
       "ogrn": "1027700149124"
     },
     "dns.supportec.servicecdn.ru": {
-      "not_after": "2027-01-14"
+      "not_after": "2027-03-15"
     },
     "do.achimgaz.ru": {
       "not_after": "2027-09-09",
@@ -25236,6 +25293,9 @@
       "org": "АКЦИОНЕРНОЕ ОБЩЕСТВО БАНК СИНАРА",
       "inn": "6608003052",
       "ogrn": "1026600000460"
+    },
+    "dobrynina.grh.elcom.ru": {
+      "not_after": "2027-03-15"
     },
     "dobs.storage.bcs.ru": {
       "not_after": "2027-09-28",
@@ -25543,6 +25603,9 @@
     "docscan.cdn-tinkoff.ru": {
       "not_after": "2027-02-28"
     },
+    "docserv.soc-volga.ru": {
+      "not_after": "2027-03-15"
+    },
     "doctor-credit.ru": {
       "not_after": "2027-09-07",
       "org": "LLC ASTROFINANCE",
@@ -25596,6 +25659,9 @@
       "org": "ООО ДОК СИГНАЛ",
       "inn": "2304044300",
       "ogrn": "1052301890068"
+    },
+    "doktor.kms.elcom.ru": {
+      "not_after": "2027-03-15"
     },
     "dolyame.ru": {
       "not_after": "2027-11-09",
@@ -30400,6 +30466,12 @@
       "inn": "7705598840",
       "ogrn": "1047796366298"
     },
+    "fgs-nav.gsfrb.ru": {
+      "not_after": "2027-12-15",
+      "org": "АО Фонд жилищного строительства Республики Башкортостан",
+      "inn": "0274397100",
+      "ogrn": "1250200026592"
+    },
     "fgsrb.ru": {
       "not_after": "2027-01-16",
       "org": "АО ФЖС РБ",
@@ -31012,6 +31084,12 @@
       "inn": "7728168971",
       "ogrn": "1027700067328"
     },
+    "fleetly.kamaz.ru": {
+      "not_after": "2027-12-15",
+      "org": "Публичное акционерное общество «КАМАЗ»",
+      "inn": "1650032058",
+      "ogrn": "1021602013971"
+    },
     "flex.enrollme.plus": {
       "not_after": "2027-06-22",
       "org": "Общество с ограниченной ответственностью Энроллми.ру",
@@ -31327,9 +31405,6 @@
       "inn": "7726464100",
       "ogrn": "1207700135125"
     },
-    "fp.artyums.ru": {
-      "not_after": "2026-12-15"
-    },
     "fp.bifit.ru": {
       "not_after": "2027-08-25",
       "org": "ООО \"БИФИТ КАССА\"",
@@ -31449,6 +31524,12 @@
     },
     "fpsu-prom-intg03.sberbankins.ru": {
       "not_after": "2027-02-03",
+      "org": "Insurance company Sberbank Insurance LLC",
+      "inn": "7706810747",
+      "ogrn": "1147746683479"
+    },
+    "fpsu-prom-sdexftp.sberbankins.ru": {
+      "not_after": "2027-12-15",
       "org": "Insurance company Sberbank Insurance LLC",
       "inn": "7706810747",
       "ogrn": "1147746683479"
@@ -31801,6 +31882,12 @@
       "inn": "7707329152",
       "ogrn": "1047707030513"
     },
+    "ftp.gsfrb.ru": {
+      "not_after": "2027-12-15",
+      "org": "АО Фонд жилищного строительства Республики Башкортостан",
+      "inn": "0274397100",
+      "ogrn": "1250200026592"
+    },
     "ftps.intercomp.ru": {
       "not_after": "2027-05-27",
       "org": "Акционерное общество ИНТЕРКОМП",
@@ -31922,9 +32009,6 @@
     "fzo.gov.ru": {
       "not_after": "2027-09-08",
       "org": "The Ministry of Digital Development of Russia"
-    },
-    "g-partner.store": {
-      "not_after": "2026-12-15"
     },
     "g45.tambov.gov.ru": {
       "not_after": "2027-02-20",
@@ -33322,7 +33406,7 @@
       "ogrn": "1185027024346"
     },
     "gm.sdp.sber.ru": {
-      "not_after": "2027-03-19",
+      "not_after": "2027-12-15",
       "org": "Sberbank of Russia",
       "inn": "7707083893",
       "ogrn": "1027700132195"
@@ -34158,6 +34242,12 @@
       "inn": "7707515984",
       "ogrn": "1047796261512"
     },
+    "gsfrb.ru": {
+      "not_after": "2027-12-15",
+      "org": "АО Фонд жилищного строительства Республики Башкортостан",
+      "inn": "0274397100",
+      "ogrn": "1250200026592"
+    },
     "gsk132.ru": {
       "not_after": "2027-02-16"
     },
@@ -34387,6 +34477,12 @@
       "org": "АО Тандер",
       "inn": "2310031475",
       "ogrn": "1022301598549"
+    },
+    "guide.kamaz.ru": {
+      "not_after": "2027-12-15",
+      "org": "Публичное акционерное общество «КАМАЗ»",
+      "inn": "1650032058",
+      "ogrn": "1021602013971"
     },
     "guion.spb.ru": {
       "not_after": "2027-06-24",
@@ -34758,9 +34854,6 @@
       "inn": "4345336457",
       "ogrn": "1124345018533"
     },
-    "ha.artyums.ru": {
-      "not_after": "2026-12-15"
-    },
     "ha.mkp.ru.net": {
       "not_after": "2027-08-13"
     },
@@ -34777,7 +34870,7 @@
       "not_after": "2027-02-10"
     },
     "hakas.megafon.ru": {
-      "not_after": "2027-01-19"
+      "not_after": "2027-03-15"
     },
     "hakas.staging.megafon.ru": {
       "not_after": "2027-03-06"
@@ -35810,6 +35903,9 @@
       "org": "PJSC Rostelecom",
       "inn": "7707049388",
       "ogrn": "1027700198767"
+    },
+    "hovardhotel.ru": {
+      "not_after": "2027-12-15"
     },
     "hpc.frccsc.ru": {
       "not_after": "2027-09-23",
@@ -37620,6 +37716,12 @@
       "inn": "7728168971",
       "ogrn": "1027700067328"
     },
+    "idp.sinara.ru": {
+      "not_after": "2027-12-15",
+      "org": "АКЦИОНЕРНОЕ ОБЩЕСТВО БАНК СИНАРА",
+      "inn": "6608003052",
+      "ogrn": "1026600000460"
+    },
     "idpqa.sberbank.ru": {
       "not_after": "2027-08-25",
       "org": "Sberbank",
@@ -38692,19 +38794,19 @@
       "ogrn": "1097746111473"
     },
     "indices.sber.ru": {
-      "not_after": "2027-04-02",
+      "not_after": "2027-12-15",
       "org": "PJSC Sberbank",
       "inn": "7707083893",
       "ogrn": "1027700132195"
     },
     "indices.sberbank-cib.com": {
-      "not_after": "2027-01-14",
+      "not_after": "2027-12-15",
       "org": "PJSC Sberbank",
       "inn": "7707083893",
       "ogrn": "1027700132195"
     },
     "indices.sberbank.ru": {
-      "not_after": "2027-04-02",
+      "not_after": "2027-12-15",
       "org": "PJSC Sberbank",
       "inn": "7707083893",
       "ogrn": "1027700132195"
@@ -39007,7 +39109,7 @@
       "not_after": "2027-02-10"
     },
     "ingushetia.megafon.ru": {
-      "not_after": "2027-01-19"
+      "not_after": "2027-03-15"
     },
     "ingushetia.staging.megafon.ru": {
       "not_after": "2027-03-05"
@@ -39927,6 +40029,12 @@
       "inn": "7707434100",
       "ogrn": "1197746576060"
     },
+    "ipcall.sberbank-tele.com": {
+      "not_after": "2027-12-15",
+      "org": "ООО Сбербанк-Телеком",
+      "inn": "7736264044",
+      "ogrn": "1167746305430"
+    },
     "ipcson.stv.socinfo.ru": {
       "not_after": "2027-11-11",
       "org": "ГБУСО \"Ипатовский ЦСОН\"",
@@ -40177,7 +40285,7 @@
       "not_after": "2027-02-10"
     },
     "irkutsk.megafon.ru": {
-      "not_after": "2027-02-07"
+      "not_after": "2027-03-15"
     },
     "irkutsk.staging.megafon.ru": {
       "not_after": "2027-01-31"
@@ -40648,7 +40756,7 @@
       "not_after": "2027-02-10"
     },
     "iv.megafon.ru": {
-      "not_after": "2027-01-19"
+      "not_after": "2027-03-15"
     },
     "iv.staging.megafon.ru": {
       "not_after": "2027-01-29"
@@ -40862,9 +40970,6 @@
       "org": "LLC Sberlegal",
       "inn": "9705124940",
       "ogrn": "1187746905004"
-    },
-    "jethome.com": {
-      "not_after": "2026-12-15"
     },
     "jira-public.astralinux.ru": {
       "not_after": "2027-02-08"
@@ -42582,6 +42687,12 @@
       "inn": "2312016641",
       "ogrn": "1022300003703"
     },
+    "kkd.sdp.sber.ru": {
+      "not_after": "2027-12-15",
+      "org": "Sberbank of Russia",
+      "inn": "7707083893",
+      "ogrn": "1027700132195"
+    },
     "kkpresent.kubankredit.ru": {
       "not_after": "2027-06-24",
       "org": "КБ Кубань Кредит ООО",
@@ -42632,6 +42743,9 @@
     },
     "klin.home.megafon.ru": {
       "not_after": "2027-02-10"
+    },
+    "klinik.sd.elcom.ru": {
+      "not_after": "2027-03-15"
     },
     "klnpost.sonarplus.ru": {
       "not_after": "2027-03-13"
@@ -42753,6 +42867,12 @@
     "kmt-stanki.ru": {
       "not_after": "2027-02-25"
     },
+    "kmz.ru": {
+      "not_after": "2027-12-15",
+      "org": "АО Курганский машиностроительный завод",
+      "inn": "4501008142",
+      "ogrn": "1024500521682"
+    },
     "knd.gov.ru": {
       "not_after": "2027-07-21",
       "org": "Минцифры России",
@@ -42835,7 +42955,7 @@
       "not_after": "2027-02-10"
     },
     "komi.megafon.ru": {
-      "not_after": "2027-01-19"
+      "not_after": "2027-03-15"
     },
     "komi.staging.megafon.ru": {
       "not_after": "2027-03-11"
@@ -42938,6 +43058,12 @@
       "org": "АО ПФ СКБ Контур",
       "inn": "6663003127",
       "ogrn": "1026605606620"
+    },
+    "konturapp.rsb.ru": {
+      "not_after": "2027-12-15",
+      "org": "АО БАНК РУССКИЙ СТАНДАРТ",
+      "inn": "7707056547",
+      "ogrn": "1027739210630"
     },
     "konturbank.ru": {
       "not_after": "2027-11-20",
@@ -43698,6 +43824,9 @@
     "kvk-tcs-cl01.megafon.ru": {
       "not_after": "2027-02-02"
     },
+    "kvn.gus.elcom.ru": {
+      "not_after": "2027-03-15"
+    },
     "kvvu-mo.21-school.ru": {
       "not_after": "2027-08-13",
       "org": "Voennaya Akademiya Zashchity Informatsii",
@@ -44166,6 +44295,9 @@
       "inn": "7705598840",
       "ogrn": "1047796366298"
     },
+    "leshoz.seliv.elcom.ru": {
+      "not_after": "2027-03-15"
+    },
     "leslenobl.ru": {
       "not_after": "2027-09-15",
       "org": "ЛОГКУ ЛЕНОБЛЛЕС",
@@ -44243,6 +44375,9 @@
     },
     "library.astralinux.ru": {
       "not_after": "2027-02-09"
+    },
+    "library.kms.elcom.ru": {
+      "not_after": "2027-03-15"
     },
     "library.sberdatascience.ru": {
       "not_after": "2027-03-02"
@@ -46983,6 +47118,9 @@
     "magarach-institut.ru": {
       "not_after": "2026-12-28"
     },
+    "magnezit.sd.elcom.ru": {
+      "not_after": "2027-03-15"
+    },
     "magnit-service.ru": {
       "not_after": "2027-06-30",
       "org": "АО Тандер",
@@ -47285,9 +47423,6 @@
       "org": "ТФОМС АО",
       "inn": "2901010086",
       "ogrn": "1022900520422"
-    },
-    "mail.artyums.ru": {
-      "not_after": "2026-12-15"
     },
     "mail.atbbank.ru": {
       "not_after": "2027-06-23",
@@ -47844,6 +47979,12 @@
       "inn": "9702031704",
       "ogrn": "1217700164648"
     },
+    "mail.gsfrb.ru": {
+      "not_after": "2027-12-15",
+      "org": "АО Фонд жилищного строительства Республики Башкортостан",
+      "inn": "0274397100",
+      "ogrn": "1250200026592"
+    },
     "mail.gumowsky.com": {
       "not_after": "2027-06-23"
     },
@@ -47886,18 +48027,6 @@
       "inn": "4401116480",
       "ogrn": "1144400000425"
     },
-    "mail.halvakids.com": {
-      "not_after": "2026-12-15",
-      "org": "PJSC SOVCOMBANK",
-      "inn": "4401116480",
-      "ogrn": "1144400000425"
-    },
-    "mail.halvakids.info": {
-      "not_after": "2026-12-15",
-      "org": "PJSC SOVCOMBANK",
-      "inn": "4401116480",
-      "ogrn": "1144400000425"
-    },
     "mail.halvakids.online": {
       "not_after": "2026-12-16",
       "org": "PJSC SOVCOMBANK",
@@ -47916,18 +48045,6 @@
       "inn": "4401116480",
       "ogrn": "1144400000425"
     },
-    "mail.halvakids.site": {
-      "not_after": "2026-12-15",
-      "org": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО СОВКОМБАНК",
-      "inn": "4401116480",
-      "ogrn": "1144400000425"
-    },
-    "mail.halvenok.com": {
-      "not_after": "2026-12-15",
-      "org": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО СОВКОМБАНК",
-      "inn": "4401116480",
-      "ogrn": "1144400000425"
-    },
     "mail.halvenok.info": {
       "not_after": "2026-12-16",
       "org": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО СОВКОМБАНК",
@@ -47937,12 +48054,6 @@
     "mail.halvenok.ru": {
       "not_after": "2027-01-13",
       "org": "PJSC SOVCOMBANK",
-      "inn": "4401116480",
-      "ogrn": "1144400000425"
-    },
-    "mail.halvenok.site": {
-      "not_after": "2026-12-15",
-      "org": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО СОВКОМБАНК",
       "inn": "4401116480",
       "ogrn": "1144400000425"
     },
@@ -48980,6 +49091,9 @@
       "org": "АКЦИОНЕРНОЕ ОБЩЕСТВО БАНК СИНАРА",
       "inn": "6608003052",
       "ogrn": "1026600000460"
+    },
+    "mail.soc-volga.ru": {
+      "not_after": "2027-03-15"
     },
     "mail.solar-appscreener.sovcombank.group": {
       "not_after": "2027-07-27",
@@ -50292,9 +50406,6 @@
       "inn": "7722800217",
       "ogrn": "1137746125065"
     },
-    "max.aihor.ru": {
-      "not_after": "2026-12-15"
-    },
     "max.emm.hr-ift.sberbank.ru": {
       "not_after": "2027-06-02",
       "org": "Sberbank",
@@ -50429,6 +50540,12 @@
       "org": "Bank RRDB JSC",
       "inn": "7736153344",
       "ogrn": "1027739186914"
+    },
+    "mbalans.ru": {
+      "not_after": "2027-12-15",
+      "org": "Наименование организации",
+      "inn": "2455038481",
+      "ogrn": "1172468059367"
     },
     "mbank.crediteurope.ru": {
       "not_after": "2027-10-19",
@@ -51585,9 +51702,6 @@
       "inn": "2315004404",
       "ogrn": "1022302380638"
     },
-    "meteo.its61.ru": {
-      "not_after": "2026-12-15"
-    },
     "meteo.ru": {
       "not_after": "2027-05-29",
       "org": "ФГБУ «ВНИИГМИ-МЦД»",
@@ -51821,6 +51935,12 @@
       "org": "ООО КИОН",
       "inn": "7707434100",
       "ogrn": "1197746576060"
+    },
+    "mgb1a.mourom.elcom.ru": {
+      "not_after": "2027-03-15"
+    },
+    "mgb1b.mourom.elcom.ru": {
+      "not_after": "2027-03-15"
     },
     "mgfoms.ru": {
       "not_after": "2027-11-11",
@@ -52679,6 +52799,9 @@
       "org": "АКЦИОНЕРНОЕ ОБЩЕСТВО БАНК СИНАРА",
       "inn": "6608003052",
       "ogrn": "1026600000460"
+    },
+    "mm-test.mtsbank.ru": {
+      "not_after": "2027-03-15"
     },
     "mm.ad-tech.ru": {
       "not_after": "2027-07-29",
@@ -54387,9 +54510,6 @@
       "inn": "7743001840",
       "ogrn": "1027739850962"
     },
-    "msd.ioffe.ru": {
-      "not_after": "2026-12-15"
-    },
     "msed.mosreg.ru": {
       "not_after": "2027-06-25",
       "org": "GKU MO CIB MO",
@@ -54608,6 +54728,12 @@
       "org": "ООО ДИРЕКТ ТЕХ",
       "inn": "5032391691",
       "ogrn": "1255000064725"
+    },
+    "mskmail.kamaz.ru": {
+      "not_after": "2027-12-15",
+      "org": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО КАМАЗ",
+      "inn": "1650032058",
+      "ogrn": "1021602013971"
     },
     "msko-bud.stv.muzkult.ru": {
       "not_after": "2027-11-26",
@@ -58000,6 +58126,9 @@
     "nuc-084167eb9e9c46ef.prodigiously-outstrip.ru": {
       "not_after": "2027-03-14"
     },
+    "nuc-088fe95c3c1740c0.finest-recommendation.ru": {
+      "not_after": "2027-03-15"
+    },
     "nuc-08c7d502db3f4f0c.profusion-nonviolence.ru": {
       "not_after": "2027-02-15"
     },
@@ -58192,8 +58321,14 @@
     "nuc-238c55e20c5a4e0c.prodigiously-outstrip.ru": {
       "not_after": "2027-02-23"
     },
+    "nuc-23be29cdb3ef494b.exult-unparalleled.ru": {
+      "not_after": "2027-03-15"
+    },
     "nuc-23c515a8ff1d4d5e.prodigiously-outstrip.ru": {
       "not_after": "2027-02-26"
+    },
+    "nuc-23cc05f65dac4d12.exult-unparalleled.ru": {
+      "not_after": "2027-03-15"
     },
     "nuc-241fc14a47a449e4.exult-unparalleled.ru": {
       "not_after": "2027-02-24"
@@ -58221,6 +58356,9 @@
     },
     "nuc-26f1fd996c9e45a8.prodigiously-outstrip.ru": {
       "not_after": "2027-03-10"
+    },
+    "nuc-27813c9df1614656.finest-recommendation.ru": {
+      "not_after": "2027-03-16"
     },
     "nuc-283564a3e1204e33.profusion-nonviolence.ru": {
       "not_after": "2027-03-07"
@@ -58525,6 +58663,9 @@
     "nuc-50097e1fb2754d07.finest-recommendation.ru": {
       "not_after": "2027-02-22"
     },
+    "nuc-501c2b42323443c5.finest-recommendation.ru": {
+      "not_after": "2027-03-16"
+    },
     "nuc-51aebb7d3a5c4a6a.glee-embolden.online": {
       "not_after": "2027-01-03"
     },
@@ -58591,6 +58732,9 @@
     "nuc-5bcecd64591b4139.exult-unparalleled.ru": {
       "not_after": "2027-03-11"
     },
+    "nuc-5c67d2e8970c48c2.finest-recommendation.ru": {
+      "not_after": "2027-03-15"
+    },
     "nuc-5ce4d445f53e49d6.finest-recommendation.ru": {
       "not_after": "2027-03-13"
     },
@@ -58608,6 +58752,9 @@
     },
     "nuc-5d91a986ed814303.profusion-nonviolence.ru": {
       "not_after": "2027-03-14"
+    },
+    "nuc-5d9395f4f9c444e9.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-15"
     },
     "nuc-5ea313fc41764a91.exult-unparalleled.ru": {
       "not_after": "2027-02-17"
@@ -58672,6 +58819,9 @@
     "nuc-67018ea8f4ca458d.finest-recommendation.ru": {
       "not_after": "2027-03-02"
     },
+    "nuc-6705f517924543db.finest-recommendation.ru": {
+      "not_after": "2027-03-15"
+    },
     "nuc-671990bb343f45fc.prodigiously-outstrip.ru": {
       "not_after": "2027-02-23"
     },
@@ -58711,6 +58861,9 @@
     "nuc-6aa910aaa05f4b8e.prodigiously-outstrip.ru": {
       "not_after": "2027-02-24"
     },
+    "nuc-6b14b7778ea44003.finest-recommendation.ru": {
+      "not_after": "2027-03-15"
+    },
     "nuc-6b721a3051b44ec6.exult-unparalleled.ru": {
       "not_after": "2027-02-15"
     },
@@ -58746,6 +58899,9 @@
     },
     "nuc-70b666bceb224f0d.exult-unparalleled.ru": {
       "not_after": "2027-03-12"
+    },
+    "nuc-710463a6c1f145ca.profusion-nonviolence.ru": {
+      "not_after": "2027-03-15"
     },
     "nuc-71a5aa41586e469e.profusion-nonviolence.ru": {
       "not_after": "2027-03-12"
@@ -58792,6 +58948,9 @@
     "nuc-79cc278189944c26.prodigiously-outstrip.ru": {
       "not_after": "2027-03-05"
     },
+    "nuc-79f67ca9e53b46bb.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-15"
+    },
     "nuc-7a53ec01fcce4fd0.finest-recommendation.ru": {
       "not_after": "2027-03-14"
     },
@@ -58818,6 +58977,9 @@
     },
     "nuc-7d1eca6289f94844.profusion-nonviolence.ru": {
       "not_after": "2027-02-20"
+    },
+    "nuc-7d29c74decf24bbf.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-15"
     },
     "nuc-7d3728fc136c4fb0.exult-unparalleled.ru": {
       "not_after": "2027-03-06"
@@ -58980,6 +59142,9 @@
     },
     "nuc-9690f40d90784348.exult-unparalleled.ru": {
       "not_after": "2027-03-04"
+    },
+    "nuc-96cf519dae9b4812.profusion-nonviolence.ru": {
+      "not_after": "2027-03-15"
     },
     "nuc-97107c63ccea44b4.exult-unparalleled.ru": {
       "not_after": "2027-02-25"
@@ -59164,8 +59329,14 @@
     "nuc-b217677e002746e1.finest-recommendation.ru": {
       "not_after": "2027-02-27"
     },
+    "nuc-b268d03b1cdf41dc.profusion-nonviolence.ru": {
+      "not_after": "2027-03-15"
+    },
     "nuc-b3ec22ab9d5d42cd.profusion-nonviolence.ru": {
       "not_after": "2027-02-23"
+    },
+    "nuc-b3f11c7b732148ca.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-15"
     },
     "nuc-b4c4434461e4493e.exult-unparalleled.ru": {
       "not_after": "2027-02-19"
@@ -59197,6 +59368,9 @@
     "nuc-b9de4dfb11f744f5.exult-unparalleled.ru": {
       "not_after": "2027-02-18"
     },
+    "nuc-ba0145917ad843a9.exult-unparalleled.ru": {
+      "not_after": "2027-03-15"
+    },
     "nuc-ba2fe0a0b32a4233.profusion-nonviolence.ru": {
       "not_after": "2027-03-11"
     },
@@ -59223,6 +59397,9 @@
     },
     "nuc-bcd2eae51ee4400f.profusion-nonviolence.ru": {
       "not_after": "2027-02-21"
+    },
+    "nuc-bcffb79dc846412d.profusion-nonviolence.ru": {
+      "not_after": "2027-03-15"
     },
     "nuc-be1b4256e870456e.finest-recommendation.ru": {
       "not_after": "2027-03-01"
@@ -59299,6 +59476,9 @@
     "nuc-c6f9280ed0114129.prodigiously-outstrip.ru": {
       "not_after": "2027-02-20"
     },
+    "nuc-c7b9b73d3f6541c2.profusion-nonviolence.ru": {
+      "not_after": "2027-03-15"
+    },
     "nuc-c7d6ff4286b847b4.finest-recommendation.ru": {
       "not_after": "2027-03-13"
     },
@@ -59371,6 +59551,9 @@
     "nuc-d2dd8314dccc4c09.profusion-nonviolence.ru": {
       "not_after": "2027-03-13"
     },
+    "nuc-d34cd5d18938400e.exult-unparalleled.ru": {
+      "not_after": "2027-03-16"
+    },
     "nuc-d3566996b0e34711.exult-unparalleled.ru": {
       "not_after": "2027-02-16"
     },
@@ -59380,17 +59563,26 @@
     "nuc-d4ffc5b604494c4f.finest-recommendation.ru": {
       "not_after": "2027-02-27"
     },
+    "nuc-d62b4f0126fd4749.exult-unparalleled.ru": {
+      "not_after": "2027-03-16"
+    },
     "nuc-d6b8e5e781524eb5.profusion-nonviolence.ru": {
       "not_after": "2027-03-07"
     },
     "nuc-d7896b06946a40f2.profusion-nonviolence.ru": {
       "not_after": "2027-02-20"
     },
+    "nuc-d78fe2e9cd6c418a.exult-unparalleled.ru": {
+      "not_after": "2027-03-15"
+    },
     "nuc-d831c3f7de01457e.profusion-nonviolence.ru": {
       "not_after": "2027-03-04"
     },
     "nuc-d83f7b4514ea48e3.exult-unparalleled.ru": {
       "not_after": "2027-02-15"
+    },
+    "nuc-d87c30bcb3294b3d.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-16"
     },
     "nuc-d945cd45ae4e480b.finest-recommendation.ru": {
       "not_after": "2027-03-07"
@@ -59503,6 +59695,9 @@
     "nuc-e998934073b542f8.exult-unparalleled.ru": {
       "not_after": "2027-03-02"
     },
+    "nuc-e9b0372bdd9a442b.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-15"
+    },
     "nuc-e9bcff44f0cc4b66.exult-unparalleled.ru": {
       "not_after": "2027-02-22"
     },
@@ -59559,6 +59754,9 @@
     },
     "nuc-f66c6c50641d41c5.exult-unparalleled.ru": {
       "not_after": "2027-03-14"
+    },
+    "nuc-f76e952c5e834c95.profusion-nonviolence.ru": {
+      "not_after": "2027-03-16"
     },
     "nuc-f7bca3989c65444e.profusion-nonviolence.ru": {
       "not_after": "2027-02-23"
@@ -59624,7 +59822,7 @@
       "not_after": "2027-03-08"
     },
     "nuc-ocsp.voskhod.ru": {
-      "not_after": "2027-01-09"
+      "not_after": "2027-01-14"
     },
     "nuc-probe-1457.devkz.ru": {
       "not_after": "2026-12-22"
@@ -60044,7 +60242,7 @@
       "ogrn": "5167746080057"
     },
     "observability.vk.team": {
-      "not_after": "2026-12-31"
+      "not_after": "2027-03-15"
     },
     "observer.mos.ru": {
       "not_after": "2027-07-16",
@@ -60151,9 +60349,6 @@
       "inn": "7728699517",
       "ogrn": "1097746254176"
     },
-    "ofd.phoenix-dnr.ru": {
-      "not_after": "2026-12-15"
-    },
     "offers-admin.megafon.ru": {
       "not_after": "2026-12-16"
     },
@@ -60216,6 +60411,9 @@
       "org": "АО Покровский рудник",
       "inn": "2818002192",
       "ogrn": "1022800928754"
+    },
+    "offy-app.ru": {
+      "not_after": "2027-03-15"
     },
     "ofoms.ru": {
       "not_after": "2027-12-04",
@@ -60774,6 +60972,12 @@
       "org": "VK LLC",
       "inn": "7743001840",
       "ogrn": "1027739850962"
+    },
+    "onec.mtsbank.ru": {
+      "not_after": "2027-12-15",
+      "org": "ПАО МТС-Банк",
+      "inn": "7702045051",
+      "ogrn": "1027739053704"
     },
     "onefactor.com": {
       "not_after": "2027-07-13",
@@ -62143,6 +62347,9 @@
       "inn": "5612001360",
       "ogrn": "1025601802698"
     },
+    "oszn.sd.elcom.ru": {
+      "not_after": "2027-03-15"
+    },
     "ot.gov.ru": {
       "not_after": "2027-07-21",
       "org": "Минцифры России",
@@ -62707,18 +62914,6 @@
       "inn": "4401116480",
       "ogrn": "1144400000425"
     },
-    "owa.halvakids.com": {
-      "not_after": "2026-12-15",
-      "org": "PJSC SOVCOMBANK",
-      "inn": "4401116480",
-      "ogrn": "1144400000425"
-    },
-    "owa.halvakids.info": {
-      "not_after": "2026-12-15",
-      "org": "PJSC SOVCOMBANK",
-      "inn": "4401116480",
-      "ogrn": "1144400000425"
-    },
     "owa.halvakids.online": {
       "not_after": "2026-12-16",
       "org": "PJSC SOVCOMBANK",
@@ -62737,18 +62932,6 @@
       "inn": "4401116480",
       "ogrn": "1144400000425"
     },
-    "owa.halvakids.site": {
-      "not_after": "2026-12-15",
-      "org": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО СОВКОМБАНК",
-      "inn": "4401116480",
-      "ogrn": "1144400000425"
-    },
-    "owa.halvenok.com": {
-      "not_after": "2026-12-15",
-      "org": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО СОВКОМБАНК",
-      "inn": "4401116480",
-      "ogrn": "1144400000425"
-    },
     "owa.halvenok.info": {
       "not_after": "2026-12-16",
       "org": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО СОВКОМБАНК",
@@ -62758,12 +62941,6 @@
     "owa.halvenok.ru": {
       "not_after": "2027-01-13",
       "org": "PJSC SOVCOMBANK",
-      "inn": "4401116480",
-      "ogrn": "1144400000425"
-    },
-    "owa.halvenok.site": {
-      "not_after": "2026-12-15",
-      "org": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО СОВКОМБАНК",
       "inn": "4401116480",
       "ogrn": "1144400000425"
     },
@@ -65534,6 +65711,9 @@
       "inn": "7801593651",
       "ogrn": "1137847021729"
     },
+    "perimetr.sg.cloud.vk.com": {
+      "not_after": "2027-03-15"
+    },
     "perm-vo.ertelecom.ru": {
       "not_after": "2027-07-21",
       "org": "ER Telecom Holding",
@@ -65635,6 +65815,9 @@
       "org": "АО \"Петербургская сбытовая компания\"",
       "inn": "7841322249",
       "ogrn": "1057812496818"
+    },
+    "petcrb.petush.elcom.ru": {
+      "not_after": "2027-03-15"
     },
     "petersburg.ru": {
       "not_after": "2027-07-08",
@@ -65782,6 +65965,9 @@
       "org": "Gazprombank Joint Stock Company",
       "inn": "7744001497",
       "ogrn": "1027700167110"
+    },
+    "pgb.petush.elcom.ru": {
+      "not_after": "2027-03-15"
     },
     "pgo-npa.ru": {
       "not_after": "2027-05-28",
@@ -67297,12 +67483,6 @@
       "inn": "5406643611",
       "ogrn": "1105476058930"
     },
-    "portalrr.nso.ru": {
-      "not_after": "2026-12-15",
-      "org": "Министерство цифрового развития и связи Новосибирской области",
-      "inn": "5406643611",
-      "ogrn": "1105476058930"
-    },
     "portalservice2019.mtsbank.ru": {
       "not_after": "2027-08-07",
       "org": "ПАО МТС-Банк",
@@ -68051,7 +68231,7 @@
       "not_after": "2027-02-10"
     },
     "prim.megafon.ru": {
-      "not_after": "2027-01-19"
+      "not_after": "2027-03-15"
     },
     "prim.pasp.ru": {
       "not_after": "2027-09-28",
@@ -71116,9 +71296,6 @@
       "inn": "3906131304",
       "ogrn": "1043902855446"
     },
-    "r3sonance.ru": {
-      "not_after": "2026-12-15"
-    },
     "r40.rosreestr.ru": {
       "not_after": "2027-03-26",
       "org": "УПРАВЛЕНИЕ РОСРЕЕСТРА ПО КАЛУЖСКОЙ ОБЛАСТИ",
@@ -72023,7 +72200,7 @@
       "ogrn": "1234400005289"
     },
     "rcm-szfo.ru": {
-      "not_after": "2026-12-20"
+      "not_after": "2027-03-15"
     },
     "rcngroup.ru": {
       "not_after": "2027-10-16",
@@ -72631,6 +72808,9 @@
       "inn": "7710507430",
       "ogrn": "1037739882663"
     },
+    "rep.soc-volga.ru": {
+      "not_after": "2027-03-15"
+    },
     "repa.plagate.ru": {
       "not_after": "2027-10-05",
       "org": "ФГУП ГлавНИВЦ УДП РФ",
@@ -72800,19 +72980,19 @@
       "not_after": "2027-03-09"
     },
     "research.sber.ru": {
-      "not_after": "2027-06-30",
+      "not_after": "2027-12-15",
       "org": "PJSC Sberbank",
       "inn": "7707083893",
       "ogrn": "1027700132195"
     },
     "research.sberbank-cib.com": {
-      "not_after": "2027-01-14",
+      "not_after": "2027-12-15",
       "org": "PJSC Sberbank",
       "inn": "7707083893",
       "ogrn": "1027700132195"
     },
     "research.sberbank.ru": {
-      "not_after": "2027-06-30",
+      "not_after": "2027-12-15",
       "org": "PJSC Sberbank",
       "inn": "7707083893",
       "ogrn": "1027700132195"
@@ -72824,7 +73004,7 @@
       "ogrn": "1127799004233"
     },
     "research.sudir.sberbank.ru": {
-      "not_after": "2027-06-30",
+      "not_after": "2027-12-15",
       "org": "PJSC Sberbank",
       "inn": "7707083893",
       "ogrn": "1027700132195"
@@ -74749,6 +74929,12 @@
       "org": "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ \"РУСС АУТДОР\"",
       "inn": "7731196087",
       "ogrn": "1037739331860"
+    },
+    "rust.gsfrb.ru": {
+      "not_after": "2027-12-15",
+      "org": "АО Фонд жилищного строительства Республики Башкортостан",
+      "inn": "0274397100",
+      "ogrn": "1250200026592"
     },
     "rustank.ru": {
       "not_after": "2027-07-24",
@@ -77874,7 +78060,7 @@
       "ogrn": "1187700008407"
     },
     "sdp.sber.ru": {
-      "not_after": "2027-03-19",
+      "not_after": "2027-12-15",
       "org": "Sberbank of Russia",
       "inn": "7707083893",
       "ogrn": "1027700132195"
@@ -78545,6 +78731,9 @@
       "inn": "7708119944",
       "ogrn": "1027700251314"
     },
+    "selcrb.seliv.elcom.ru": {
+      "not_after": "2027-03-15"
+    },
     "self-reg.mts.ru": {
       "not_after": "2027-10-06",
       "org": "Mobile TeleSystems Public Joint Stock Company",
@@ -78611,6 +78800,9 @@
       "inn": "7728168971",
       "ogrn": "1027700067328"
     },
+    "selfilip.kzh.elcom.ru": {
+      "not_after": "2027-03-15"
+    },
     "selfpub.ru": {
       "not_after": "2027-09-30",
       "org": "ООО ЛитРес",
@@ -78622,6 +78814,12 @@
       "org": "VK LLC",
       "inn": "7743001840",
       "ogrn": "1027739850962"
+    },
+    "selgorka.kzh.elcom.ru": {
+      "not_after": "2027-03-15"
+    },
+    "selkipr.kzh.elcom.ru": {
+      "not_after": "2027-03-15"
     },
     "seller.ad-tech.ru": {
       "not_after": "2027-07-14",
@@ -78640,6 +78838,9 @@
       "org": "ООО Рови Тех",
       "inn": "9709064843",
       "ogrn": "1207700310586"
+    },
+    "selpersh.kzh.elcom.ru": {
+      "not_after": "2027-03-15"
     },
     "selscreen.ncagp.ru": {
       "not_after": "2027-05-05",
@@ -79687,12 +79888,6 @@
       "org": "АО АВИАКОМПАНИЯ СИБИРЬ",
       "inn": "5448100656",
       "ogrn": "1025405624430"
-    },
-    "sibvinyl.ru": {
-      "not_after": "2026-12-15",
-      "org": "АО Саянскхимпласт",
-      "inn": "3814007314",
-      "ogrn": "1023801910560"
     },
     "sier54.nso.ru": {
       "not_after": "2027-10-12",
@@ -81344,9 +81539,6 @@
       "inn": "6608003052",
       "ogrn": "1026600000460"
     },
-    "soc-volga.ru": {
-      "not_after": "2026-12-15"
-    },
     "soc.bi.zone": {
       "not_after": "2027-11-30",
       "org": "Безопасная информационная зона",
@@ -82287,7 +82479,7 @@
       "ogrn": "1047839021372"
     },
     "spb-mon.ru": {
-      "not_after": "2027-03-14"
+      "not_after": "2027-03-15"
     },
     "spb-neo.ru": {
       "not_after": "2027-08-20",
@@ -82555,18 +82747,6 @@
     },
     "sper54.nso.ru": {
       "not_after": "2027-10-12",
-      "org": "Министерство цифрового развития и связи Новосибирской области",
-      "inn": "5406643611",
-      "ogrn": "1105476058930"
-    },
-    "spg.nso.ru": {
-      "not_after": "2026-12-15",
-      "org": "Министерство цифрового развития и связи Новосибирской области",
-      "inn": "5406643611",
-      "ogrn": "1105476058930"
-    },
-    "spg1.nso.ru": {
-      "not_after": "2026-12-15",
       "org": "Министерство цифрового развития и связи Новосибирской области",
       "inn": "5406643611",
       "ogrn": "1105476058930"
@@ -82900,6 +83080,12 @@
       "org": "АО «Петербургский тракторный завод»",
       "inn": "7805059867",
       "ogrn": "1027802714411"
+    },
+    "sputnik-cfa.ru": {
+      "not_after": "2027-12-15",
+      "org": "ООО Спутник Цфа",
+      "inn": "9716000248",
+      "ogrn": "1247700609166"
     },
     "sputnik.lenta.com": {
       "not_after": "2027-07-20",
@@ -85422,7 +85608,7 @@
       "ogrn": "1027739244741"
     },
     "stgmu.ru": {
-      "not_after": "2026-12-17",
+      "not_after": "2027-12-15",
       "org": "ФГБОУ ВО СтГМУ Минздрава России",
       "inn": "2633003556",
       "ogrn": "1022601954715"
@@ -86534,6 +86720,9 @@
     "svr.staging.megafon.ru": {
       "not_after": "2027-03-01"
     },
+    "swimschool.moscow": {
+      "not_after": "2027-12-15"
+    },
     "symptomcheker.ru": {
       "not_after": "2027-06-16",
       "org": "ООО ДокДок",
@@ -87161,11 +87350,11 @@
     "targetapi.test-middle.megafon.ru": {
       "not_after": "2027-02-08"
     },
-    "tarif74.ru": {
-      "not_after": "2026-12-15",
-      "org": "Минтариф Челябинской области",
-      "inn": "7453099449",
-      "ogrn": "1037403874903"
+    "tarif126.ru": {
+      "not_after": "2027-12-15",
+      "org": "Региональная тарифная комиссия Ставропольского края",
+      "inn": "2635105024",
+      "ogrn": "1072635017575"
     },
     "tariffolds.rsb.ru": {
       "not_after": "2027-02-24",
@@ -87337,6 +87526,12 @@
       "org": "ПАО ММК",
       "inn": "7414003633",
       "ogrn": "1027402166835"
+    },
+    "taxmon.nrb.ru": {
+      "not_after": "2027-12-15",
+      "org": "АКБ НРБАНК (АО)",
+      "inn": "7703211512",
+      "ogrn": "1027700458224"
     },
     "taxmon.rencap.ru": {
       "not_after": "2027-08-28",
@@ -90446,25 +90641,25 @@
       "ogrn": "1027700067328"
     },
     "trade.sber.ru": {
-      "not_after": "2027-04-02",
+      "not_after": "2027-12-15",
       "org": "PJSC Sberbank",
       "inn": "7707083893",
       "ogrn": "1027700132195"
     },
     "trade.sberbank-cib.com": {
-      "not_after": "2027-01-14",
+      "not_after": "2027-12-15",
       "org": "PJSC Sberbank",
       "inn": "7707083893",
       "ogrn": "1027700132195"
     },
     "trade.sberbank-cib.ru": {
-      "not_after": "2027-01-14",
+      "not_after": "2027-12-15",
       "org": "PJSC Sberbank",
       "inn": "7707083893",
       "ogrn": "1027700132195"
     },
     "trade.sberbank.ru": {
-      "not_after": "2027-04-02",
+      "not_after": "2027-12-15",
       "org": "PJSC Sberbank",
       "inn": "7707083893",
       "ogrn": "1027700132195"
@@ -96346,11 +96541,32 @@
       "inn": "7805035023",
       "ogrn": "1027802721330"
     },
+    "vz1gorbol.viaz.elcom.ru": {
+      "not_after": "2027-03-15"
+    },
+    "vzadmmst.viaz.elcom.ru": {
+      "not_after": "2027-03-15"
+    },
     "vzavod.ru": {
       "not_after": "2027-03-25",
       "org": "JSC Votkinsky zavod",
       "inn": "1828020110",
       "ogrn": "1101828001000"
+    },
+    "vzbolnovoviaz.viaz.elcom.ru": {
+      "not_after": "2027-03-15"
+    },
+    "vzmstbol.viaz.elcom.ru": {
+      "not_after": "2027-03-15"
+    },
+    "vznikbol.viaz.elcom.ru": {
+      "not_after": "2027-03-15"
+    },
+    "vzomega.viaz.elcom.ru": {
+      "not_after": "2027-03-15"
+    },
+    "vzstomatolog.viaz.elcom.ru": {
+      "not_after": "2027-03-15"
     },
     "w.mdeng.ru": {
       "not_after": "2027-08-04",
@@ -96831,6 +97047,12 @@
       "org": "АКБ НРБАНК (АО)",
       "inn": "7703211512",
       "ogrn": "1027700458224"
+    },
+    "web-ul.nsbank.ru": {
+      "not_after": "2027-12-15",
+      "org": "NS Bank",
+      "inn": "7744001024",
+      "ogrn": "1027739198200"
     },
     "web.alfabank.ru": {
       "not_after": "2027-08-25",
@@ -98264,7 +98486,7 @@
       "ogrn": "1147746683479"
     },
     "ws-dzopublic.sdp.sber.ru": {
-      "not_after": "2027-03-19",
+      "not_after": "2027-12-15",
       "org": "Sberbank of Russia",
       "inn": "7707083893",
       "ogrn": "1027700132195"
@@ -98288,7 +98510,7 @@
       "ogrn": "1147746683479"
     },
     "ws-sberid.sdp.sber.ru": {
-      "not_after": "2027-03-19",
+      "not_after": "2027-12-15",
       "org": "Sberbank of Russia",
       "inn": "7707083893",
       "ogrn": "1027700132195"
@@ -98888,7 +99110,7 @@
       "ogrn": "1037739527077"
     },
     "www.3ds1.myskb.ru": {
-      "not_after": "2026-12-22",
+      "not_after": "2027-12-15",
       "org": "АКЦИОНЕРНОЕ ОБЩЕСТВО БАНК СИНАРА",
       "inn": "6608003052",
       "ogrn": "1026600000460"
@@ -99306,6 +99528,12 @@
       "org": "АКЦИОНЕРНОЕ ОБЩЕСТВО БАНК СИНАРА",
       "inn": "6608003052",
       "ogrn": "1026600000460"
+    },
+    "www.airport33.ru": {
+      "not_after": "2027-12-15",
+      "org": "ГБУ ВО ВЛАДИМИРСКАЯ АВИАБАЗА",
+      "inn": "3327829112",
+      "ogrn": "1073327000933"
     },
     "www.akado-telecom.ru": {
       "not_after": "2027-07-13",
@@ -99901,12 +100129,6 @@
       "inn": "6608003052",
       "ogrn": "1026600000460"
     },
-    "www.authd-pd.domrfbank.ru": {
-      "not_after": "2026-12-15",
-      "org": "Акционерное общество «Банк ДОМ.РФ»",
-      "inn": "7725038124",
-      "ogrn": "1037739527077"
-    },
     "www.authr.sinara-finance.ru": {
       "not_after": "2027-06-23",
       "org": "АКЦИОНЕРНОЕ ОБЩЕСТВО БАНК СИНАРА",
@@ -100152,6 +100374,9 @@
       "org": "ПАО АНК «БАШНЕФТЬ»",
       "inn": "0274051582",
       "ogrn": "1020202555240"
+    },
+    "www.basseiny.online": {
+      "not_after": "2027-12-15"
     },
     "www.baza-roshino.ru": {
       "not_after": "2027-09-24",
@@ -101396,7 +101621,7 @@
       "ogrn": "1077757490920"
     },
     "www.defense.ru": {
-      "not_after": "2027-01-12"
+      "not_after": "2027-03-15"
     },
     "www.deletron.ru": {
       "not_after": "2027-08-20",
@@ -103423,6 +103648,12 @@
       "inn": "7733295710",
       "ogrn": "1167746745539"
     },
+    "www.idp.sinara.ru": {
+      "not_after": "2027-12-15",
+      "org": "АКЦИОНЕРНОЕ ОБЩЕСТВО БАНК СИНАРА",
+      "inn": "6608003052",
+      "ogrn": "1026600000460"
+    },
     "www.ids-llc.ru": {
       "not_after": "2027-07-16",
       "org": "ООО \"ИЦР\"",
@@ -103547,7 +103778,7 @@
       "ogrn": "1027700132195"
     },
     "www.indices.sberbank.ru": {
-      "not_after": "2027-04-02",
+      "not_after": "2027-12-15",
       "org": "PJSC Sberbank",
       "inn": "7707083893",
       "ogrn": "1027700132195"
@@ -106060,6 +106291,9 @@
       "inn": "5401152049",
       "ogrn": "1025400512400"
     },
+    "www.offy-app.ru": {
+      "not_after": "2027-03-15"
+    },
     "www.ofoms.ru": {
       "not_after": "2027-12-04",
       "org": "ТФОМС Югры",
@@ -107477,7 +107711,7 @@
       "ogrn": "1037808021240"
     },
     "www.research.sberbank-cib.com": {
-      "not_after": "2027-01-14",
+      "not_after": "2027-12-15",
       "org": "PJSC Sberbank",
       "inn": "7707083893",
       "ogrn": "1027700132195"
@@ -109336,6 +109570,9 @@
       "inn": "3528007105",
       "ogrn": "1023501237330"
     },
+    "www.swimschool.moscow": {
+      "not_after": "2027-12-15"
+    },
     "www.t-boys.ru": {
       "not_after": "2027-02-16"
     },
@@ -109392,6 +109629,12 @@
       "org": "АО НСПК",
       "inn": "7706812159",
       "ogrn": "1147746831352"
+    },
+    "www.tarif126.ru": {
+      "not_after": "2027-12-15",
+      "org": "Региональная тарифная комиссия Ставропольского края",
+      "inn": "2635105024",
+      "ogrn": "1072635017575"
     },
     "www.tatenergo.ru": {
       "not_after": "2027-04-06",
@@ -109718,7 +109961,7 @@
       "ogrn": "1027700132195"
     },
     "www.trade.sberbank.ru": {
-      "not_after": "2027-04-02",
+      "not_after": "2027-12-15",
       "org": "PJSC Sberbank",
       "inn": "7707083893",
       "ogrn": "1027700132195"
@@ -110980,12 +111223,6 @@
       "inn": "7707375342",
       "ogrn": "5167746322497"
     },
-    "www.xn--h1acdfggnhdg.xn--p1ai": {
-      "not_after": "2026-12-15",
-      "org": "Министерство строительства и архитектуры СК",
-      "inn": "2634101115",
-      "ogrn": "1172651021124"
-    },
     "www.xn--h1ahecbk.xn--p1ai": {
       "not_after": "2027-06-16",
       "org": "Morion JSC",
@@ -111691,12 +111928,6 @@
       "inn": "7708410783",
       "ogrn": "1227700700633"
     },
-    "xn--80aaaaa8apkclyb4a2at.xn--p1ai": {
-      "not_after": "2026-12-15",
-      "org": "ГБУ КО Калугаинформтех",
-      "inn": "4027019655",
-      "ogrn": "1024001341638"
-    },
     "xn--80aaaaaf5dkomqlegdm4b3j1b.xn--p1ai": {
       "not_after": "2027-07-08",
       "org": "ГБУ АО «ИЦЭП»",
@@ -112284,6 +112515,12 @@
       "org": "Публичное акционерное общество «ДОМ.РФ»",
       "inn": "7729355614",
       "ogrn": "1027700262270"
+    },
+    "xn--80ajj9a.xn--39-dlcej5afybuehh.xn--p1ai": {
+      "not_after": "2027-12-15",
+      "org": "АДМИНИСТРАЦИЯ МО СВЕТЛОГОРСКИЙ ГОРОДСКОЙ ОКРУГ",
+      "inn": "3912002917",
+      "ogrn": "1023902054967"
     },
     "xn--80ajjcnbcfefyhq1p.xn--p1ai": {
       "not_after": "2027-09-23",
@@ -112887,12 +113124,6 @@
       "org": "АНО ИРИ",
       "inn": "7709473987",
       "ogrn": "1147799015231"
-    },
-    "xn--h1acdfggnhdg.xn--p1ai": {
-      "not_after": "2026-12-15",
-      "org": "Министерство строительства и архитектуры СК",
-      "inn": "2634101115",
-      "ogrn": "1172651021124"
     },
     "xn--h1adghi.xn--p1ai": {
       "not_after": "2027-02-20",
@@ -114195,6 +114426,9 @@
       "org": "СПб ГКУ ССПК",
       "inn": "7816723776",
       "ogrn": "1217800165615"
+    },
+    "zrb.grh.elcom.ru": {
+      "not_after": "2027-03-15"
     },
     "zrk.rk.gov.ru": {
       "not_after": "2027-10-09",
