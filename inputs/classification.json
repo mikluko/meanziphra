@@ -9,10 +9,6 @@
       "category": "gov",
       "confidence": 0.99
     },
-    "name:1c.ioffe.ru": {
-      "category": "gov",
-      "confidence": 0.71
-    },
     "name:1c.sv-e.ru": {
       "category": "other",
       "confidence": 0.79
@@ -213,11 +209,6 @@
       "category": "other",
       "confidence": 0.69
     },
-    "name:adguard.artyums.ru": {
-      "category": "internet",
-      "confidence": 0.5,
-      "review": true
-    },
     "name:adm-dev-sso.dev.lk.astra-team.ru": {
       "category": "other",
       "confidence": 0.39,
@@ -321,10 +312,6 @@
     "name:aigorbatov-routing3-6760.nuc-test-anything.yandex-net.ru": {
       "category": "internet",
       "confidence": 0.94
-    },
-    "name:aihor.ru": {
-      "category": "other",
-      "confidence": 0.71
     },
     "name:aipraktikai.ru": {
       "category": "other",
@@ -644,10 +631,6 @@
     "name:artsroom.ru": {
       "category": "other",
       "confidence": 0.95
-    },
-    "name:artyums.ru": {
-      "category": "other",
-      "confidence": 0.86
     },
     "name:artzapchasti.ru": {
       "category": "other",
@@ -3195,10 +3178,6 @@
       "confidence": 0.5,
       "review": true
     },
-    "name:dev.voicepassword.ru": {
-      "category": "other",
-      "confidence": 0.68
-    },
     "name:developer.domapi.domrfbank.ru": {
       "category": "banks",
       "confidence": 0.94
@@ -3780,10 +3759,6 @@
       "category": "other",
       "confidence": 0.71
     },
-    "name:fp.artyums.ru": {
-      "category": "other",
-      "confidence": 0.76
-    },
     "name:fpet2010.ru": {
       "category": "other",
       "confidence": 0.79
@@ -4171,10 +4146,6 @@
     "name:h.vtb.ru": {
       "category": "banks",
       "confidence": 0.99
-    },
-    "name:ha.artyums.ru": {
-      "category": "other",
-      "confidence": 0.85
     },
     "name:hadmin.test-middle.megafon.ru": {
       "category": "telecom",
@@ -5568,10 +5539,6 @@
       "category": "other",
       "confidence": 0.62
     },
-    "name:mail.artyums.ru": {
-      "category": "other",
-      "confidence": 0.76
-    },
     "name:mail.bank.moneta.ru": {
       "category": "banks",
       "confidence": 0.99
@@ -5768,10 +5735,6 @@
       "category": "other",
       "confidence": 0.84
     },
-    "name:max.aihor.ru": {
-      "category": "other",
-      "confidence": 0.66
-    },
     "name:max.makendorf.ru": {
       "category": "other",
       "confidence": 0.94
@@ -5902,11 +5865,6 @@
     "name:messagehook.accidentlaw.ru": {
       "category": "other",
       "confidence": 0.94
-    },
-    "name:meteo.its61.ru": {
-      "category": "other",
-      "confidence": 0.51,
-      "review": true
     },
     "name:mfd.test-middle.megafon.ru": {
       "category": "telecom",
@@ -6098,11 +6056,6 @@
     "name:msbapps.ru": {
       "category": "other",
       "confidence": 0.76
-    },
-    "name:msd.ioffe.ru": {
-      "category": "gov",
-      "confidence": 0.46,
-      "review": true
     },
     "name:msg.kznamya.ru": {
       "category": "other",
@@ -8541,10 +8494,6 @@
       "category": "other",
       "confidence": 0.84
     },
-    "name:ofd.phoenix-dnr.ru": {
-      "category": "gov",
-      "confidence": 0.76
-    },
     "name:offers-admin.megafon.ru": {
       "category": "telecom",
       "confidence": 1
@@ -9486,10 +9435,6 @@
       "confidence": 0.45,
       "review": true
     },
-    "name:r3sonance.ru": {
-      "category": "other",
-      "confidence": 0.82
-    },
     "name:r9oen.ru": {
       "category": "other",
       "confidence": 0.92
@@ -10282,10 +10227,6 @@
     "name:sn4il.ru": {
       "category": "other",
       "confidence": 0.93
-    },
-    "name:soc-volga.ru": {
-      "category": "other",
-      "confidence": 0.68
     },
     "name:soc.kszn34.ru": {
       "category": "other",
@@ -13538,11 +13479,6 @@
       "category": "industry",
       "confidence": 0.75,
       "org": "ПАО ЯКОВЛЕВ"
-    },
-    "ogrn:1023801910560": {
-      "category": "industry",
-      "confidence": 1,
-      "org": "АО Саянскхимпласт"
     },
     "ogrn:1023801973150": {
       "category": "gov",
@@ -16860,11 +16796,6 @@
       "confidence": 1,
       "org": "Управление по обеспечению деятельности мировых судей в ТО"
     },
-    "ogrn:1037403874903": {
-      "category": "gov",
-      "confidence": 1,
-      "org": "Минтариф Челябинской области"
-    },
     "ogrn:1037602004483": {
       "category": "banks",
       "confidence": 1,
@@ -20167,11 +20098,6 @@
       "confidence": 0.92,
       "org": "МУК «МСКО»"
     },
-    "ogrn:1112651036948": {
-      "category": "gov",
-      "confidence": 1,
-      "org": "МБУК «ДК» с. Прасковея"
-    },
     "ogrn:1112721010995": {
       "category": "gov",
       "confidence": 0.22,
@@ -22012,11 +21938,6 @@
       "confidence": 0.32,
       "review": true,
       "org": "OOO PRODUKT-EKONOM"
-    },
-    "ogrn:1172651021124": {
-      "category": "gov",
-      "confidence": 0.99,
-      "org": "Министерство строительства и архитектуры СК"
     },
     "ogrn:1173256010927": {
       "category": "gov",
