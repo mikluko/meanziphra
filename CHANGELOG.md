@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.62] - 2026-12-17
+
+### Removed
+
+- Удалены записи классификации доменов, более не наблюдаемых в логах Certificate Transparency (d-agency.su, mazenko.ru, megafon.ru, megafonpro.ru, megalabs.ru, ok.ru, ostec-st.ru, ostec-test.ru, sberdevices.ru и их поддомены); состав списков доменов для сертификатов не изменился.
+
 ## [0.5.61] - 2026-12-16
 
 ### Removed
@@ -917,7 +923,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Релиз публикует `anchor.crt` и `cat-<категория>.crt`, выпущенные с эфемерным ключом, с аттестацией сборки.
 - `config.example.yaml` описывает все поля конфига.
 
-[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.61...HEAD
+[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.62...HEAD
+[0.5.62]: https://github.com/mikluko/meanziphra/compare/v0.5.61...v0.5.62
 [0.5.61]: https://github.com/mikluko/meanziphra/compare/v0.5.60...v0.5.61
 [0.5.60]: https://github.com/mikluko/meanziphra/compare/v0.5.59...v0.5.60
 [0.5.59]: https://github.com/mikluko/meanziphra/compare/v0.5.58...v0.5.59
