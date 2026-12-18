@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.63] - 2026-12-18
+
+### Removed
+
+- Удалены записи классификации доменов, более не наблюдаемых в логах Certificate Transparency (oren-sms.ru, strahovka35.ru и их поддомены); состав списков доменов для сертификатов не изменился.
+
 ## [0.5.62] - 2026-12-17
 
 ### Removed
@@ -923,7 +929,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Релиз публикует `anchor.crt` и `cat-<категория>.crt`, выпущенные с эфемерным ключом, с аттестацией сборки.
 - `config.example.yaml` описывает все поля конфига.
 
-[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.62...HEAD
+[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.63...HEAD
+[0.5.63]: https://github.com/mikluko/meanziphra/compare/v0.5.62...v0.5.63
 [0.5.62]: https://github.com/mikluko/meanziphra/compare/v0.5.61...v0.5.62
 [0.5.61]: https://github.com/mikluko/meanziphra/compare/v0.5.60...v0.5.61
 [0.5.60]: https://github.com/mikluko/meanziphra/compare/v0.5.59...v0.5.60
