@@ -8552,11 +8552,6 @@
       "category": "telecom",
       "confidence": 0.97
     },
-    "name:oren-sms.ru": {
-      "category": "other",
-      "confidence": 0.47,
-      "review": true
-    },
     "name:oren.rspp.ru": {
       "category": "other",
       "confidence": 0.22,
@@ -8646,10 +8641,6 @@
     "name:panel.addy.su": {
       "category": "other",
       "confidence": 0.65
-    },
-    "name:panel.strahovka35.ru": {
-      "category": "banks",
-      "confidence": 0.79
     },
     "name:partner.domrfbank.ru": {
       "category": "banks",
@@ -10533,10 +10524,6 @@
       "category": "other",
       "confidence": 0.41,
       "review": true
-    },
-    "name:strahovka35.ru": {
-      "category": "banks",
-      "confidence": 0.68
     },
     "name:stream-cad.ru": {
       "category": "other",
@@ -19434,11 +19421,6 @@
       "confidence": 0.99,
       "org": "КРАСНОЯРСКИЙ КРАЕВОЙ ФОНД НАУКИ"
     },
-    "ogrn:1092646000105": {
-      "category": "gov",
-      "confidence": 0.98,
-      "org": "МАУ г. Буденновска «ДК»"
-    },
     "ogrn:1092724005770": {
       "category": "gov",
       "confidence": 1,
@@ -21211,11 +21193,6 @@
       "confidence": 0.54,
       "review": true,
       "org": "ЦИ ЭВМ комплекс"
-    },
-    "ogrn:1147847552588": {
-      "category": "banks",
-      "confidence": 0.93,
-      "org": "ООО Суперкасса"
     },
     "ogrn:1147847556570": {
       "category": "gov",
