@@ -27,7 +27,7 @@ jobs:
       - run: go run ./cmd/mz bundle -o build/bundle banks
       - run: go run ./cmd/mz bundle -target linux -o build/bundle-linux banks
       - run: shellcheck -s bash build/*.sh build/bundle/*.sh build/bundle-linux/*.sh
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10.0.0
 
   changelog:
     runs-on: ubuntu-latest
