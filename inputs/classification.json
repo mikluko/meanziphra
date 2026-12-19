@@ -3153,11 +3153,6 @@
       "category": "telecom",
       "confidence": 0.98
     },
-    "name:dev.lk.astra-team.ru": {
-      "category": "other",
-      "confidence": 0.5,
-      "review": true
-    },
     "name:developer.domapi.domrfbank.ru": {
       "category": "banks",
       "confidence": 0.94
@@ -13189,11 +13184,6 @@
       "category": "gov",
       "confidence": 1,
       "org": "АДМИНИСТРАЦИЯ ЖИРЯТИНСКОГО РАЙОНА"
-    },
-    "ogrn:1023202136759": {
-      "category": "gov",
-      "confidence": 1,
-      "org": "АДМИНИСТРАЦИЯ ГОРОДА СЕЛЬЦО БРЯНСКОЙ ОБЛАСТИ"
     },
     "ogrn:1023202746577": {
       "category": "gov",
