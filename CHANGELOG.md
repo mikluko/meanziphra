@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.65] - 2026-12-20
+
+### Removed
+
+- Удалены записи классификации доменов, более не наблюдаемых в логах Certificate Transparency (ipc.rssi.ru, strahovka35.ru, x0124.ru и их поддомены); состав списков доменов для сертификатов не изменился.
+
 ## [0.5.64] - 2026-12-19
 
 ### Removed
@@ -935,7 +941,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Релиз публикует `anchor.crt` и `cat-<категория>.crt`, выпущенные с эфемерным ключом, с аттестацией сборки.
 - `config.example.yaml` описывает все поля конфига.
 
-[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.64...HEAD
+[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.65...HEAD
+[0.5.65]: https://github.com/mikluko/meanziphra/compare/v0.5.64...v0.5.65
 [0.5.64]: https://github.com/mikluko/meanziphra/compare/v0.5.63...v0.5.64
 [0.5.63]: https://github.com/mikluko/meanziphra/compare/v0.5.62...v0.5.63
 [0.5.62]: https://github.com/mikluko/meanziphra/compare/v0.5.61...v0.5.62
