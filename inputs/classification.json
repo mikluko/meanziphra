@@ -2801,10 +2801,6 @@
       "category": "other",
       "confidence": 0.68
     },
-    "name:crm.strahovka35.ru": {
-      "category": "banks",
-      "confidence": 0.84
-    },
     "name:crmnote.ru": {
       "category": "other",
       "confidence": 0.63
@@ -3982,11 +3978,6 @@
       "category": "gov",
       "confidence": 1,
       "org": "The Ministry of Digital Development of Russia"
-    },
-    "name:goz.ipc.rssi.ru": {
-      "category": "gov",
-      "confidence": 0.34,
-      "review": true
     },
     "name:grafana-am-dev.dev.astra-monitoring.astralinux.ru": {
       "category": "internet",
@@ -5512,10 +5503,6 @@
       "category": "other",
       "confidence": 0.78
     },
-    "name:mail.ipc.rssi.ru": {
-      "category": "gov",
-      "confidence": 0.71
-    },
     "name:mail.kcplant.ru": {
       "category": "other",
       "confidence": 0.76
@@ -5598,11 +5585,6 @@
     "name:mailsrv.in-vent.ru": {
       "category": "other",
       "confidence": 0.54,
-      "review": true
-    },
-    "name:main.ipc.rssi.ru": {
-      "category": "other",
-      "confidence": 0.24,
       "review": true
     },
     "name:malchikovma.ru": {
@@ -9316,10 +9298,6 @@
       "category": "other",
       "confidence": 0.42,
       "review": true
-    },
-    "name:pwk.x0124.ru": {
-      "category": "other",
-      "confidence": 0.9
     },
     "name:pyopenrpa.ru": {
       "category": "other",
@@ -19933,11 +19911,6 @@
       "category": "gov",
       "confidence": 1,
       "org": "ГКУ СК Краевой Центр Информтехнологий"
-    },
-    "ogrn:1112651036079": {
-      "category": "gov",
-      "confidence": 0.97,
-      "org": "МКУК ДК с. Преображенского"
     },
     "ogrn:1112651036871": {
       "category": "gov",
