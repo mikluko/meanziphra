@@ -8587,10 +8587,6 @@
       "category": "telecom",
       "confidence": 0.94
     },
-    "name:ostec-etc.ru": {
-      "category": "other",
-      "confidence": 0.67
-    },
     "name:ov.deadtroll.ru": {
       "category": "other",
       "confidence": 0.82
@@ -10012,10 +10008,6 @@
       "category": "other",
       "confidence": 0.7
     },
-    "name:sitnikovpravo.ru": {
-      "category": "other",
-      "confidence": 0.95
-    },
     "name:skaz.vniitf.ru": {
       "category": "gov",
       "confidence": 0.73
@@ -10465,11 +10457,6 @@
     "name:stavropol.staging.megafon.ru": {
       "category": "telecom",
       "confidence": 1
-    },
-    "name:stcnet.ru": {
-      "category": "telecom",
-      "confidence": 0.45,
-      "review": true
     },
     "name:stellar.astralinux.ru": {
       "category": "internet",
