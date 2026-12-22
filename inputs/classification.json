@@ -883,10 +883,6 @@
       "category": "internet",
       "confidence": 0.82
     },
-    "name:barbecue-pech.ru": {
-      "category": "other",
-      "confidence": 0.93
-    },
     "name:bars-crm.unlimited-access.ru": {
       "category": "other",
       "confidence": 0.7
@@ -2924,10 +2920,6 @@
       "category": "telecom",
       "confidence": 1
     },
-    "name:d-agency.su": {
-      "category": "other",
-      "confidence": 0.81
-    },
     "name:dabwiki.devsec.astralinux.ru": {
       "category": "internet",
       "confidence": 0.62
@@ -3617,10 +3609,6 @@
       "confidence": 0.77
     },
     "name:fbuz09.rospotrebnadzor.ru": {
-      "category": "gov",
-      "confidence": 0.99
-    },
-    "name:fbuz20.rospotrebnadzor.ru": {
       "category": "gov",
       "confidence": 0.99
     },
@@ -10125,10 +10113,6 @@
       "confidence": 0.29,
       "review": true
     },
-    "name:sovereignx.ru": {
-      "category": "other",
-      "confidence": 0.92
-    },
     "name:sovetsky.dev.home.megafon.ru": {
       "category": "telecom",
       "confidence": 0.97
@@ -10497,11 +10481,6 @@
     "name:stroi.domrfbank.ru": {
       "category": "banks",
       "confidence": 0.81
-    },
-    "name:stud.omnis-university.ru": {
-      "category": "gov",
-      "confidence": 0.57,
-      "review": true
     },
     "name:supergraph-cert-expired.metro-cc.ru": {
       "category": "other",
@@ -11666,10 +11645,6 @@
       "category": "banks",
       "confidence": 0.92
     },
-    "name:www.barbecue-pech.ru": {
-      "category": "other",
-      "confidence": 0.87
-    },
     "name:www.brautomate.ru": {
       "category": "other",
       "confidence": 0.59,
@@ -11686,10 +11661,6 @@
     "name:www.crimea.ria.ru": {
       "category": "internet",
       "confidence": 0.73
-    },
-    "name:www.d-agency.su": {
-      "category": "other",
-      "confidence": 0.9
     },
     "name:www.dbo.ns-bank.ru": {
       "category": "banks",
