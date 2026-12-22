@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.67] - 2026-12-22
+
+### Removed
+
+- Удалены записи классификации доменов, более не наблюдаемых в логах Certificate Transparency (barbecue-pech.ru, d-agency.su, fbuz20.rospotrebnadzor.ru, sovereignx.ru, stud.omnis-university.ru и их поддомены); состав списков доменов для сертификатов не изменился.
+
 ## [0.5.66] - 2026-12-21
 
 ### Removed
@@ -947,7 +953,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Релиз публикует `anchor.crt` и `cat-<категория>.crt`, выпущенные с эфемерным ключом, с аттестацией сборки.
 - `config.example.yaml` описывает все поля конфига.
 
-[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.66...HEAD
+[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.67...HEAD
+[0.5.67]: https://github.com/mikluko/meanziphra/compare/v0.5.66...v0.5.67
 [0.5.66]: https://github.com/mikluko/meanziphra/compare/v0.5.65...v0.5.66
 [0.5.65]: https://github.com/mikluko/meanziphra/compare/v0.5.64...v0.5.65
 [0.5.64]: https://github.com/mikluko/meanziphra/compare/v0.5.63...v0.5.64
