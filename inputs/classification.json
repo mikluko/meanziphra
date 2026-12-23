@@ -2755,11 +2755,6 @@
       "confidence": 0.46,
       "review": true
     },
-    "name:cpc-proxy.t-technologies.ru": {
-      "category": "other",
-      "confidence": 0.46,
-      "review": true
-    },
     "name:cpg.money.mail.ru": {
       "category": "internet",
       "confidence": 0.76
@@ -3915,11 +3910,6 @@
     "name:gitlab.szd.stcnet.ru": {
       "category": "transport",
       "confidence": 0.45,
-      "review": true
-    },
-    "name:gnpch.ru": {
-      "category": "other",
-      "confidence": 0.53,
       "review": true
     },
     "name:go.mobileid.megafon.ru": {
@@ -8335,22 +8325,6 @@
       "confidence": 0.36,
       "review": true
     },
-    "name:nuc-probe-1457.devkz.ru": {
-      "category": "other",
-      "confidence": 0.73
-    },
-    "name:nuc-probe-1659.devkz.ru": {
-      "category": "other",
-      "confidence": 0.75
-    },
-    "name:nuc-probe-1711.devkz.ru": {
-      "category": "other",
-      "confidence": 0.74
-    },
-    "name:nuc-probe.devkz.ru": {
-      "category": "other",
-      "confidence": 0.66
-    },
     "name:nuc-test-anything.yandex-net.ru": {
       "category": "internet",
       "confidence": 0.83
@@ -8802,10 +8776,6 @@
       "category": "telecom",
       "confidence": 0.99
     },
-    "name:petprojects1.ru": {
-      "category": "other",
-      "confidence": 0.95
-    },
     "name:pgs.rtlabs.ru": {
       "category": "gov",
       "confidence": 0.95,
@@ -8973,11 +8943,6 @@
     "name:premiumcad.ru": {
       "category": "other",
       "confidence": 0.78
-    },
-    "name:premiya.rspp.ru": {
-      "category": "other",
-      "confidence": 0.44,
-      "review": true
     },
     "name:prestol-agent-gateway.t-bank-app.ru": {
       "category": "banks",
@@ -19249,11 +19214,6 @@
       "confidence": 0.72,
       "org": "Joint-stock company Internet Exchange MSK-IX"
     },
-    "ogrn:1087746796631": {
-      "category": "internet",
-      "confidence": 0.79,
-      "org": "OOO Union Business Soft"
-    },
     "ogrn:1087746876029": {
       "category": "other",
       "confidence": 0.76,
@@ -22428,11 +22388,6 @@
       "confidence": 0.33,
       "review": true,
       "org": "ООО ВК Манжерок"
-    },
-    "ogrn:1200800000125": {
-      "category": "gov",
-      "confidence": 1,
-      "org": "Procurement Service of the Republic of Kalmykia"
     },
     "ogrn:1200800000664": {
       "category": "gov",
