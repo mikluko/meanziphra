@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.68] - 2026-12-23
+
+### Removed
+
+- Удалены записи классификации доменов и организаций, более не наблюдаемых в логах Certificate Transparency (cpc-proxy.t-technologies.ru, gnpch.ru, nuc-probe.devkz.ru и его поддомены, petprojects1.ru, premiya.rspp.ru); состав списков доменов для сертификатов не изменился.
+
 ## [0.5.67] - 2026-12-22
 
 ### Removed
@@ -953,7 +959,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Релиз публикует `anchor.crt` и `cat-<категория>.crt`, выпущенные с эфемерным ключом, с аттестацией сборки.
 - `config.example.yaml` описывает все поля конфига.
 
-[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.67...HEAD
+[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.68...HEAD
+[0.5.68]: https://github.com/mikluko/meanziphra/compare/v0.5.67...v0.5.68
 [0.5.67]: https://github.com/mikluko/meanziphra/compare/v0.5.66...v0.5.67
 [0.5.66]: https://github.com/mikluko/meanziphra/compare/v0.5.65...v0.5.66
 [0.5.65]: https://github.com/mikluko/meanziphra/compare/v0.5.64...v0.5.65
