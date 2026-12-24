@@ -263,10 +263,6 @@
       "category": "gov",
       "confidence": 0.67
     },
-    "name:aes192.ru": {
-      "category": "other",
-      "confidence": 0.87
-    },
     "name:af-dev.devsec.astralinux.ru": {
       "category": "internet",
       "confidence": 0.71
@@ -575,11 +571,6 @@
     "name:apprt.rspp.ru": {
       "category": "other",
       "confidence": 0.38,
-      "review": true
-    },
-    "name:apps.test.int.nloto.ru": {
-      "category": "other",
-      "confidence": 0.5,
       "review": true
     },
     "name:aquatelecom.ru": {
@@ -3377,10 +3368,6 @@
       "category": "other",
       "confidence": 0.6
     },
-    "name:ecolantvyksa.ru": {
-      "category": "other",
-      "confidence": 0.75
-    },
     "name:ecology-ext.megafon.ru": {
       "category": "telecom",
       "confidence": 0.97
@@ -4229,10 +4216,6 @@
       "review": true
     },
     "name:ibank.econombank.ru": {
-      "category": "banks",
-      "confidence": 0.99
-    },
-    "name:ibank.profitbank.ru": {
       "category": "banks",
       "confidence": 0.99
     },
@@ -6096,10 +6079,6 @@
       "category": "other",
       "confidence": 0.9
     },
-    "name:my.kalkulatorzp.ru": {
-      "category": "other",
-      "confidence": 0.68
-    },
     "name:my.sellplus.ru": {
       "category": "other",
       "confidence": 0.51,
@@ -6201,11 +6180,6 @@
     "name:neonxp.ru": {
       "category": "other",
       "confidence": 0.74
-    },
-    "name:net.hostdm.ru": {
-      "category": "other",
-      "confidence": 0.46,
-      "review": true
     },
     "name:nev.sirfol.ru": {
       "category": "other",
@@ -8334,11 +8308,6 @@
       "confidence": 0.57,
       "review": true
     },
-    "name:nuctest.nationaloto.ru": {
-      "category": "other",
-      "confidence": 0.34,
-      "review": true
-    },
     "name:nue-stage-jira.astralinux.ru": {
       "category": "internet",
       "confidence": 0.6
@@ -8829,10 +8798,6 @@
       "category": "telecom",
       "confidence": 0.93
     },
-    "name:play.nloto.ru": {
-      "category": "other",
-      "confidence": 0.63
-    },
     "name:plus-lab.ru": {
       "category": "other",
       "confidence": 0.85
@@ -8925,11 +8890,6 @@
     "name:pr-cbs.ru": {
       "category": "other",
       "confidence": 0.38,
-      "review": true
-    },
-    "name:practica.pro.consyst-os.ru": {
-      "category": "other",
-      "confidence": 0.57,
       "review": true
     },
     "name:pravorub.ru": {
@@ -10886,10 +10846,6 @@
       "category": "gov",
       "confidence": 0.99
     },
-    "name:todo.petprojects1.ru": {
-      "category": "other",
-      "confidence": 0.93
-    },
     "name:tolokonnikov.ru": {
       "category": "other",
       "confidence": 0.93
@@ -11436,10 +11392,6 @@
       "category": "other",
       "confidence": 0.69
     },
-    "name:warui.ru": {
-      "category": "other",
-      "confidence": 0.97
-    },
     "name:web-protect.edge.sberdevices.ru": {
       "category": "banks",
       "confidence": 0.87
@@ -11513,10 +11465,6 @@
     "name:wiki.astralinux.ru": {
       "category": "internet",
       "confidence": 0.67
-    },
-    "name:wiki.petprojects1.ru": {
-      "category": "other",
-      "confidence": 0.82
     },
     "name:wiki.stellar.astralinux.ru": {
       "category": "internet",
@@ -18324,11 +18272,6 @@
       "confidence": 0.7,
       "org": "ООО ЛитРес"
     },
-    "ogrn:1057749076758": {
-      "category": "transport",
-      "confidence": 0.78,
-      "org": "ООО Персона трэвел"
-    },
     "ogrn:1057749345730": {
       "category": "internet",
       "confidence": 0.62,
@@ -23196,11 +23139,6 @@
       "confidence": 0.3,
       "review": true,
       "org": "ООО УК Профицит"
-    },
-    "ogrn:1235500015520": {
-      "category": "industry",
-      "confidence": 1,
-      "org": "АО Тепловая комапния"
     },
     "ogrn:1235800004186": {
       "category": "gov",
