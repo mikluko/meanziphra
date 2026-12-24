@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.69] - 2026-12-24
+
+### Removed
+
+- Удалены записи классификации доменов, более не наблюдаемых в логах Certificate Transparency (aes192.ru, apps.test.int.nloto.ru, ecolantvyksa.ru, ibank.profitbank.ru, my.kalkulatorzp.ru, net.hostdm.ru, nuctest.nationaloto.ru, play.nloto.ru, practica.pro.consyst-os.ru, todo.petprojects1.ru, warui.ru, wiki.petprojects1.ru); состав списков доменов для сертификатов не изменился.
+
 ## [0.5.68] - 2026-12-23
 
 ### Removed
@@ -959,7 +965,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Релиз публикует `anchor.crt` и `cat-<категория>.crt`, выпущенные с эфемерным ключом, с аттестацией сборки.
 - `config.example.yaml` описывает все поля конфига.
 
-[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.68...HEAD
+[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.69...HEAD
+[0.5.69]: https://github.com/mikluko/meanziphra/compare/v0.5.68...v0.5.69
 [0.5.68]: https://github.com/mikluko/meanziphra/compare/v0.5.67...v0.5.68
 [0.5.67]: https://github.com/mikluko/meanziphra/compare/v0.5.66...v0.5.67
 [0.5.66]: https://github.com/mikluko/meanziphra/compare/v0.5.65...v0.5.66
