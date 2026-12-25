@@ -318,11 +318,6 @@
       "confidence": 0.44,
       "review": true
     },
-    "name:al.rspp.ru": {
-      "category": "other",
-      "confidence": 0.33,
-      "review": true
-    },
     "name:alania.dev.home.megafon.ru": {
       "category": "telecom",
       "confidence": 0.95
@@ -521,10 +516,6 @@
     "name:api.gigaagent.ru": {
       "category": "other",
       "confidence": 0.61
-    },
-    "name:api.lamoda.ru": {
-      "category": "marketplaces",
-      "confidence": 0.98
     },
     "name:api.ocs.ru": {
       "category": "other",
@@ -3404,10 +3395,6 @@
       "category": "gov",
       "confidence": 0.92
     },
-    "name:edu.vui.fsin.gov.ru": {
-      "category": "gov",
-      "confidence": 0.94
-    },
     "name:egaisretail.ru": {
       "category": "marketplaces",
       "confidence": 0.49,
@@ -4487,11 +4474,6 @@
     "name:ir.megafon.ru": {
       "category": "telecom",
       "confidence": 0.99
-    },
-    "name:irao-engineering.ru": {
-      "category": "other",
-      "confidence": 0.53,
-      "review": true
     },
     "name:irkutsk.dev.home.megafon.ru": {
       "category": "telecom",
@@ -6095,10 +6077,6 @@
     "name:mylivingworld.ru": {
       "category": "other",
       "confidence": 0.92
-    },
-    "name:mylovar.ru": {
-      "category": "other",
-      "confidence": 0.84
     },
     "name:myschool.edu.ru": {
       "category": "gov",
@@ -19619,12 +19597,6 @@
       "confidence": 1,
       "org": "ООО \"ГПБ-факторинг\""
     },
-    "ogrn:1107746185271": {
-      "category": "other",
-      "confidence": 0.18,
-      "review": true,
-      "org": "АКСИОМАТИКА"
-    },
     "ogrn:1107746189682": {
       "category": "internet",
       "confidence": 0.29,
@@ -21318,11 +21290,6 @@
       "review": true,
       "org": "Общество с ограниченной ответственностью МРИЯ ПРО"
     },
-    "ogrn:1159102106646": {
-      "category": "transport",
-      "confidence": 1,
-      "org": "МЕЖДУНАРОДНЫЙ АЭРОПОРТ СИМФЕРОПОЛЬ"
-    },
     "ogrn:1160816052000": {
       "category": "gov",
       "confidence": 1,
@@ -22082,11 +22049,6 @@
       "category": "gov",
       "confidence": 0.94,
       "org": "ГБУ СК Стававтодор"
-    },
-    "ogrn:1192651021452": {
-      "category": "gov",
-      "confidence": 0.98,
-      "org": "ГКУ СК Дирекция автомобильных дорог"
     },
     "ogrn:1193123015250": {
       "category": "other",
