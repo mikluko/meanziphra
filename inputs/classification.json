@@ -564,10 +564,6 @@
       "confidence": 0.38,
       "review": true
     },
-    "name:aquatelecom.ru": {
-      "category": "telecom",
-      "confidence": 0.83
-    },
     "name:argds.ru": {
       "category": "other",
       "confidence": 0.82
@@ -5862,10 +5858,6 @@
       "category": "telecom",
       "confidence": 0.95
     },
-    "name:moonlightwell.ru": {
-      "category": "other",
-      "confidence": 0.98
-    },
     "name:mordovia.dev.home.megafon.ru": {
       "category": "telecom",
       "confidence": 0.92
@@ -9220,10 +9212,6 @@
       "category": "telecom",
       "confidence": 0.99
     },
-    "name:rame0.ru": {
-      "category": "other",
-      "confidence": 0.92
-    },
     "name:ramensk.dev.home.megafon.ru": {
       "category": "telecom",
       "confidence": 0.92
@@ -9276,10 +9264,6 @@
     "name:rec.megafon.ru": {
       "category": "telecom",
       "confidence": 0.99
-    },
-    "name:recruitingreports.ru": {
-      "category": "other",
-      "confidence": 0.82
     },
     "name:red1dark.ru": {
       "category": "other",
@@ -11328,10 +11312,6 @@
       "category": "other",
       "confidence": 0.79
     },
-    "name:vpbx1nl.fvds.ru": {
-      "category": "other",
-      "confidence": 0.67
-    },
     "name:vpn-ha.t-access.ru": {
       "category": "other",
       "confidence": 0.55,
@@ -11909,10 +11889,6 @@
       "confidence": 0.9
     },
     "name:xn--80aadcnawrfvmfciegv.xn--p1ai": {
-      "category": "other",
-      "confidence": 0.89
-    },
-    "name:xn--80aafna0aeglt3b.xn--p1ai": {
       "category": "other",
       "confidence": 0.89
     },
