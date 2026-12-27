@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.72] - 2026-12-27
+
+### Removed
+
+- Удалены записи классификации доменов, более не наблюдаемых в логах Certificate Transparency (cert.nuc-040171df99054744.enthusiastic-delighted.online, cert.nuc-c9b652bab5ac4952.marveled-astonish.online, cp.sberlegal.ru, demo.faktura.ru, faktura.ru, nuc-744baa017b364449.glee-embolden.online, xn--80adbvdrrdn3buj1grakh.xn--p1ai); состав списков доменов для сертификатов не изменился.
+
 ## [0.5.71] - 2026-12-26
 
 ### Removed
@@ -977,7 +983,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Релиз публикует `anchor.crt` и `cat-<категория>.crt`, выпущенные с эфемерным ключом, с аттестацией сборки.
 - `config.example.yaml` описывает все поля конфига.
 
-[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.71...HEAD
+[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.72...HEAD
+[0.5.72]: https://github.com/mikluko/meanziphra/compare/v0.5.71...v0.5.72
 [0.5.71]: https://github.com/mikluko/meanziphra/compare/v0.5.70...v0.5.71
 [0.5.70]: https://github.com/mikluko/meanziphra/compare/v0.5.69...v0.5.70
 [0.5.69]: https://github.com/mikluko/meanziphra/compare/v0.5.68...v0.5.69
