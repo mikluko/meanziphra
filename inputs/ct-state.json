@@ -1,9 +1,9 @@
 {
   "logs": {
     "https://26.ctlog.digital.gov.ru/2026/": 9401,
-    "https://27.ctlog.digital.gov.ru/2027/": 18036,
+    "https://27.ctlog.digital.gov.ru/2027/": 18114,
     "https://ctlog2026.mail.ru/nca2026/": 10282,
-    "https://ctlog2027.mail.ru/nca2027/": 18971
+    "https://ctlog2027.mail.ru/nca2027/": 19050
   },
   "names": {
     "0001cmnode01.msk.mts.ru": {
@@ -792,6 +792,9 @@
       "inn": "5247051889",
       "ogrn": "1135247000184"
     },
+    "31.rospotrebnadzor.ru": {
+      "not_after": "2027-03-27"
+    },
     "319.pd.rt.ru": {
       "not_after": "2027-10-16",
       "org": "PJSC Rostelecom",
@@ -847,7 +850,7 @@
       "ogrn": "1053811065923"
     },
     "39.rospotrebnadzor.ru": {
-      "not_after": "2026-12-27"
+      "not_after": "2027-03-27"
     },
     "3dmc.ndb24.ru": {
       "not_after": "2027-02-23"
@@ -1426,7 +1429,7 @@
       "not_after": "2027-01-21"
     },
     "a2p-voice-int.megafon.ru": {
-      "not_after": "2027-02-01"
+      "not_after": "2027-03-27"
     },
     "a2p-voice.megafon.ru": {
       "not_after": "2027-03-12"
@@ -7379,7 +7382,7 @@
       "not_after": "2027-02-27"
     },
     "astrakhan.staging.megafon.ru": {
-      "not_after": "2027-02-01"
+      "not_after": "2027-03-27"
     },
     "astral.ru": {
       "not_after": "2027-11-17",
@@ -11537,7 +11540,7 @@
       "not_after": "2027-02-26"
     },
     "bel.staging.megafon.ru": {
-      "not_after": "2027-02-01"
+      "not_after": "2027-03-27"
     },
     "belaja-zebra.ru": {
       "not_after": "2027-11-20",
@@ -14227,7 +14230,7 @@
       "ogrn": "1097746649681"
     },
     "ca-magnit.ru": {
-      "not_after": "2027-03-25"
+      "not_after": "2027-03-27"
     },
     "ca.megafon.ru": {
       "not_after": "2027-03-02"
@@ -16200,9 +16203,6 @@
     "cert.nuc-07b3422634d24416.respite-blossom.ru": {
       "not_after": "2027-03-20"
     },
-    "cert.nuc-082f8518be3b461d.marveled-astonish.online": {
-      "not_after": "2026-12-27"
-    },
     "cert.nuc-086654ffec004217.tougher-astonishment.ru": {
       "not_after": "2027-03-13"
     },
@@ -16242,6 +16242,9 @@
     "cert.nuc-1057319dbc2b4753.unforgettable-keenly.ru": {
       "not_after": "2027-03-24"
     },
+    "cert.nuc-10aa130181f24f5d.unforgettable-keenly.ru": {
+      "not_after": "2027-03-27"
+    },
     "cert.nuc-11b0f353939a47ed.tougher-astonishment.ru": {
       "not_after": "2027-03-26"
     },
@@ -16250,6 +16253,9 @@
     },
     "cert.nuc-1585f893a8db4c93.unforgettable-keenly.ru": {
       "not_after": "2027-03-12"
+    },
+    "cert.nuc-1614f93ab1cd4117.tougher-astonishment.ru": {
+      "not_after": "2027-03-27"
     },
     "cert.nuc-166025da8838403a.tougher-astonishment.ru": {
       "not_after": "2027-02-22"
@@ -16368,6 +16374,9 @@
     "cert.nuc-2a3530793680418d.unforgettable-keenly.ru": {
       "not_after": "2027-03-11"
     },
+    "cert.nuc-2a3e482fde814f04.unforgettable-keenly.ru": {
+      "not_after": "2027-03-28"
+    },
     "cert.nuc-2ac69591cdac457c.unforgettable-keenly.ru": {
       "not_after": "2027-03-18"
     },
@@ -16400,6 +16409,9 @@
     },
     "cert.nuc-31629c868fcc4fd6.genuine-productive.ru": {
       "not_after": "2027-02-19"
+    },
+    "cert.nuc-316e1eea938b4c47.respite-blossom.ru": {
+      "not_after": "2027-03-27"
     },
     "cert.nuc-32128132809145a4.unforgettable-keenly.ru": {
       "not_after": "2027-03-19"
@@ -16445,6 +16457,9 @@
     },
     "cert.nuc-36b6b46d58174d88.unforgettable-keenly.ru": {
       "not_after": "2027-03-08"
+    },
+    "cert.nuc-37ccefd39f20459f.tougher-astonishment.ru": {
+      "not_after": "2027-03-27"
     },
     "cert.nuc-387f869220124dbf.genuine-productive.ru": {
       "not_after": "2027-03-21"
@@ -16629,6 +16644,9 @@
     "cert.nuc-5862c26cbfc84f2e.tougher-astonishment.ru": {
       "not_after": "2027-03-15"
     },
+    "cert.nuc-586b770feca14d60.genuine-productive.ru": {
+      "not_after": "2027-03-27"
+    },
     "cert.nuc-588f5a4509ed4006.respite-blossom.ru": {
       "not_after": "2027-03-26"
     },
@@ -16637,6 +16655,9 @@
     },
     "cert.nuc-5a3e0574610c44cc.unforgettable-keenly.ru": {
       "not_after": "2027-03-24"
+    },
+    "cert.nuc-5b30a2fba52d4e29.tougher-astonishment.ru": {
+      "not_after": "2027-03-28"
     },
     "cert.nuc-5b52aee620ee4ac5.genuine-productive.ru": {
       "not_after": "2027-03-05"
@@ -16830,6 +16851,9 @@
     "cert.nuc-77be894518444d3e.genuine-productive.ru": {
       "not_after": "2027-03-15"
     },
+    "cert.nuc-782a2cc08edd4b9b.unforgettable-keenly.ru": {
+      "not_after": "2027-03-27"
+    },
     "cert.nuc-783d62010a19447b.respite-blossom.ru": {
       "not_after": "2027-02-22"
     },
@@ -16847,9 +16871,6 @@
     },
     "cert.nuc-7b1ade51fbf7433f.unforgettable-keenly.ru": {
       "not_after": "2027-02-18"
-    },
-    "cert.nuc-7bc675198f6743d7.enthusiastic-delighted.online": {
-      "not_after": "2026-12-27"
     },
     "cert.nuc-7c559488fc914102.unforgettable-keenly.ru": {
       "not_after": "2027-03-22"
@@ -17217,6 +17238,9 @@
     "cert.nuc-b4ad3ee85ec04390.tougher-astonishment.ru": {
       "not_after": "2027-03-25"
     },
+    "cert.nuc-b4f2b6cb6de54201.respite-blossom.ru": {
+      "not_after": "2027-03-27"
+    },
     "cert.nuc-b503bcb7dc054618.genuine-productive.ru": {
       "not_after": "2027-03-22"
     },
@@ -17283,6 +17307,9 @@
     "cert.nuc-c1630e71f0194fa0.genuine-productive.ru": {
       "not_after": "2027-03-06"
     },
+    "cert.nuc-c1934bfe228b4869.unforgettable-keenly.ru": {
+      "not_after": "2027-03-27"
+    },
     "cert.nuc-c22154d295a54cb8.unforgettable-keenly.ru": {
       "not_after": "2027-03-06"
     },
@@ -17321,6 +17348,9 @@
     },
     "cert.nuc-c8d1c84061284cb5.unforgettable-keenly.ru": {
       "not_after": "2027-03-10"
+    },
+    "cert.nuc-ca1eef16998f484d.tougher-astonishment.ru": {
+      "not_after": "2027-03-27"
     },
     "cert.nuc-cb4de11281d44fc4.respite-blossom.ru": {
       "not_after": "2027-02-26"
@@ -17454,6 +17484,9 @@
     "cert.nuc-dadedc7a314541f5.tougher-astonishment.ru": {
       "not_after": "2027-03-05"
     },
+    "cert.nuc-dadf89d6f1fb4168.respite-blossom.ru": {
+      "not_after": "2027-03-27"
+    },
     "cert.nuc-daf1ca35ac794b61.genuine-productive.ru": {
       "not_after": "2027-02-22"
     },
@@ -17546,6 +17579,9 @@
     },
     "cert.nuc-ebe924b418674243.unforgettable-keenly.ru": {
       "not_after": "2027-03-19"
+    },
+    "cert.nuc-ec2ba7c2d20a4edf.genuine-productive.ru": {
+      "not_after": "2027-03-27"
     },
     "cert.nuc-eeef77dee0f347bd.respite-blossom.ru": {
       "not_after": "2027-03-13"
@@ -17648,6 +17684,9 @@
     },
     "cert.nuc-fcc75f984d6c4f27.unforgettable-keenly.ru": {
       "not_after": "2027-02-17"
+    },
+    "cert.nuc-fddd936cdb324ae5.tougher-astonishment.ru": {
+      "not_after": "2027-03-28"
     },
     "cert.nuc-fe5bfa48723e4d3c.tougher-astonishment.ru": {
       "not_after": "2027-02-18"
@@ -18418,7 +18457,7 @@
       "not_after": "2027-02-10"
     },
     "chita.megafon.ru": {
-      "not_after": "2027-01-25"
+      "not_after": "2027-03-27"
     },
     "chita.staging.megafon.ru": {
       "not_after": "2027-03-23"
@@ -18454,7 +18493,7 @@
       "ogrn": "1027739609391"
     },
     "chukotka.megafon.ru": {
-      "not_after": "2027-02-15"
+      "not_after": "2027-03-27"
     },
     "chukotka.staging.megafon.ru": {
       "not_after": "2027-03-20"
@@ -26785,6 +26824,9 @@
       "inn": "7706812159",
       "ogrn": "1147746831352"
     },
+    "dsh.ba.ru.net": {
+      "not_after": "2027-03-27"
+    },
     "dshi1-maikop.adg.muzkult.ru": {
       "not_after": "2027-05-05",
       "org": "ГБО ДО РА «ДШИ №1»",
@@ -27795,7 +27837,7 @@
       "ogrn": "1057747513680"
     },
     "edmconn.middle.megafon.ru": {
-      "not_after": "2027-02-20"
+      "not_after": "2027-03-27"
     },
     "edmconn.test-middle.megafon.ru": {
       "not_after": "2027-03-20"
@@ -43384,7 +43426,7 @@
       "not_after": "2027-02-10"
     },
     "kirov.megafon.ru": {
-      "not_after": "2027-02-15"
+      "not_after": "2027-03-27"
     },
     "kirov.staging.megafon.ru": {
       "not_after": "2027-02-07"
@@ -43932,9 +43974,6 @@
     "kotlasteatr.ru": {
       "not_after": "2027-03-04"
     },
-    "kotlin-novator.ru": {
-      "not_after": "2026-12-27"
-    },
     "kozlov-roman.ru": {
       "not_after": "2027-10-15"
     },
@@ -44182,7 +44221,7 @@
       "not_after": "2027-02-10"
     },
     "ks.megafon.ru": {
-      "not_after": "2027-02-15"
+      "not_after": "2027-03-27"
     },
     "ks.staging.megafon.ru": {
       "not_after": "2027-02-02"
@@ -48060,6 +48099,9 @@
       "inn": "1001048857",
       "ogrn": "1051000011677"
     },
+    "mail.31.rospotrebnadzor.ru": {
+      "not_after": "2027-03-27"
+    },
     "mail.3ds1.sinara.ru": {
       "not_after": "2027-06-18",
       "org": "АКЦИОНЕРНОЕ ОБЩЕСТВО БАНК СИНАРА",
@@ -50635,7 +50677,7 @@
       "ogrn": "1037739829027"
     },
     "manuals.megafon.ru": {
-      "not_after": "2027-02-01"
+      "not_after": "2027-03-27"
     },
     "map.fgislk-test.gov.ru": {
       "not_after": "2027-04-17",
@@ -54412,7 +54454,7 @@
       "not_after": "2027-02-10"
     },
     "mordovia.megafon.ru": {
-      "not_after": "2027-02-15"
+      "not_after": "2027-03-27"
     },
     "mordovia.staging.megafon.ru": {
       "not_after": "2027-02-07"
@@ -55847,9 +55889,6 @@
       "org": "Звук бизнес",
       "inn": "7801445445",
       "ogrn": "1077847544642"
-    },
-    "mv.corpp.ru": {
-      "not_after": "2026-12-27"
     },
     "mvaitc.online": {
       "not_after": "2027-09-15",
@@ -58858,6 +58897,9 @@
     "nuc-02232e46ffc84859.prodigiously-outstrip.ru": {
       "not_after": "2027-03-08"
     },
+    "nuc-022eb9d081314179.finest-recommendation.ru": {
+      "not_after": "2027-03-28"
+    },
     "nuc-028b59e03d984f79.prodigiously-outstrip.ru": {
       "not_after": "2027-03-04"
     },
@@ -58869,6 +58911,9 @@
     },
     "nuc-036875b5189e4e93.exult-unparalleled.ru": {
       "not_after": "2027-03-26"
+    },
+    "nuc-03dde22c871740dd.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-27"
     },
     "nuc-03fbfa39ee5d49b2.exult-unparalleled.ru": {
       "not_after": "2027-03-04"
@@ -59065,6 +59110,9 @@
     "nuc-14e2f65d7e49499b.finest-recommendation.ru": {
       "not_after": "2027-03-19"
     },
+    "nuc-1522d4c9d409472c.profusion-nonviolence.ru": {
+      "not_after": "2027-03-27"
+    },
     "nuc-156755b79d3640c7.profusion-nonviolence.ru": {
       "not_after": "2027-03-20"
     },
@@ -59088,6 +59136,9 @@
     },
     "nuc-17e3bfc6449341b7.exult-unparalleled.ru": {
       "not_after": "2027-03-08"
+    },
+    "nuc-1807473a3a2b4b48.exult-unparalleled.ru": {
+      "not_after": "2027-03-27"
     },
     "nuc-181c51695aea476e.profusion-nonviolence.ru": {
       "not_after": "2027-03-18"
@@ -59473,6 +59524,9 @@
     "nuc-3a2bff38be754adc.profusion-nonviolence.ru": {
       "not_after": "2027-03-04"
     },
+    "nuc-3a49e9cd1c5842ca.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-27"
+    },
     "nuc-3ac63f2dbef344c8.finest-recommendation.ru": {
       "not_after": "2027-02-23"
     },
@@ -59502,6 +59556,9 @@
     },
     "nuc-3e88ed43926544ca.prodigiously-outstrip.ru": {
       "not_after": "2027-03-25"
+    },
+    "nuc-3ed96844b7d74d02.profusion-nonviolence.ru": {
+      "not_after": "2027-03-27"
     },
     "nuc-3f32eaa76fae49ad.profusion-nonviolence.ru": {
       "not_after": "2027-02-18"
@@ -59547,6 +59604,9 @@
     },
     "nuc-435e224decce47e5.prodigiously-outstrip.ru": {
       "not_after": "2027-02-28"
+    },
+    "nuc-435f293d5b9345e8.finest-recommendation.ru": {
+      "not_after": "2027-03-27"
     },
     "nuc-43f0128b9ca24a37.profusion-nonviolence.ru": {
       "not_after": "2027-02-17"
@@ -59613,6 +59673,9 @@
     },
     "nuc-49a3afa07fa44c4b.prodigiously-outstrip.ru": {
       "not_after": "2027-03-10"
+    },
+    "nuc-49efa74cf7454739.exult-unparalleled.ru": {
+      "not_after": "2027-03-28"
     },
     "nuc-49feacf23cc4473d.exult-unparalleled.ru": {
       "not_after": "2027-03-08"
@@ -59733,6 +59796,9 @@
     },
     "nuc-55b78ef60eaa4229.profusion-nonviolence.ru": {
       "not_after": "2027-02-21"
+    },
+    "nuc-55bee92127d948f7.finest-recommendation.ru": {
+      "not_after": "2027-03-27"
     },
     "nuc-55e7d0f93e9a48ae.finest-recommendation.ru": {
       "not_after": "2027-03-22"
@@ -60103,6 +60169,9 @@
     "nuc-7b29a178a45e4c9d.profusion-nonviolence.ru": {
       "not_after": "2027-03-10"
     },
+    "nuc-7b30c9f27c814ec9.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-27"
+    },
     "nuc-7b58b076ea694d62.finest-recommendation.ru": {
       "not_after": "2027-03-10"
     },
@@ -60123,6 +60192,9 @@
     },
     "nuc-7d3728fc136c4fb0.exult-unparalleled.ru": {
       "not_after": "2027-03-06"
+    },
+    "nuc-7d841ad83bb14091.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-27"
     },
     "nuc-7e03d14133f641e5.prodigiously-outstrip.ru": {
       "not_after": "2027-03-18"
@@ -60183,6 +60255,9 @@
     },
     "nuc-851919e325f74c84.exult-unparalleled.ru": {
       "not_after": "2027-03-12"
+    },
+    "nuc-8568274e15644733.profusion-nonviolence.ru": {
+      "not_after": "2027-03-27"
     },
     "nuc-858d58b07b234496.finest-recommendation.ru": {
       "not_after": "2027-03-24"
@@ -60319,6 +60394,9 @@
     "nuc-916a55b697fc4263.profusion-nonviolence.ru": {
       "not_after": "2027-03-13"
     },
+    "nuc-917a7ff69bf54547.finest-recommendation.ru": {
+      "not_after": "2027-03-27"
+    },
     "nuc-91c30590ce1b49bc.prodigiously-outstrip.ru": {
       "not_after": "2027-02-26"
     },
@@ -60426,6 +60504,9 @@
     },
     "nuc-9f8a7dcd754e4653.finest-recommendation.ru": {
       "not_after": "2027-02-19"
+    },
+    "nuc-9fa97273b3074a9e.finest-recommendation.ru": {
+      "not_after": "2027-03-27"
     },
     "nuc-a001b93bf6fc4459.prodigiously-outstrip.ru": {
       "not_after": "2027-03-07"
@@ -60775,6 +60856,9 @@
     "nuc-c17d1ccfc6b14013.profusion-nonviolence.ru": {
       "not_after": "2027-03-09"
     },
+    "nuc-c19adfec27f24028.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-27"
+    },
     "nuc-c1defa50c19c48bc.prodigiously-outstrip.ru": {
       "not_after": "2027-03-22"
     },
@@ -60784,6 +60868,9 @@
     "nuc-c23d233898a64e02.finest-recommendation.ru": {
       "not_after": "2027-03-20"
     },
+    "nuc-c28606a7e3ca4105.exult-unparalleled.ru": {
+      "not_after": "2027-03-27"
+    },
     "nuc-c2c4f1a2bb0143ac.exult-unparalleled.ru": {
       "not_after": "2027-03-25"
     },
@@ -60792,6 +60879,9 @@
     },
     "nuc-c2fe5a1e3d934936.profusion-nonviolence.ru": {
       "not_after": "2027-03-25"
+    },
+    "nuc-c31e94a5620e429e.profusion-nonviolence.ru": {
+      "not_after": "2027-03-27"
     },
     "nuc-c3550cf4a0364924.profusion-nonviolence.ru": {
       "not_after": "2027-03-06"
@@ -60904,6 +60994,9 @@
     "nuc-cb73ff4fff1542b1.finest-recommendation.ru": {
       "not_after": "2027-02-23"
     },
+    "nuc-cbe5593497d6418b.finest-recommendation.ru": {
+      "not_after": "2027-03-27"
+    },
     "nuc-cbeb63b912a9475e.profusion-nonviolence.ru": {
       "not_after": "2027-03-12"
     },
@@ -60912,6 +61005,9 @@
     },
     "nuc-ccfab6b064694286.exult-unparalleled.ru": {
       "not_after": "2027-03-09"
+    },
+    "nuc-cd255ccf887b4112.profusion-nonviolence.ru": {
+      "not_after": "2027-03-27"
     },
     "nuc-cd6dfe42f7c64b57.exult-unparalleled.ru": {
       "not_after": "2027-03-14"
@@ -60942,6 +61038,9 @@
     },
     "nuc-cf5907e866b54059.exult-unparalleled.ru": {
       "not_after": "2027-02-22"
+    },
+    "nuc-cff55a4e22ae4041.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-27"
     },
     "nuc-d1731bd3bbb542bb.profusion-nonviolence.ru": {
       "not_after": "2027-03-08"
@@ -61020,6 +61119,9 @@
     },
     "nuc-d97a7851f77347eb.exult-unparalleled.ru": {
       "not_after": "2027-02-18"
+    },
+    "nuc-da11b94f50314b4a.exult-unparalleled.ru": {
+      "not_after": "2027-03-27"
     },
     "nuc-db12fb88d11548bf.exult-unparalleled.ru": {
       "not_after": "2027-03-09"
@@ -61162,8 +61264,8 @@
     "nuc-e7b2526b33d1459d.profusion-nonviolence.ru": {
       "not_after": "2027-02-19"
     },
-    "nuc-e8f2f9abe341449b.glee-embolden.online": {
-      "not_after": "2026-12-27"
+    "nuc-e8cddde6caea4d5c.exult-unparalleled.ru": {
+      "not_after": "2027-03-27"
     },
     "nuc-e998934073b542f8.exult-unparalleled.ru": {
       "not_after": "2027-03-02"
@@ -61255,6 +61357,9 @@
     "nuc-f3d573f8c0b649d9.prodigiously-outstrip.ru": {
       "not_after": "2027-03-08"
     },
+    "nuc-f452031dd30c4d9a.profusion-nonviolence.ru": {
+      "not_after": "2027-03-27"
+    },
     "nuc-f50ba17d74ef4c2c.prodigiously-outstrip.ru": {
       "not_after": "2027-03-11"
     },
@@ -61293,6 +61398,9 @@
     },
     "nuc-f887fa7067cf492f.profusion-nonviolence.ru": {
       "not_after": "2027-02-20"
+    },
+    "nuc-f91c1765fb304b5d.exult-unparalleled.ru": {
+      "not_after": "2027-03-27"
     },
     "nuc-f943601f3d344e9f.profusion-nonviolence.ru": {
       "not_after": "2027-03-26"
@@ -62369,7 +62477,7 @@
       "not_after": "2027-02-10"
     },
     "omsk.megafon.ru": {
-      "not_after": "2027-02-15"
+      "not_after": "2027-03-27"
     },
     "omsk.rspp.ru": {
       "not_after": "2026-12-31"
@@ -79310,9 +79418,6 @@
       "inn": "5018045890",
       "ogrn": "1025002036113"
     },
-    "school.ioffe.ru": {
-      "not_after": "2026-12-27"
-    },
     "school.ncagp.ru": {
       "not_after": "2027-01-30",
       "org": "ФГБУ НМИЦ АГП ИМ. В.И.КУЛАКОВА МИНЗДРАВА РОССИИ",
@@ -82359,7 +82464,7 @@
       "not_after": "2027-03-09"
     },
     "smart-jkh-gslb.megafon.ru": {
-      "not_after": "2027-02-01"
+      "not_after": "2027-03-27"
     },
     "smart-jkh.megafon.ru": {
       "not_after": "2027-03-02"
@@ -84156,7 +84261,7 @@
       "ogrn": "1027700149124"
     },
     "spb.staging.megafon.ru": {
-      "not_after": "2027-02-01"
+      "not_after": "2027-03-27"
     },
     "spb.sveza.ru": {
       "not_after": "2027-09-02",
@@ -84937,9 +85042,6 @@
     },
     "srro.rspp.ru": {
       "not_after": "2026-12-31"
-    },
-    "srso.rspp.ru": {
-      "not_after": "2026-12-27"
     },
     "srt-vpn01.sovcombank.group": {
       "not_after": "2027-03-09"
@@ -88069,9 +88171,6 @@
       "org": "VK LLC",
       "inn": "7743001840",
       "ogrn": "1027739850962"
-    },
-    "suprchel.vm.ascon.ru": {
-      "not_after": "2026-12-27"
     },
     "suprema63.ru": {
       "not_after": "2027-11-13",
@@ -92943,9 +93042,6 @@
       "org": "NAO National Satellite Company",
       "inn": "7733547365",
       "ogrn": "1057747513680"
-    },
-    "tulamash.ru": {
-      "not_after": "2026-12-27"
     },
     "tulammo.ru": {
       "not_after": "2027-12-02",
@@ -99476,7 +99572,7 @@
       "not_after": "2027-03-07"
     },
     "wfm.megafon.ru": {
-      "not_after": "2027-02-01"
+      "not_after": "2027-03-27"
     },
     "wfm.middle.megafon.ru": {
       "not_after": "2027-03-23"
@@ -100120,17 +100216,11 @@
       "inn": "7736153344",
       "ogrn": "1027739186914"
     },
-    "wp2.sbrf-capital.ru": {
-      "not_after": "2026-12-27"
-    },
     "wp2.vbrr.ru": {
       "not_after": "2027-12-09",
       "org": "Bank RRDB JSC",
       "inn": "7736153344",
       "ogrn": "1027739186914"
-    },
-    "wp3.sbrf-capital.ru": {
-      "not_after": "2026-12-27"
     },
     "wpadpx-ift.vtb.ru": {
       "not_after": "2027-06-15",
@@ -108241,9 +108331,6 @@
       "inn": "6685168740",
       "ogrn": "1196658076185"
     },
-    "www.op-torg.ru": {
-      "not_after": "2026-12-27"
-    },
     "www.op.spb.ru": {
       "not_after": "2027-05-22",
       "org": "СПб ГКУ Организатор Перевозок",
@@ -116127,9 +116214,6 @@
       "org": "ПАО Банк ЗЕНИТ",
       "inn": "7729405872",
       "ogrn": "1027739056927"
-    },
-    "zenit.win": {
-      "not_after": "2026-12-27"
     },
     "zenitfactor.ru": {
       "not_after": "2027-10-20",
