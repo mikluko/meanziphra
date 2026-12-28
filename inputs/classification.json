@@ -4953,10 +4953,6 @@
       "category": "other",
       "confidence": 0.89
     },
-    "name:kotlin-novator.ru": {
-      "category": "other",
-      "confidence": 0.63
-    },
     "name:kozlov-roman.ru": {
       "category": "other",
       "confidence": 0.99
@@ -5995,10 +5991,6 @@
     "name:music.pakhonin.ru": {
       "category": "other",
       "confidence": 0.82
-    },
-    "name:mv.corpp.ru": {
-      "category": "other",
-      "confidence": 0.71
     },
     "name:mvb.fsin.gov.ru": {
       "category": "gov",
@@ -9661,10 +9653,6 @@
       "confidence": 0.43,
       "review": true
     },
-    "name:school.ioffe.ru": {
-      "category": "gov",
-      "confidence": 0.83
-    },
     "name:sdb-downloads.ocs.ru": {
       "category": "other",
       "confidence": 0.49,
@@ -10084,11 +10072,6 @@
       "confidence": 0.3,
       "review": true
     },
-    "name:srso.rspp.ru": {
-      "category": "other",
-      "confidence": 0.3,
-      "review": true
-    },
     "name:srv01.msk.inforion.ru": {
       "category": "other",
       "confidence": 0.54,
@@ -10387,11 +10370,6 @@
     "name:supp.egisz.rosminzdrav.ru": {
       "category": "gov",
       "confidence": 0.97
-    },
-    "name:suprchel.vm.ascon.ru": {
-      "category": "other",
-      "confidence": 0.45,
-      "review": true
     },
     "name:surgut.dev.home.megafon.ru": {
       "category": "telecom",
@@ -10889,10 +10867,6 @@
     "name:tula.staging.megafon.ru": {
       "category": "telecom",
       "confidence": 0.99
-    },
-    "name:tulamash.ru": {
-      "category": "other",
-      "confidence": 0.82
     },
     "name:tulaobr.ru": {
       "category": "other",
@@ -11452,16 +11426,6 @@
       "confidence": 0.54,
       "review": true
     },
-    "name:wp2.sbrf-capital.ru": {
-      "category": "banks",
-      "confidence": 0.59,
-      "review": true
-    },
-    "name:wp3.sbrf-capital.ru": {
-      "category": "banks",
-      "confidence": 0.58,
-      "review": true
-    },
     "name:wsus.szd.stcnet.ru": {
       "category": "telecom",
       "confidence": 0.67
@@ -11699,10 +11663,6 @@
       "category": "other",
       "confidence": 0.5,
       "review": true
-    },
-    "name:www.op-torg.ru": {
-      "category": "other",
-      "confidence": 0.62
     },
     "name:www.pr-cbs.ru": {
       "category": "other",
