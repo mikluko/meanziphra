@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.74] - 2026-12-29
+
+### Removed
+
+- Удалены записи классификации доменов, более не наблюдаемых в логах Certificate Transparency (amur.rspp.ru, capella-invest.ru, informlaw.ru, magarach-institut.ru, xn--80aagknb0ahdagdcdmhj4d0b.xn--p1ai, z-th.ru); состав списков доменов для сертификатов не изменился.
+
 ## [0.5.73] - 2026-12-28
 
 ### Removed
@@ -989,7 +995,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Релиз публикует `anchor.crt` и `cat-<категория>.crt`, выпущенные с эфемерным ключом, с аттестацией сборки.
 - `config.example.yaml` описывает все поля конфига.
 
-[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.73...HEAD
+[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.74...HEAD
+[0.5.74]: https://github.com/mikluko/meanziphra/compare/v0.5.73...v0.5.74
 [0.5.73]: https://github.com/mikluko/meanziphra/compare/v0.5.72...v0.5.73
 [0.5.72]: https://github.com/mikluko/meanziphra/compare/v0.5.71...v0.5.72
 [0.5.71]: https://github.com/mikluko/meanziphra/compare/v0.5.70...v0.5.71
