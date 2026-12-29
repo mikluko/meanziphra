@@ -420,11 +420,6 @@
       "category": "telecom",
       "confidence": 0.99
     },
-    "name:amur.rspp.ru": {
-      "category": "transport",
-      "confidence": 0.34,
-      "review": true
-    },
     "name:amur.staging.megafon.ru": {
       "category": "telecom",
       "confidence": 0.99
@@ -1114,10 +1109,6 @@
       "category": "other",
       "confidence": 0.42,
       "review": true
-    },
-    "name:capella-invest.ru": {
-      "category": "other",
-      "confidence": 0.62
     },
     "name:cargo.megafon.ru": {
       "category": "telecom",
@@ -4348,10 +4339,6 @@
       "category": "telecom",
       "confidence": 0.99
     },
-    "name:informlaw.ru": {
-      "category": "other",
-      "confidence": 0.9
-    },
     "name:infrastructure-protection.edge.sberdevices.ru": {
       "category": "banks",
       "confidence": 0.89
@@ -5393,11 +5380,6 @@
     "name:magadan.staging.megafon.ru": {
       "category": "telecom",
       "confidence": 0.99
-    },
-    "name:magarach-institut.ru": {
-      "category": "gov",
-      "confidence": 0.55,
-      "review": true
     },
     "name:mail.79.rospotrebnadzor.ru": {
       "category": "gov",
@@ -11852,10 +11834,6 @@
       "category": "other",
       "confidence": 0.89
     },
-    "name:xn--80aagknb0ahdagdcdmhj4d0b.xn--p1ai": {
-      "category": "other",
-      "confidence": 0.86
-    },
     "name:xn--80aaiqpoxy.xn--j1aj5bb.xn--p1ai": {
       "category": "other",
       "confidence": 0.83
@@ -11964,10 +11942,6 @@
     "name:yukinoki.ru": {
       "category": "other",
       "confidence": 0.9
-    },
-    "name:z-th.ru": {
-      "category": "other",
-      "confidence": 0.86
     },
     "name:zabbix.bank.moneta.ru": {
       "category": "banks",
