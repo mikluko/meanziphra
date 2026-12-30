@@ -1,9 +1,9 @@
 {
   "logs": {
     "https://26.ctlog.digital.gov.ru/2026/": 9401,
-    "https://27.ctlog.digital.gov.ru/2027/": 18257,
+    "https://27.ctlog.digital.gov.ru/2027/": 18341,
     "https://ctlog2026.mail.ru/nca2026/": 10282,
-    "https://ctlog2027.mail.ru/nca2027/": 19204
+    "https://ctlog2027.mail.ru/nca2027/": 19295
   },
   "names": {
     "0001cmnode01.msk.mts.ru": {
@@ -1057,7 +1057,7 @@
       "not_after": "2027-10-01"
     },
     "43.rospotrebnadzor.ru": {
-      "not_after": "2027-01-25"
+      "not_after": "2027-03-29"
     },
     "4388167-securos.vs.ertelecom.ru": {
       "not_after": "2027-07-17",
@@ -2409,9 +2409,6 @@
     "adgpost.sonarplus.ru": {
       "not_after": "2027-03-13"
     },
-    "adm-dev-sso.dev.lk.astra-team.ru": {
-      "not_after": "2026-12-29"
-    },
     "adm-planning.rustest.ru": {
       "not_after": "2027-11-30",
       "org": "ФГБУ «Федеральный центр тестирования»",
@@ -2990,9 +2987,6 @@
       "org": "ООО Газпром межрегионгаз Майкоп",
       "inn": "0105030468",
       "ogrn": "1020100700938"
-    },
-    "ae-open.ris61edu.ru": {
-      "not_after": "2026-12-29"
     },
     "aef-cloud-prom.sberdevices.ru": {
       "not_after": "2027-07-30",
@@ -6979,9 +6973,6 @@
     "argocd.dev.astra-monitoring.astralinux.ru": {
       "not_after": "2027-03-01"
     },
-    "argocd.dev.lk.astra-team.ru": {
-      "not_after": "2026-12-29"
-    },
     "argocd.gigacollector.sberdevices.ru": {
       "not_after": "2027-07-14",
       "org": "ООО Салютдевайсы",
@@ -7752,12 +7743,6 @@
       "org": "Sberbank",
       "inn": "7707083893",
       "ogrn": "1027700132195"
-    },
-    "auditkso.ru": {
-      "not_after": "2026-12-29",
-      "org": "Ltd BAIR SYSTEMS COMPANY",
-      "inn": "0323405212",
-      "ogrn": "1180327007365"
     },
     "auditlogs.mwsapis.ru": {
       "not_after": "2027-10-16",
@@ -14562,6 +14547,9 @@
       "inn": "7743001840",
       "ogrn": "1027739850962"
     },
+    "camera.miranda-media.ru": {
+      "not_after": "2027-03-29"
+    },
     "camera.rt.ru": {
       "not_after": "2027-07-13",
       "org": "PJSC Rostelecom",
@@ -14603,9 +14591,6 @@
       "org": "АО НСПК",
       "inn": "7706812159",
       "ogrn": "1147746831352"
-    },
-    "candlepin.dev.lk.astra-team.ru": {
-      "not_after": "2026-12-29"
     },
     "canlb.vesta.ru": {
       "not_after": "2027-06-26",
@@ -16251,6 +16236,9 @@
     "cert.nuc-0b2207ffe41d4eb7.unforgettable-keenly.ru": {
       "not_after": "2027-03-14"
     },
+    "cert.nuc-0c313f524f604d42.unforgettable-keenly.ru": {
+      "not_after": "2027-03-29"
+    },
     "cert.nuc-0cb12bc298964df8.respite-blossom.ru": {
       "not_after": "2027-03-18"
     },
@@ -16284,6 +16272,9 @@
     "cert.nuc-11b0f353939a47ed.tougher-astonishment.ru": {
       "not_after": "2027-03-26"
     },
+    "cert.nuc-1397471513674023.respite-blossom.ru": {
+      "not_after": "2027-03-29"
+    },
     "cert.nuc-15772d7b502b44a5.unforgettable-keenly.ru": {
       "not_after": "2027-03-14"
     },
@@ -16316,6 +16307,9 @@
     },
     "cert.nuc-197bdd0562124765.tougher-astonishment.ru": {
       "not_after": "2027-02-25"
+    },
+    "cert.nuc-1997333058f146a7.genuine-productive.ru": {
+      "not_after": "2027-03-29"
     },
     "cert.nuc-1a3812df6c414935.genuine-productive.ru": {
       "not_after": "2027-03-03"
@@ -16358,6 +16352,9 @@
     },
     "cert.nuc-225f1f4cb9e141ae.unforgettable-keenly.ru": {
       "not_after": "2027-03-08"
+    },
+    "cert.nuc-2296f440fbf64d08.unforgettable-keenly.ru": {
+      "not_after": "2027-03-29"
     },
     "cert.nuc-23471bb70f994d11.tougher-astonishment.ru": {
       "not_after": "2027-03-07"
@@ -16524,20 +16521,20 @@
     "cert.nuc-3ced6121775e4497.respite-blossom.ru": {
       "not_after": "2027-02-19"
     },
-    "cert.nuc-3e84ea71617a46c9.enthusiastic-delighted.online": {
-      "not_after": "2026-12-29"
-    },
     "cert.nuc-3e8fd1777e6341e8.tougher-astonishment.ru": {
       "not_after": "2027-03-08"
+    },
+    "cert.nuc-3e8fec7157824011.unforgettable-keenly.ru": {
+      "not_after": "2027-03-29"
     },
     "cert.nuc-3f8210d7720c4986.enthusiastic-delighted.online": {
       "not_after": "2026-12-30"
     },
-    "cert.nuc-3f8313b695b147d0.marveled-astonish.online": {
-      "not_after": "2026-12-29"
-    },
     "cert.nuc-3fac8995244e4078.enthusiastic-delighted.online": {
       "not_after": "2027-01-03"
+    },
+    "cert.nuc-3fd764b4f89e4884.tougher-astonishment.ru": {
+      "not_after": "2027-03-29"
     },
     "cert.nuc-4051834a495e4d30.unforgettable-keenly.ru": {
       "not_after": "2027-03-20"
@@ -16821,6 +16818,9 @@
     "cert.nuc-6b8a889f1477449e.unforgettable-keenly.ru": {
       "not_after": "2027-03-11"
     },
+    "cert.nuc-6b98097932c549ee.respite-blossom.ru": {
+      "not_after": "2027-03-29"
+    },
     "cert.nuc-6bb81c38b67c4f25.genuine-productive.ru": {
       "not_after": "2027-03-14"
     },
@@ -16874,9 +16874,6 @@
     },
     "cert.nuc-762d32c0922e4d8b.tougher-astonishment.ru": {
       "not_after": "2027-03-03"
-    },
-    "cert.nuc-76c2b48f339e4f76.marveled-astonish.online": {
-      "not_after": "2026-12-29"
     },
     "cert.nuc-7722e15ac1d8457e.respite-blossom.ru": {
       "not_after": "2027-03-10"
@@ -16937,9 +16934,6 @@
     },
     "cert.nuc-7ff375cc7a564045.respite-blossom.ru": {
       "not_after": "2027-03-07"
-    },
-    "cert.nuc-80d02cc510d6449e.enthusiastic-delighted.online": {
-      "not_after": "2026-12-29"
     },
     "cert.nuc-80f9bdc7f1fd424c.respite-blossom.ru": {
       "not_after": "2027-03-03"
@@ -17076,6 +17070,9 @@
     "cert.nuc-97331ffc47774ffd.genuine-productive.ru": {
       "not_after": "2027-02-24"
     },
+    "cert.nuc-9828af7484b64813.tougher-astonishment.ru": {
+      "not_after": "2027-03-29"
+    },
     "cert.nuc-984b91924fc74b5d.tougher-astonishment.ru": {
       "not_after": "2027-03-24"
     },
@@ -17087,6 +17084,9 @@
     },
     "cert.nuc-998f379dd35d44d2.respite-blossom.ru": {
       "not_after": "2027-03-10"
+    },
+    "cert.nuc-9a4f6be68d814fb6.tougher-astonishment.ru": {
+      "not_after": "2027-03-30"
     },
     "cert.nuc-9ab2f72f29514af7.tougher-astonishment.ru": {
       "not_after": "2027-02-17"
@@ -17240,6 +17240,9 @@
     },
     "cert.nuc-af0295d5438749a0.genuine-productive.ru": {
       "not_after": "2027-03-08"
+    },
+    "cert.nuc-af82be93595d48a7.unforgettable-keenly.ru": {
+      "not_after": "2027-03-29"
     },
     "cert.nuc-af8e680e65df4f5a.unforgettable-keenly.ru": {
       "not_after": "2027-03-08"
@@ -17439,6 +17442,9 @@
     "cert.nuc-cd260caeabc442f7.genuine-productive.ru": {
       "not_after": "2027-02-24"
     },
+    "cert.nuc-cd27e8f945c7433a.tougher-astonishment.ru": {
+      "not_after": "2027-03-29"
+    },
     "cert.nuc-cdfefee615a348cf.genuine-productive.ru": {
       "not_after": "2027-02-25"
     },
@@ -17496,6 +17502,9 @@
     "cert.nuc-d4df0acc02714dae.genuine-productive.ru": {
       "not_after": "2027-02-25"
     },
+    "cert.nuc-d4df83525aef498b.unforgettable-keenly.ru": {
+      "not_after": "2027-03-29"
+    },
     "cert.nuc-d52ff73bf1454a72.unforgettable-keenly.ru": {
       "not_after": "2027-03-03"
     },
@@ -17507,9 +17516,6 @@
     },
     "cert.nuc-d67722bf85384ab8.tougher-astonishment.ru": {
       "not_after": "2027-03-07"
-    },
-    "cert.nuc-d790073ebece45ab.marveled-astonish.online": {
-      "not_after": "2026-12-29"
     },
     "cert.nuc-d7adbe0aa7694af1.tougher-astonishment.ru": {
       "not_after": "2027-03-17"
@@ -17556,9 +17562,6 @@
     "cert.nuc-daf1ca35ac794b61.genuine-productive.ru": {
       "not_after": "2027-02-22"
     },
-    "cert.nuc-dba070c74e90461c.enthusiastic-delighted.online": {
-      "not_after": "2026-12-29"
-    },
     "cert.nuc-dc362a8965ac4f31.tougher-astonishment.ru": {
       "not_after": "2027-03-22"
     },
@@ -17594,6 +17597,9 @@
     },
     "cert.nuc-e457c2ffbf3546f3.tougher-astonishment.ru": {
       "not_after": "2027-03-06"
+    },
+    "cert.nuc-e488771c967a43eb.tougher-astonishment.ru": {
+      "not_after": "2027-03-30"
     },
     "cert.nuc-e4aced2daa8944ef.tougher-astonishment.ru": {
       "not_after": "2027-02-17"
@@ -23740,9 +23746,6 @@
       "inn": "7802754982",
       "ogrn": "1117847260794"
     },
-    "dev-sso.dev.lk.astra-team.ru": {
-      "not_after": "2026-12-29"
-    },
     "dev-stroyka.ru": {
       "not_after": "2027-09-11",
       "org": "ООО СБД",
@@ -28490,9 +28493,6 @@
       "inn": "2129017646",
       "ogrn": "1022101269123"
     },
-    "elasticsearch.dev.lk.astra-team.ru": {
-      "not_after": "2026-12-29"
-    },
     "elearning.storage.bcs.ru": {
       "not_after": "2027-09-28",
       "org": "BrokerCreditService Ltd",
@@ -29299,9 +29299,6 @@
       "org": "ООО \"АЛЬЯНС ПРО\"",
       "inn": "5904370910",
       "ogrn": "1195958005847"
-    },
-    "epmm.midep.ru": {
-      "not_after": "2026-12-29"
     },
     "eportal.magnit.ru": {
       "not_after": "2027-06-26",
@@ -30900,6 +30897,9 @@
       "org": "TBank",
       "inn": "7710140679",
       "ogrn": "1027739642281"
+    },
+    "fallback.t-dr.ru": {
+      "not_after": "2027-03-29"
     },
     "fallback01.nspk.ru": {
       "not_after": "2027-06-12",
@@ -35085,9 +35085,6 @@
     "gsk132.ru": {
       "not_after": "2027-02-16"
     },
-    "gslb.mos.ru": {
-      "not_after": "2026-12-29"
-    },
     "gsmk.ru": {
       "not_after": "2027-10-22",
       "org": "Акционерное общество «Городская страховая медицинская компания»",
@@ -35245,9 +35242,6 @@
       "org": "Sberbank",
       "inn": "7707083893",
       "ogrn": "1027700132195"
-    },
-    "gubadm.ru": {
-      "not_after": "2026-12-29"
     },
     "gubernator.stavkray.ru": {
       "not_after": "2027-02-26",
@@ -38588,12 +38582,6 @@
       "org": "ООО \"НЬЮТОН ИНВЕСТИЦИИ\"",
       "inn": "7733295710",
       "ogrn": "1167746745539"
-    },
-    "idp.podeli.alfagen.alfabank.ru": {
-      "not_after": "2026-12-29",
-      "org": "alfabank",
-      "inn": "7728168971",
-      "ogrn": "1027700067328"
     },
     "idp.sinara.ru": {
       "not_after": "2027-12-15",
@@ -42739,10 +42727,10 @@
       "ogrn": "1137746111689"
     },
     "kassa.moneta.ru": {
-      "not_after": "2027-01-28"
+      "not_after": "2027-03-29"
     },
     "kassa.payanyway.ru": {
-      "not_after": "2027-01-28"
+      "not_after": "2027-03-29"
     },
     "kassa.rambler.ru": {
       "not_after": "2027-07-14",
@@ -43389,9 +43377,6 @@
       "inn": "7702770003",
       "ogrn": "1117746689840"
     },
-    "kibana.dev.lk.astra-team.ru": {
-      "not_after": "2026-12-29"
-    },
     "kibana.spasibobonus.ru": {
       "not_after": "2027-04-15",
       "org": "JSC Centre of Loyalty Programs",
@@ -43696,7 +43681,7 @@
       "not_after": "2027-03-03"
     },
     "klg.staging.megafon.ru": {
-      "not_after": "2027-02-02"
+      "not_after": "2027-03-29"
     },
     "klin.dev.home.megafon.ru": {
       "not_after": "2027-01-06"
@@ -44398,7 +44383,7 @@
       "not_after": "2027-03-27"
     },
     "ks.staging.megafon.ru": {
-      "not_after": "2027-02-02"
+      "not_after": "2027-03-29"
     },
     "ksdfo.rspp.ru": {
       "not_after": "2027-01-11"
@@ -44733,9 +44718,6 @@
       "inn": "4200000615",
       "ogrn": "1024200693868"
     },
-    "kuzgosweb.kemobl.ru": {
-      "not_after": "2026-12-29"
-    },
     "kuzhener.ru": {
       "not_after": "2027-02-27",
       "org": "Администрация Куженерского муниципального района",
@@ -44800,7 +44782,7 @@
       "ogrn": "1027739555282"
     },
     "kvk-tcs-cl01.megafon.ru": {
-      "not_after": "2027-02-02"
+      "not_after": "2027-03-29"
     },
     "kvn.gus.elcom.ru": {
       "not_after": "2027-03-15"
@@ -44900,9 +44882,6 @@
       "org": "Mobile TeleSystems Public Joint Stock Company",
       "inn": "7740000076",
       "ogrn": "1027700149124"
-    },
-    "l4portal-preprod.nestlesoft.net": {
-      "not_after": "2026-12-29"
     },
     "lab-company.ru": {
       "not_after": "2027-09-10",
@@ -51040,7 +51019,7 @@
       "not_after": "2027-03-13"
     },
     "mariel.staging.megafon.ru": {
-      "not_after": "2027-02-02"
+      "not_after": "2027-03-29"
     },
     "marina-shop.ru": {
       "not_after": "2027-02-19",
@@ -51352,7 +51331,7 @@
       "not_after": "2027-03-03"
     },
     "max.message-relay.ru": {
-      "not_after": "2027-01-04"
+      "not_after": "2027-03-30"
     },
     "max.parus.su": {
       "not_after": "2027-10-07",
@@ -51784,7 +51763,7 @@
       "ogrn": "1026605766560"
     },
     "mda.uralsib.ru": {
-      "not_after": "2027-01-03"
+      "not_after": "2027-03-29"
     },
     "mdb-testing.one-infra.ru": {
       "not_after": "2027-06-26",
@@ -51862,7 +51841,7 @@
       "ogrn": "1177746542247"
     },
     "mdm-dev.megafon.ru": {
-      "not_after": "2027-02-20"
+      "not_after": "2027-03-29"
     },
     "mdm-s.bki-okb.ru": {
       "not_after": "2027-11-16",
@@ -51952,7 +51931,7 @@
       "ogrn": "1022301598549"
     },
     "mds.uralsib.ru": {
-      "not_after": "2027-01-03"
+      "not_after": "2027-03-29"
     },
     "me.ba.ru.net": {
       "not_after": "2027-01-11"
@@ -57037,12 +57016,6 @@
       "inn": "1901017682",
       "ogrn": "1021900521246"
     },
-    "mz26.ru": {
-      "not_after": "2026-12-29",
-      "org": "Министерство здравоохранения Ставропольского края",
-      "inn": "2633005994",
-      "ogrn": "1022601995712"
-    },
     "mziork.ru": {
       "not_after": "2027-08-25",
       "org": "Министерство по Земельным и Имущественным Отношениям",
@@ -57234,9 +57207,6 @@
       "org": "ФГУП НАМИ",
       "inn": "7711000924",
       "ogrn": "1027739228406"
-    },
-    "narkolog-help-24.ru": {
-      "not_after": "2026-12-29"
     },
     "narnis.ru": {
       "not_after": "2027-06-19",
@@ -59317,6 +59287,9 @@
     "nuc-0e4fcc715b4247ef.exult-unparalleled.ru": {
       "not_after": "2027-03-19"
     },
+    "nuc-0e6cac88884f4fa1.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-29"
+    },
     "nuc-0e8ba04876344bcc.prodigiously-outstrip.ru": {
       "not_after": "2027-03-21"
     },
@@ -59331,6 +59304,9 @@
     },
     "nuc-0ef6770179874e2f.exult-unparalleled.ru": {
       "not_after": "2027-02-24"
+    },
+    "nuc-0f8b2337afc14f65.exult-unparalleled.ru": {
+      "not_after": "2027-03-29"
     },
     "nuc-0fa94cb9e2fa4b87.profusion-nonviolence.ru": {
       "not_after": "2027-03-22"
@@ -59455,6 +59431,9 @@
     "nuc-1b30fcc2af404997.prodigiously-outstrip.ru": {
       "not_after": "2027-03-16"
     },
+    "nuc-1b5ce804bcf24a17.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-29"
+    },
     "nuc-1bdf0440664f4532.exult-unparalleled.ru": {
       "not_after": "2027-03-21"
     },
@@ -59529,6 +59508,9 @@
     },
     "nuc-228fe186e1ee4724.profusion-nonviolence.ru": {
       "not_after": "2027-02-22"
+    },
+    "nuc-22acfaae5ec24f3b.finest-recommendation.ru": {
+      "not_after": "2027-03-30"
     },
     "nuc-22fd0cb353274b7e.profusion-nonviolence.ru": {
       "not_after": "2027-02-23"
@@ -59746,6 +59728,9 @@
     "nuc-32b744d9db6e4375.exult-unparalleled.ru": {
       "not_after": "2027-02-20"
     },
+    "nuc-32df0a7788ff40fe.finest-recommendation.ru": {
+      "not_after": "2027-03-29"
+    },
     "nuc-331c2d6102bc4436.exult-unparalleled.ru": {
       "not_after": "2027-02-17"
     },
@@ -59829,6 +59814,9 @@
     },
     "nuc-3d18fdcdacb54ebd.profusion-nonviolence.ru": {
       "not_after": "2027-02-17"
+    },
+    "nuc-3d2fbd1c34184de1.profusion-nonviolence.ru": {
+      "not_after": "2027-03-29"
     },
     "nuc-3d7f4daa35934477.finest-recommendation.ru": {
       "not_after": "2027-03-02"
@@ -59952,6 +59940,9 @@
     },
     "nuc-49757686572c4c34.finest-recommendation.ru": {
       "not_after": "2027-03-03"
+    },
+    "nuc-49800c76f54445e3.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-30"
     },
     "nuc-49a3afa07fa44c4b.prodigiously-outstrip.ru": {
       "not_after": "2027-03-10"
@@ -60100,6 +60091,9 @@
     "nuc-57591a3ead304f81.prodigiously-outstrip.ru": {
       "not_after": "2027-02-23"
     },
+    "nuc-5861b524b9844104.exult-unparalleled.ru": {
+      "not_after": "2027-03-29"
+    },
     "nuc-592f95e3d68c4e68.exult-unparalleled.ru": {
       "not_after": "2027-03-22"
     },
@@ -60126,6 +60120,9 @@
     },
     "nuc-5a5b08cb516e453a.prodigiously-outstrip.ru": {
       "not_after": "2027-02-26"
+    },
+    "nuc-5a7df75e53a6482e.profusion-nonviolence.ru": {
+      "not_after": "2027-03-29"
     },
     "nuc-5aa10135bfdc4b43.finest-recommendation.ru": {
       "not_after": "2027-03-05"
@@ -60174,9 +60171,6 @@
     },
     "nuc-5ec76a8df7584dba.prodigiously-outstrip.ru": {
       "not_after": "2027-02-23"
-    },
-    "nuc-5ec83058f1d943b1.glee-embolden.online": {
-      "not_after": "2026-12-29"
     },
     "nuc-5ed19597068e4b2d.prodigiously-outstrip.ru": {
       "not_after": "2027-03-10"
@@ -60337,6 +60331,9 @@
     "nuc-6d6ed7ab930245e4.profusion-nonviolence.ru": {
       "not_after": "2027-03-22"
     },
+    "nuc-6d8e014a893548d2.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-29"
+    },
     "nuc-6dafd0f163be45e3.prodigiously-outstrip.ru": {
       "not_after": "2027-03-24"
     },
@@ -60360,6 +60357,9 @@
     },
     "nuc-6f23684210aa4469.prodigiously-outstrip.ru": {
       "not_after": "2027-02-27"
+    },
+    "nuc-6fa3700e945848ea.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-29"
     },
     "nuc-6fc2912a6d7649ed.profusion-nonviolence.ru": {
       "not_after": "2027-03-13"
@@ -60385,6 +60385,9 @@
     "nuc-710463a6c1f145ca.profusion-nonviolence.ru": {
       "not_after": "2027-03-15"
     },
+    "nuc-711466e1cdee4412.finest-recommendation.ru": {
+      "not_after": "2027-03-29"
+    },
     "nuc-71a5aa41586e469e.profusion-nonviolence.ru": {
       "not_after": "2027-03-12"
     },
@@ -60397,8 +60400,8 @@
     "nuc-721988a46c354ba3.profusion-nonviolence.ru": {
       "not_after": "2027-03-20"
     },
-    "nuc-7283b3c5bfc24155.glee-embolden.online": {
-      "not_after": "2026-12-29"
+    "nuc-7259dca6fa6141ba.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-29"
     },
     "nuc-72cb605163df488e.finest-recommendation.ru": {
       "not_after": "2027-03-13"
@@ -60420,6 +60423,9 @@
     },
     "nuc-76274d6dc6b94ca8.exult-unparalleled.ru": {
       "not_after": "2027-03-19"
+    },
+    "nuc-7666615374fe43fe.finest-recommendation.ru": {
+      "not_after": "2027-03-29"
     },
     "nuc-76b5cde7a31b4668.exult-unparalleled.ru": {
       "not_after": "2027-03-25"
@@ -60601,6 +60607,9 @@
     "nuc-88ba9374a78549d5.prodigiously-outstrip.ru": {
       "not_after": "2027-03-14"
     },
+    "nuc-88e05b4a44644cea.exult-unparalleled.ru": {
+      "not_after": "2027-03-29"
+    },
     "nuc-893a4ff152c848e3.prodigiously-outstrip.ru": {
       "not_after": "2027-03-18"
     },
@@ -60781,6 +60790,9 @@
     "nuc-9ca57e9f8c9e4541.profusion-nonviolence.ru": {
       "not_after": "2027-03-21"
     },
+    "nuc-9cee8f73f459430a.exult-unparalleled.ru": {
+      "not_after": "2027-03-29"
+    },
     "nuc-9ea0e0cdacdd450d.prodigiously-outstrip.ru": {
       "not_after": "2027-03-24"
     },
@@ -60813,9 +60825,6 @@
     },
     "nuc-a001b93bf6fc4459.prodigiously-outstrip.ru": {
       "not_after": "2027-03-07"
-    },
-    "nuc-a00c56af7c5a499e.glee-embolden.online": {
-      "not_after": "2026-12-29"
     },
     "nuc-a034783bb9bf47df.prodigiously-outstrip.ru": {
       "not_after": "2027-02-27"
@@ -60859,6 +60868,9 @@
     "nuc-a17f7d733c844a90.exult-unparalleled.ru": {
       "not_after": "2027-03-28"
     },
+    "nuc-a1b96c2c66c0401e.profusion-nonviolence.ru": {
+      "not_after": "2027-03-29"
+    },
     "nuc-a2c1ba5bcad44af1.exult-unparalleled.ru": {
       "not_after": "2027-03-16"
     },
@@ -60900,6 +60912,9 @@
     },
     "nuc-a7e8d2e8ea6b47be.exult-unparalleled.ru": {
       "not_after": "2027-02-19"
+    },
+    "nuc-a82a6766edc64db1.finest-recommendation.ru": {
+      "not_after": "2027-03-29"
     },
     "nuc-a999069e6efc48ab.prodigiously-outstrip.ru": {
       "not_after": "2027-02-18"
@@ -61084,6 +61099,9 @@
     "nuc-b9e90d5af3e24d70.profusion-nonviolence.ru": {
       "not_after": "2027-03-17"
     },
+    "nuc-b9f88a60043d413b.profusion-nonviolence.ru": {
+      "not_after": "2027-03-29"
+    },
     "nuc-ba0145917ad843a9.exult-unparalleled.ru": {
       "not_after": "2027-03-15"
     },
@@ -61105,6 +61123,9 @@
     "nuc-bae5f978af8f4e9b.prodigiously-outstrip.ru": {
       "not_after": "2027-03-10"
     },
+    "nuc-bb47a74eecc94d2f.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-29"
+    },
     "nuc-bb673fd9e0484ae8.finest-recommendation.ru": {
       "not_after": "2027-03-14"
     },
@@ -61113,6 +61134,9 @@
     },
     "nuc-bc17bbf2e93c462c.exult-unparalleled.ru": {
       "not_after": "2027-03-15"
+    },
+    "nuc-bc2e432e337a4f5e.exult-unparalleled.ru": {
+      "not_after": "2027-03-29"
     },
     "nuc-bc8b3368a5b2470f.profusion-nonviolence.ru": {
       "not_after": "2027-02-22"
@@ -61255,6 +61279,9 @@
     "nuc-c74bf770c0e24022.exult-unparalleled.ru": {
       "not_after": "2027-03-19"
     },
+    "nuc-c79d6dd7e1a34ed7.exult-unparalleled.ru": {
+      "not_after": "2027-03-29"
+    },
     "nuc-c7b9b73d3f6541c2.profusion-nonviolence.ru": {
       "not_after": "2027-03-15"
     },
@@ -61357,11 +61384,17 @@
     "nuc-d1731bd3bbb542bb.profusion-nonviolence.ru": {
       "not_after": "2027-03-08"
     },
+    "nuc-d17a16d71ff949ac.profusion-nonviolence.ru": {
+      "not_after": "2027-03-29"
+    },
     "nuc-d1fbced5d1c7448a.profusion-nonviolence.ru": {
       "not_after": "2027-03-12"
     },
     "nuc-d1ff924c7b2844c8.profusion-nonviolence.ru": {
       "not_after": "2027-02-16"
+    },
+    "nuc-d2021f7a2de14214.finest-recommendation.ru": {
+      "not_after": "2027-03-29"
     },
     "nuc-d221c48905fc46f2.profusion-nonviolence.ru": {
       "not_after": "2027-02-17"
@@ -61405,6 +61438,9 @@
     "nuc-d6b8e5e781524eb5.profusion-nonviolence.ru": {
       "not_after": "2027-03-07"
     },
+    "nuc-d6cc1da5d5f744db.exult-unparalleled.ru": {
+      "not_after": "2027-03-29"
+    },
     "nuc-d7896b06946a40f2.profusion-nonviolence.ru": {
       "not_after": "2027-02-20"
     },
@@ -61440,6 +61476,9 @@
     },
     "nuc-db12fb88d11548bf.exult-unparalleled.ru": {
       "not_after": "2027-03-09"
+    },
+    "nuc-db617788846e45ce.profusion-nonviolence.ru": {
+      "not_after": "2027-03-29"
     },
     "nuc-db658a229e3247bc.finest-recommendation.ru": {
       "not_after": "2027-03-22"
@@ -61521,6 +61560,9 @@
     },
     "nuc-e1839dfc7a344725.exult-unparalleled.ru": {
       "not_after": "2027-03-14"
+    },
+    "nuc-e1bda2b5d0244cc8.prodigiously-outstrip.ru": {
+      "not_after": "2027-03-29"
     },
     "nuc-e1dc772853414b99.finest-recommendation.ru": {
       "not_after": "2027-02-25"
@@ -61648,6 +61690,9 @@
     "nuc-efc67af2927f44bf.finest-recommendation.ru": {
       "not_after": "2027-03-08"
     },
+    "nuc-efd63d10c4354d54.profusion-nonviolence.ru": {
+      "not_after": "2027-03-29"
+    },
     "nuc-f005c31eb05b4376.profusion-nonviolence.ru": {
       "not_after": "2027-03-04"
     },
@@ -61686,6 +61731,9 @@
     },
     "nuc-f50ba17d74ef4c2c.prodigiously-outstrip.ru": {
       "not_after": "2027-03-11"
+    },
+    "nuc-f5653c15dd9c47fa.finest-recommendation.ru": {
+      "not_after": "2027-03-29"
     },
     "nuc-f5836ec64c754ace.profusion-nonviolence.ru": {
       "not_after": "2027-03-25"
@@ -68809,12 +68857,6 @@
       "inn": "9715260691",
       "ogrn": "1167746512856"
     },
-    "podeli.alfagen.alfabank.ru": {
-      "not_after": "2026-12-29",
-      "org": "alfabank",
-      "inn": "7728168971",
-      "ogrn": "1027700067328"
-    },
     "podorozhnik.spb.ru": {
       "not_after": "2027-05-22",
       "org": "СПб ГКУ Организатор Перевозок",
@@ -71570,7 +71612,7 @@
       "not_after": "2027-03-19"
     },
     "pskov.staging.megafon.ru": {
-      "not_after": "2027-02-02"
+      "not_after": "2027-03-29"
     },
     "pskovadmin.ru": {
       "not_after": "2027-01-20",
@@ -73898,7 +73940,7 @@
       "ogrn": "1237700174821"
     },
     "ras10.sberdevices.ru": {
-      "not_after": "2027-01-13"
+      "not_after": "2027-03-29"
     },
     "rasp.bukep.ru": {
       "not_after": "2027-07-20",
@@ -81062,9 +81104,6 @@
     "sentry.avangard.ru": {
       "not_after": "2027-01-28"
     },
-    "sentry.midep.ru": {
-      "not_after": "2026-12-29"
-    },
     "sentry.mws.ru": {
       "not_after": "2027-10-28",
       "org": "Mobile TeleSystems Public Joint Stock Company",
@@ -81438,7 +81477,7 @@
       "not_after": "2027-03-19"
     },
     "sfb-vlgweb02.megafon.ru": {
-      "not_after": "2027-02-02"
+      "not_after": "2027-03-29"
     },
     "sfb-web.megafon.ru": {
       "not_after": "2027-03-03"
@@ -83154,7 +83193,7 @@
       "not_after": "2027-03-05"
     },
     "sml.staging.megafon.ru": {
-      "not_after": "2027-02-20"
+      "not_after": "2027-03-29"
     },
     "smmb-toggles01.vtb.ru": {
       "not_after": "2027-02-13",
@@ -87207,10 +87246,10 @@
       "ogrn": "1027739210630"
     },
     "static-admin.giga-agent.ru": {
-      "not_after": "2027-01-26"
+      "not_after": "2027-03-30"
     },
     "static-admin.gigaagent.ru": {
-      "not_after": "2027-01-26"
+      "not_after": "2027-03-30"
     },
     "static-assistant.sberbankins.ru": {
       "not_after": "2027-10-29",
@@ -90345,7 +90384,7 @@
       "ogrn": "1028600584540"
     },
     "tegu.kontakt-saratov.ru": {
-      "not_after": "2027-01-06"
+      "not_after": "2027-03-29"
     },
     "tehnologiidobra.ru": {
       "not_after": "2027-06-16",
@@ -90652,9 +90691,6 @@
     },
     "test-5.dev.lk.astra-team.ru": {
       "not_after": "2027-02-21"
-    },
-    "test-6.dev.lk.astra-team.ru": {
-      "not_after": "2026-12-29"
     },
     "test-account.megafon.ru": {
       "not_after": "2027-03-09"
@@ -92603,7 +92639,7 @@
       "not_after": "2027-03-19"
     },
     "tom.staging.megafon.ru": {
-      "not_after": "2027-02-02"
+      "not_after": "2027-03-29"
     },
     "tomail.ru": {
       "not_after": "2027-08-04",
@@ -93786,6 +93822,9 @@
     },
     "tvrpost.sonarplus.ru": {
       "not_after": "2027-03-13"
+    },
+    "tvzvezda.ru": {
+      "not_after": "2027-03-29"
     },
     "tw.creditural.ru": {
       "not_after": "2027-06-23",
@@ -95391,9 +95430,6 @@
       "org": "АО \"Платформа А\"",
       "inn": "5256197404",
       "ogrn": "1215200027899"
-    },
-    "validator.dev.lk.astra-team.ru": {
-      "not_after": "2026-12-29"
     },
     "values-book.omk.ru": {
       "not_after": "2027-07-29",
@@ -101453,7 +101489,7 @@
       "ogrn": "1026600000460"
     },
     "www.43.rospotrebnadzor.ru": {
-      "not_after": "2027-01-25"
+      "not_after": "2027-03-29"
     },
     "www.45.rospotrebnadzor.ru": {
       "not_after": "2027-09-08",
@@ -108232,12 +108268,6 @@
       "inn": "6608003052",
       "ogrn": "1026600000460"
     },
-    "www.mz26.ru": {
-      "not_after": "2026-12-29",
-      "org": "Министерство здравоохранения Ставропольского края",
-      "inn": "2633005994",
-      "ogrn": "1022601995712"
-    },
     "www.mziork.ru": {
       "not_after": "2027-08-25",
       "org": "Министерство по Земельным и Имущественным Отношениям",
@@ -114090,9 +114120,6 @@
       "org": "Минобороны России",
       "inn": "7704252261",
       "ogrn": "1037700255284"
-    },
-    "xn----8sbmmlgncfbgqis7m.xn--p1ai": {
-      "not_after": "2026-12-29"
     },
     "xn----8sbmnfeuhiwe3n.xn--p1ai": {
       "not_after": "2027-06-16",
