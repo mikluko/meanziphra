@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.75] - 2026-12-30
+
+### Removed
+
+- Удалены записи классификации доменов и организаций, более не наблюдаемых в логах Certificate Transparency (adm-dev-sso.dev.lk.astra-team.ru, ae-open.ris61edu.ru, argocd.dev.lk.astra-team.ru, candlepin.dev.lk.astra-team.ru, dev-sso.dev.lk.astra-team.ru, elasticsearch.dev.lk.astra-team.ru, epmm.midep.ru, gslb.mos.ru, gubadm.ru, kibana.dev.lk.astra-team.ru, kuzgosweb.kemobl.ru, narkolog-help-24.ru, sentry.midep.ru, test-6.dev.lk.astra-team.ru, validator.dev.lk.astra-team.ru, xn----8sbmmlgncfbgqis7m.xn--p1ai, а также организации «Министерство здравоохранения Ставропольского края» и «Ltd BAIR SYSTEMS COMPANY»); состав списков доменов для сертификатов не изменился.
+
 ## [0.5.74] - 2026-12-29
 
 ### Removed
@@ -995,7 +1001,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Релиз публикует `anchor.crt` и `cat-<категория>.crt`, выпущенные с эфемерным ключом, с аттестацией сборки.
 - `config.example.yaml` описывает все поля конфига.
 
-[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.74...HEAD
+[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.75...HEAD
+[0.5.75]: https://github.com/mikluko/meanziphra/compare/v0.5.74...v0.5.75
 [0.5.74]: https://github.com/mikluko/meanziphra/compare/v0.5.73...v0.5.74
 [0.5.73]: https://github.com/mikluko/meanziphra/compare/v0.5.72...v0.5.73
 [0.5.72]: https://github.com/mikluko/meanziphra/compare/v0.5.71...v0.5.72
