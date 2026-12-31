@@ -188,10 +188,6 @@
       "confidence": 0.54,
       "review": true
     },
-    "name:adc.sberleasing.ru": {
-      "category": "banks",
-      "confidence": 0.94
-    },
     "name:addy.su": {
       "category": "other",
       "confidence": 0.77
@@ -8816,11 +8812,6 @@
       "category": "other",
       "confidence": 0.79
     },
-    "name:primary-data.devos.astralinux.ru": {
-      "category": "internet",
-      "confidence": 0.46,
-      "review": true
-    },
     "name:primersvedosa.ru": {
       "category": "other",
       "confidence": 0.87
@@ -9190,11 +9181,6 @@
     "name:redmax.ru": {
       "category": "marketplaces",
       "confidence": 0.49,
-      "review": true
-    },
-    "name:register.rspp.ru": {
-      "category": "other",
-      "confidence": 0.44,
       "review": true
     },
     "name:registry.astra-monitoring.astralinux.ru": {
