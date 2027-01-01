@@ -3292,11 +3292,6 @@
       "category": "telecom",
       "confidence": 0.97
     },
-    "name:eao.rspp.ru": {
-      "category": "other",
-      "confidence": 0.55,
-      "review": true
-    },
     "name:eao.staging.megafon.ru": {
       "category": "telecom",
       "confidence": 0.96
@@ -4983,11 +4978,6 @@
       "confidence": 0.47,
       "review": true
     },
-    "name:kuban.rspp.ru": {
-      "category": "other",
-      "confidence": 0.27,
-      "review": true
-    },
     "name:kubzan.ru": {
       "category": "other",
       "confidence": 0.84
@@ -5076,11 +5066,6 @@
     "name:lemondate.ru": {
       "category": "other",
       "confidence": 0.84
-    },
-    "name:len.rspp.ru": {
-      "category": "other",
-      "confidence": 0.31,
-      "review": true
     },
     "name:levashov-studio.ru": {
       "category": "other",
@@ -8271,11 +8256,6 @@
       "category": "telecom",
       "confidence": 1
     },
-    "name:omsk.rspp.ru": {
-      "category": "other",
-      "confidence": 0.15,
-      "review": true
-    },
     "name:omsk.staging.megafon.ru": {
       "category": "telecom",
       "confidence": 0.99
@@ -9890,11 +9870,6 @@
       "confidence": 0.59,
       "review": true
     },
-    "name:sospp.rspp.ru": {
-      "category": "other",
-      "confidence": 0.29,
-      "review": true
-    },
     "name:sovetsky.dev.home.megafon.ru": {
       "category": "telecom",
       "confidence": 0.97
@@ -9973,11 +9948,6 @@
     "name:sredi-cvetov.ru": {
       "category": "other",
       "confidence": 0.81
-    },
-    "name:srro.rspp.ru": {
-      "category": "other",
-      "confidence": 0.3,
-      "review": true
     },
     "name:srv01.msk.inforion.ru": {
       "category": "other",
@@ -10328,11 +10298,6 @@
     "name:tablet.indaspace.alfastrah.ru": {
       "category": "banks",
       "confidence": 0.75
-    },
-    "name:tambov.rspp.ru": {
-      "category": "other",
-      "confidence": 0.44,
-      "review": true
     },
     "name:target.test-middle.megafon.ru": {
       "category": "telecom",
