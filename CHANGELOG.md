@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.77] - 2027-01-01
+
+### Removed
+
+- Удалены записи классификации доменов, более не наблюдаемых в логах Certificate Transparency (eao.rspp.ru, kuban.rspp.ru, len.rspp.ru, omsk.rspp.ru, sospp.rspp.ru, srro.rspp.ru, tambov.rspp.ru); состав списков доменов для сертификатов не изменился.
+
 ## [0.5.76] - 2026-12-31
 
 ### Removed
@@ -1007,7 +1013,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Релиз публикует `anchor.crt` и `cat-<категория>.crt`, выпущенные с эфемерным ключом, с аттестацией сборки.
 - `config.example.yaml` описывает все поля конфига.
 
-[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.76...HEAD
+[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.77...HEAD
+[0.5.77]: https://github.com/mikluko/meanziphra/compare/v0.5.76...v0.5.77
 [0.5.76]: https://github.com/mikluko/meanziphra/compare/v0.5.75...v0.5.76
 [0.5.75]: https://github.com/mikluko/meanziphra/compare/v0.5.74...v0.5.75
 [0.5.74]: https://github.com/mikluko/meanziphra/compare/v0.5.73...v0.5.74
