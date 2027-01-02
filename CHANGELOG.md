@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.78] - 2027-01-02
+
+### Added
+
+- Добавлены записи классификации доменов, наблюдаемых в логах Certificate Transparency (armx.app, armx.dev, cert.nuc-0e4fc12978b54179.respite-blossom.ru, cert.nuc-32fba045eb284839.tougher-astonishment.ru, cert.nuc-357ec64d16a946cf.tougher-astonishment.ru, cert.nuc-5361f2b301144687.tougher-astonishment.ru, cert.nuc-58cf7237140643c5.unforgettable-keenly.ru, cert.nuc-5e3a683d648c4c8d.genuine-productive.ru, cert.nuc-8d0fdda522a14583.tougher-astonishment.ru, cert.nuc-afa7f60024404668.respite-blossom.ru, cert.nuc-b806c37ba1ba462e.unforgettable-keenly.ru, cert.nuc-b851397be07d4671.genuine-productive.ru, cert.nuc-b9ca5448bafc4b7a.unforgettable-keenly.ru, cert.nuc-bff38717f6304376.genuine-productive.ru, cert.nuc-cd0ac3547ca448cc.tougher-astonishment.ru, cert.nuc-ceb8f75f651e4419.genuine-productive.ru, cert.nuc-cf4b15f302fc44ef.unforgettable-keenly.ru, cert.nuc-d1d554b843e1412f.unforgettable-keenly.ru, nuc-0330b41456a443c0.profusion-nonviolence.ru, nuc-0e9ccb8241904c94.profusion-nonviolence.ru, nuc-0ed43ec921ce4c1f.profusion-nonviolence.ru, nuc-174682ecef8a4138.finest-recommendation.ru, nuc-18337f18eac448a1.prodigiously-outstrip.ru, nuc-318f25de512f4e86.prodigiously-outstrip.ru, nuc-3428d26215fb4d8f.profusion-nonviolence.ru, nuc-35d3da5da648441f.finest-recommendation.ru, nuc-3a6e3e3c4c104c07.finest-recommendation.ru, nuc-52a3399e8faa4693.profusion-nonviolence.ru, nuc-604a0a88770644c1.prodigiously-outstrip.ru, nuc-65f034fe758c49b8.exult-unparalleled.ru, nuc-8fbd087b581d43b3.exult-unparalleled.ru, nuc-9a1437f4ec214923.exult-unparalleled.ru, nuc-a0c652777253473b.prodigiously-outstrip.ru, nuc-bab2ab1dbc8c49fc.exult-unparalleled.ru, nuc-c05879b3537847df.finest-recommendation.ru, nuc-ce406cd1c4624512.finest-recommendation.ru, nuc-d71a3e29155e4f35.exult-unparalleled.ru, nuc-d9494980313443b8.prodigiously-outstrip.ru, nuc-e6bf07c134924ca7.prodigiously-outstrip.ru, nuc-e780a41512d44c51.exult-unparalleled.ru, nuc-eee555a31c3f4a28.finest-recommendation.ru, nuc-fa19d0acff1b4434.profusion-nonviolence.ru); состав списков доменов для сертификатов не изменился.
+
 ## [0.5.77] - 2027-01-01
 
 ### Removed
@@ -1013,7 +1019,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Релиз публикует `anchor.crt` и `cat-<категория>.crt`, выпущенные с эфемерным ключом, с аттестацией сборки.
 - `config.example.yaml` описывает все поля конфига.
 
-[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.77...HEAD
+[Unreleased]: https://github.com/mikluko/meanziphra/compare/v0.5.78...HEAD
+[0.5.78]: https://github.com/mikluko/meanziphra/compare/v0.5.77...v0.5.78
 [0.5.77]: https://github.com/mikluko/meanziphra/compare/v0.5.76...v0.5.77
 [0.5.76]: https://github.com/mikluko/meanziphra/compare/v0.5.75...v0.5.76
 [0.5.75]: https://github.com/mikluko/meanziphra/compare/v0.5.74...v0.5.75
